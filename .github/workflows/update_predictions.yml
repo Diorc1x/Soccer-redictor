@@ -1,0 +1,30 @@
+name: Auto-Update Soccer Predictions
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install requests
+        run: pip install requests
+      - name: Run prediction engine
+        run: python3 predict.py
+      - name: Commit fresh predictions
+        run: |
+          git config user.name "PitchPulse Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add predictions.json web/public/predictions.json
+          git diff --cached --quiet || (git commit -m "Auto-update live soccer predictions" && git pull --rebase && git push)
