@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T09:12:42.116118+00:00",
+  "generated_at_utc": "2026-12-12T12:55:23.015420+00:00",
   "total_matches": 44,
   "matches": [
     {
@@ -2239,7 +2239,7 @@
       "home_form": "DLLDW",
       "away_form": "DWWWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Alav\u00e9s Win",
