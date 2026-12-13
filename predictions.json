@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-13T16:55:59.800587+00:00",
-  "total_matches": 15,
+  "generated_at_utc": "2026-12-13T20:44:11.802161+00:00",
+  "total_matches": 8,
   "matches": [
     {
       "id": "401882769",
@@ -11,24 +11,24 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
       "home_rank": 2,
-      "away_rank": 11,
+      "away_rank": 12,
       "home_form": "WDWLW",
       "away_form": "DWDWD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Real Madrid Win",
-      "prediction_pct": 79.6,
+      "prediction_pct": 79.7,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 79.6,
+        "home_win_pct": 79.7,
         "draw_pct": 14.0,
         "away_win_pct": 6.4,
-        "over_25_pct": 66.2,
-        "btts_pct": 46.9,
+        "over_25_pct": 66.4,
+        "btts_pct": 47.0,
         "projected_score": "2-0",
-        "expected_goals_home": 2.73,
+        "expected_goals_home": 2.74,
         "expected_goals_away": 0.69
       },
       "top_scorers": [
@@ -79,82 +79,6 @@
       ]
     },
     {
-      "id": "401884707",
-      "league": "Bundesliga",
-      "kickoff_utc": "2026-12-13T16:30Z",
-      "home_team": "TSG Hoffenheim",
-      "away_team": "Bayern Munich",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "home_rank": 15,
-      "away_rank": 3,
-      "home_form": "WDLWL",
-      "away_form": "LWWDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Bayern Munich Win",
-      "prediction_pct": 68.4,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 12.7,
-        "draw_pct": 18.9,
-        "away_win_pct": 68.4,
-        "over_25_pct": 64.6,
-        "btts_pct": 56.3,
-        "projected_score": "0-2",
-        "expected_goals_home": 0.95,
-        "expected_goals_away": 2.38
-      },
-      "top_scorers": [
-        {
-          "player": "Michael Olise",
-          "team": "Bayern Munich",
-          "opponent": "TSG Hoffenheim",
-          "league": "Bundesliga",
-          "lambda": 0.63,
-          "anytime_pct": 46.7,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Luis D\u00edaz",
-          "team": "Bayern Munich",
-          "opponent": "TSG Hoffenheim",
-          "league": "Bundesliga",
-          "lambda": 0.5,
-          "anytime_pct": 39.3,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Harry Kane",
-          "team": "Bayern Munich",
-          "opponent": "TSG Hoffenheim",
-          "league": "Bundesliga",
-          "lambda": 0.4,
-          "anytime_pct": 33.0,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Alexander Prass",
-          "team": "TSG Hoffenheim",
-          "opponent": "Bayern Munich",
-          "league": "Bundesliga",
-          "lambda": 0.22,
-          "anytime_pct": 19.7,
-          "season_goals": 2,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401874783",
       "league": "Serie A",
       "kickoff_utc": "2026-12-14T19:45Z",
@@ -171,16 +95,16 @@
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Juventus Win",
-      "prediction_pct": 67.3,
+      "prediction_pct": 67.4,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 67.3,
-        "draw_pct": 18.8,
+        "home_win_pct": 67.4,
+        "draw_pct": 18.7,
         "away_win_pct": 13.9,
-        "over_25_pct": 68.0,
-        "btts_pct": 60.2,
+        "over_25_pct": 68.2,
+        "btts_pct": 60.3,
         "projected_score": "2-1",
-        "expected_goals_home": 2.45,
+        "expected_goals_home": 2.46,
         "expected_goals_away": 1.06
       },
       "top_scorers": [
@@ -231,82 +155,6 @@
       ]
     },
     {
-      "id": "401882768",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-13T17:30Z",
-      "home_team": "Real Sociedad",
-      "away_team": "Getafe",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-      "home_rank": 8,
-      "away_rank": 18,
-      "home_form": "WLLLL",
-      "away_form": "WLLDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Real Sociedad Win",
-      "prediction_pct": 58.6,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 58.6,
-        "draw_pct": 25.1,
-        "away_win_pct": 16.3,
-        "over_25_pct": 47.0,
-        "btts_pct": 46.8,
-        "projected_score": "1-0",
-        "expected_goals_home": 1.74,
-        "expected_goals_away": 0.81
-      },
-      "top_scorers": [
-        {
-          "player": "Luka Sucic",
-          "team": "Real Sociedad",
-          "opponent": "Getafe",
-          "league": "La Liga",
-          "lambda": 0.42,
-          "anytime_pct": 34.3,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Orri \u00d3skarsson",
-          "team": "Real Sociedad",
-          "opponent": "Getafe",
-          "league": "La Liga",
-          "lambda": 0.32,
-          "anytime_pct": 27.4,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Gon\u00e7alo Guedes",
-          "team": "Real Sociedad",
-          "opponent": "Getafe",
-          "league": "La Liga",
-          "lambda": 0.21,
-          "anytime_pct": 18.9,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Mart\u00edn Satriano",
-          "team": "Getafe",
-          "opponent": "Real Sociedad",
-          "league": "La Liga",
-          "lambda": 0.2,
-          "anytime_pct": 18.1,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401875032",
       "league": "Serie A",
       "kickoff_utc": "2026-12-14T17:30Z",
@@ -327,12 +175,12 @@
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 55.9,
-        "draw_pct": 22.7,
+        "draw_pct": 22.6,
         "away_win_pct": 21.5,
-        "over_25_pct": 63.5,
-        "btts_pct": 62.2,
+        "over_25_pct": 63.7,
+        "btts_pct": 62.3,
         "projected_score": "1-1",
-        "expected_goals_home": 2.05,
+        "expected_goals_home": 2.06,
         "expected_goals_away": 1.22
       },
       "top_scorers": [
@@ -374,84 +222,8 @@
           "team": "Atalanta",
           "opponent": "Genoa",
           "league": "Serie A",
-          "lambda": 0.27,
-          "anytime_pct": 23.7,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401882774",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-13T15:15Z",
-      "home_team": "Deportivo",
-      "away_team": "Athletic Club",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "home_rank": 12,
-      "away_rank": 7,
-      "home_form": "WWLLD",
-      "away_form": "WDWWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Athletic Club Win",
-      "prediction_pct": 47.6,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 25.3,
-        "draw_pct": 27.2,
-        "away_win_pct": 47.6,
-        "over_25_pct": 49.2,
-        "btts_pct": 53.2,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.08,
-        "expected_goals_away": 1.56
-      },
-      "top_scorers": [
-        {
-          "player": "Pierre-Emerick Aubameyang",
-          "team": "Deportivo",
-          "opponent": "Athletic Club",
-          "league": "La Liga",
-          "lambda": 0.53,
-          "anytime_pct": 41.1,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "\u00c1lex Berenguer",
-          "team": "Athletic Club",
-          "opponent": "Deportivo",
-          "league": "La Liga",
-          "lambda": 0.39,
-          "anytime_pct": 32.3,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Oihan Sancet",
-          "team": "Athletic Club",
-          "opponent": "Deportivo",
-          "league": "La Liga",
-          "lambda": 0.22,
-          "anytime_pct": 19.7,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Nico Williams",
-          "team": "Athletic Club",
-          "opponent": "Deportivo",
-          "league": "La Liga",
-          "lambda": 0.21,
-          "anytime_pct": 18.9,
+          "lambda": 0.28,
+          "anytime_pct": 24.4,
           "season_goals": 3,
           "season_xg": null,
           "pen_taker": false
@@ -471,7 +243,7 @@
       "home_form": "WLDDW",
       "away_form": "WWWWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "AC Milan Win",
@@ -481,11 +253,11 @@
         "home_win_pct": 26.2,
         "draw_pct": 27.3,
         "away_win_pct": 46.5,
-        "over_25_pct": 49.3,
-        "btts_pct": 53.5,
+        "over_25_pct": 49.4,
+        "btts_pct": 53.6,
         "projected_score": "1-1",
-        "expected_goals_home": 1.1,
-        "expected_goals_away": 1.54
+        "expected_goals_home": 1.11,
+        "expected_goals_away": 1.55
       },
       "top_scorers": [
         {
@@ -557,8 +329,8 @@
         "home_win_pct": 45.0,
         "draw_pct": 35.0,
         "away_win_pct": 20.0,
-        "over_25_pct": 23.6,
-        "btts_pct": 31.0,
+        "over_25_pct": 23.7,
+        "btts_pct": 31.1,
         "projected_score": "0-0",
         "expected_goals_home": 1.06,
         "expected_goals_away": 0.61
@@ -600,82 +372,6 @@
       ]
     },
     {
-      "id": "401874761",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-13T17:00Z",
-      "home_team": "Parma",
-      "away_team": "Fiorentina",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "home_rank": 20,
-      "away_rank": 16,
-      "home_form": "LLLLW",
-      "away_form": "WLLDW",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Fiorentina Win",
-      "prediction_pct": 44.7,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 28.2,
-        "draw_pct": 27.1,
-        "away_win_pct": 44.7,
-        "over_25_pct": 51.3,
-        "btts_pct": 55.6,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.18,
-        "expected_goals_away": 1.54
-      },
-      "top_scorers": [
-        {
-          "player": "Mateo Pellegrino",
-          "team": "Fiorentina",
-          "opponent": "Parma",
-          "league": "Serie A",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Franco Mastantuono",
-          "team": "Fiorentina",
-          "opponent": "Parma",
-          "league": "Serie A",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Simone Lontani",
-          "team": "Parma",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.28,
-          "anytime_pct": 24.4,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Jos\u00e9 Romero",
-          "team": "Parma",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.27,
-          "anytime_pct": 23.7,
-          "season_goals": 2,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401879207",
       "league": "Premier League",
       "kickoff_utc": "2026-12-13T19:00Z",
@@ -688,7 +384,7 @@
       "home_form": "DDLLW",
       "away_form": "DWLLD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [
         "Carlos Baleba (Hamstring injury - Expected back 1 Feb)",
@@ -701,13 +397,13 @@
       "confidence": "Low",
       "probabilities": {
         "home_win_pct": 44.5,
-        "draw_pct": 22.5,
+        "draw_pct": 22.6,
         "away_win_pct": 32.9,
-        "over_25_pct": 72.4,
-        "btts_pct": 72.1,
+        "over_25_pct": 72.1,
+        "btts_pct": 71.9,
         "projected_score": "1-1",
-        "expected_goals_home": 2.03,
-        "expected_goals_away": 1.73
+        "expected_goals_home": 2.02,
+        "expected_goals_away": 1.72
       },
       "top_scorers": [
         {
@@ -715,10 +411,10 @@
           "team": "Crystal Palace",
           "opponent": "Manchester United",
           "league": "Premier League",
-          "lambda": 0.97,
-          "anytime_pct": 62.1,
-          "season_goals": 3,
-          "season_xg": 3.19,
+          "lambda": 1.08,
+          "anytime_pct": 66.0,
+          "season_goals": 5,
+          "season_xg": 4.88,
           "pen_taker": true
         },
         {
@@ -726,8 +422,8 @@
           "team": "Crystal Palace",
           "opponent": "Manchester United",
           "league": "Premier League",
-          "lambda": 0.63,
-          "anytime_pct": 46.7,
+          "lambda": 0.62,
+          "anytime_pct": 46.2,
           "season_goals": 1,
           "season_xg": 2.15,
           "pen_taker": false
@@ -737,251 +433,21 @@
           "team": "Manchester United",
           "opponent": "Crystal Palace",
           "league": "Premier League",
-          "lambda": 0.48,
-          "anytime_pct": 38.1,
-          "season_goals": 4,
-          "season_xg": 5.5,
-          "pen_taker": false
-        },
-        {
-          "player": "Bruno Borges Fernandes",
-          "team": "Manchester United",
-          "opponent": "Crystal Palace",
-          "league": "Premier League",
-          "lambda": 0.48,
-          "anytime_pct": 38.1,
-          "season_goals": 5,
-          "season_xg": 4.93,
-          "pen_taker": true
-        }
-      ]
-    },
-    {
-      "id": "401879208",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-13T16:30Z",
-      "home_team": "Coventry City",
-      "away_team": "Aston Villa",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "home_rank": 15,
-      "away_rank": 12,
-      "home_form": "LWLWL",
-      "away_form": "DDWDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [
-        "Taiwo Awoniyi (Ankle injury - Unknown return date)"
-      ],
-      "away_injuries": [],
-      "prediction": "Aston Villa Win",
-      "prediction_pct": 44.3,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 31.0,
-        "draw_pct": 24.7,
-        "away_win_pct": 44.3,
-        "over_25_pct": 62.2,
-        "btts_pct": 64.2,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.45,
-        "expected_goals_away": 1.76
-      },
-      "top_scorers": [
-        {
-          "player": "Nicolas Jackson",
-          "team": "Aston Villa",
-          "opponent": "Coventry City",
-          "league": "Premier League",
           "lambda": 0.54,
           "anytime_pct": 41.7,
-          "season_goals": 7,
-          "season_xg": 4.69,
+          "season_goals": 5,
+          "season_xg": 6.55,
           "pen_taker": false
         },
         {
-          "player": "Alysson Edward Franco da Rocha dos Santos",
-          "team": "Aston Villa",
-          "opponent": "Coventry City",
+          "player": "J\u00f8rgen Strand Larsen",
+          "team": "Crystal Palace",
+          "opponent": "Manchester United",
           "league": "Premier League",
-          "lambda": 0.4,
-          "anytime_pct": 33.0,
-          "season_goals": 4,
-          "season_xg": 1.2,
-          "pen_taker": false
-        },
-        {
-          "player": "Brandon Thomas-Asante",
-          "team": "Coventry City",
-          "opponent": "Aston Villa",
-          "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 2,
-          "season_xg": 3.0,
-          "pen_taker": false
-        },
-        {
-          "player": "Jack Rudoni",
-          "team": "Coventry City",
-          "opponent": "Aston Villa",
-          "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 4,
-          "season_xg": 3.34,
-          "pen_taker": true
-        }
-      ]
-    },
-    {
-      "id": "401876369",
-      "league": "Ligue 1",
-      "kickoff_utc": "2026-12-13T16:15Z",
-      "home_team": "Stade Rennais",
-      "away_team": "AS Monaco",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-      "home_rank": 11,
-      "away_rank": 5,
-      "home_form": "WWLLD",
-      "away_form": "DWWWD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "AS Monaco Win",
-      "prediction_pct": 42.6,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 34.7,
-        "draw_pct": 22.8,
-        "away_win_pct": 42.6,
-        "over_25_pct": 71.9,
-        "btts_pct": 71.9,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.76,
-        "expected_goals_away": 1.96
-      },
-      "top_scorers": [
-        {
-          "player": "Esteban Lepaul",
-          "team": "Stade Rennais",
-          "opponent": "AS Monaco",
-          "league": "Ligue 1",
-          "lambda": 0.93,
-          "anytime_pct": 60.5,
-          "season_goals": 11,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Paris Brunner",
-          "team": "AS Monaco",
-          "opponent": "Stade Rennais",
-          "league": "Ligue 1",
-          "lambda": 0.53,
-          "anytime_pct": 41.1,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Boulaye Dia",
-          "team": "Stade Rennais",
-          "opponent": "AS Monaco",
-          "league": "Ligue 1",
-          "lambda": 0.51,
-          "anytime_pct": 40.0,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Edan Diop",
-          "team": "AS Monaco",
-          "opponent": "Stade Rennais",
-          "league": "Ligue 1",
           "lambda": 0.45,
           "anytime_pct": 36.2,
           "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401884702",
-      "league": "Bundesliga",
-      "kickoff_utc": "2026-12-13T18:30Z",
-      "home_team": "Werder Bremen",
-      "away_team": "Bayer Leverkusen",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-      "home_rank": 7,
-      "away_rank": 4,
-      "home_form": "LDWLW",
-      "away_form": "WWLWW",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Bayer Leverkusen Win",
-      "prediction_pct": 41.1,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 37.7,
-        "draw_pct": 21.2,
-        "away_win_pct": 41.1,
-        "over_25_pct": 78.9,
-        "btts_pct": 77.5,
-        "projected_score": "2-2",
-        "expected_goals_home": 2.06,
-        "expected_goals_away": 2.14
-      },
-      "top_scorers": [
-        {
-          "player": "Patrik Schick",
-          "team": "Bayer Leverkusen",
-          "opponent": "Werder Bremen",
-          "league": "Bundesliga",
-          "lambda": 1.02,
-          "anytime_pct": 63.9,
-          "season_goals": 13,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Niclas F\u00fcllkrug",
-          "team": "Werder Bremen",
-          "opponent": "Bayer Leverkusen",
-          "league": "Bundesliga",
-          "lambda": 0.92,
-          "anytime_pct": 60.1,
-          "season_goals": 11,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Eren Dinkci",
-          "team": "Werder Bremen",
-          "opponent": "Bayer Leverkusen",
-          "league": "Bundesliga",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Justin Njinmah",
-          "team": "Werder Bremen",
-          "opponent": "Bayer Leverkusen",
-          "league": "Bundesliga",
-          "lambda": 0.28,
-          "anytime_pct": 24.4,
-          "season_goals": 2,
-          "season_xg": null,
+          "season_xg": 2.6,
           "pen_taker": false
         }
       ]
@@ -999,7 +465,7 @@
       "home_form": "DWLDW",
       "away_form": "DWWWL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Lyon Win",
@@ -1007,12 +473,12 @@
       "confidence": "Low",
       "probabilities": {
         "home_win_pct": 39.1,
-        "draw_pct": 26.6,
-        "away_win_pct": 34.3,
-        "over_25_pct": 55.3,
-        "btts_pct": 59.4,
+        "draw_pct": 26.7,
+        "away_win_pct": 34.2,
+        "over_25_pct": 55.0,
+        "btts_pct": 59.1,
         "projected_score": "1-1",
-        "expected_goals_home": 1.5,
+        "expected_goals_home": 1.49,
         "expected_goals_away": 1.39
       },
       "top_scorers": [
@@ -1070,8 +536,8 @@
       "away_team": "Tottenham Hotspur",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "home_rank": 10,
-      "away_rank": 11,
+      "home_rank": 11,
+      "away_rank": 12,
       "home_form": "WDWWL",
       "away_form": "DDWWL",
       "h2h_note": "No recent H2H data",
@@ -1090,10 +556,10 @@
       "confidence": "Low",
       "probabilities": {
         "home_win_pct": 38.2,
-        "draw_pct": 34.3,
+        "draw_pct": 34.4,
         "away_win_pct": 27.5,
-        "over_25_pct": 28.2,
-        "btts_pct": 37.0,
+        "over_25_pct": 28.0,
+        "btts_pct": 36.8,
         "projected_score": "0-0",
         "expected_goals_home": 1.02,
         "expected_goals_away": 0.82
@@ -1148,25 +614,14 @@
   ],
   "top_goal_scorers": [
     {
-      "player": "Patrik Schick",
-      "team": "Bayer Leverkusen",
-      "opponent": "Werder Bremen",
-      "league": "Bundesliga",
-      "lambda": 1.02,
-      "anytime_pct": 63.9,
-      "season_goals": 13,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Jean-Philippe Mateta",
       "team": "Crystal Palace",
       "opponent": "Manchester United",
       "league": "Premier League",
-      "lambda": 0.97,
-      "anytime_pct": 62.1,
-      "season_goals": 3,
-      "season_xg": 3.19,
+      "lambda": 1.08,
+      "anytime_pct": 66.0,
+      "season_goals": 5,
+      "season_xg": 4.88,
       "pen_taker": true
     },
     {
@@ -1177,28 +632,6 @@
       "lambda": 0.97,
       "anytime_pct": 62.1,
       "season_goals": 14,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Esteban Lepaul",
-      "team": "Stade Rennais",
-      "opponent": "AS Monaco",
-      "league": "Ligue 1",
-      "lambda": 0.93,
-      "anytime_pct": 60.5,
-      "season_goals": 11,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Niclas F\u00fcllkrug",
-      "team": "Werder Bremen",
-      "opponent": "Bayer Leverkusen",
-      "league": "Bundesliga",
-      "lambda": 0.92,
-      "anytime_pct": 60.1,
-      "season_goals": 11,
       "season_xg": null,
       "pen_taker": false
     },
@@ -1229,21 +662,10 @@
       "team": "Crystal Palace",
       "opponent": "Manchester United",
       "league": "Premier League",
-      "lambda": 0.63,
-      "anytime_pct": 46.7,
+      "lambda": 0.62,
+      "anytime_pct": 46.2,
       "season_goals": 1,
       "season_xg": 2.15,
-      "pen_taker": false
-    },
-    {
-      "player": "Michael Olise",
-      "team": "Bayern Munich",
-      "opponent": "TSG Hoffenheim",
-      "league": "Bundesliga",
-      "lambda": 0.63,
-      "anytime_pct": 46.7,
-      "season_goals": 7,
-      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -1258,47 +680,14 @@
       "pen_taker": false
     },
     {
-      "player": "Nicolas Jackson",
-      "team": "Aston Villa",
-      "opponent": "Coventry City",
+      "player": "Bryan Mbeumo",
+      "team": "Manchester United",
+      "opponent": "Crystal Palace",
       "league": "Premier League",
       "lambda": 0.54,
       "anytime_pct": 41.7,
-      "season_goals": 7,
-      "season_xg": 4.69,
-      "pen_taker": false
-    },
-    {
-      "player": "Pierre-Emerick Aubameyang",
-      "team": "Deportivo",
-      "opponent": "Athletic Club",
-      "league": "La Liga",
-      "lambda": 0.53,
-      "anytime_pct": 41.1,
-      "season_goals": 7,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Paris Brunner",
-      "team": "AS Monaco",
-      "opponent": "Stade Rennais",
-      "league": "Ligue 1",
-      "lambda": 0.53,
-      "anytime_pct": 41.1,
-      "season_goals": 4,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Boulaye Dia",
-      "team": "Stade Rennais",
-      "opponent": "AS Monaco",
-      "league": "Ligue 1",
-      "lambda": 0.51,
-      "anytime_pct": 40.0,
-      "season_goals": 6,
-      "season_xg": null,
+      "season_goals": 5,
+      "season_xg": 6.55,
       "pen_taker": false
     },
     {
@@ -1311,39 +700,6 @@
       "season_goals": 8,
       "season_xg": null,
       "pen_taker": false
-    },
-    {
-      "player": "Luis D\u00edaz",
-      "team": "Bayern Munich",
-      "opponent": "TSG Hoffenheim",
-      "league": "Bundesliga",
-      "lambda": 0.5,
-      "anytime_pct": 39.3,
-      "season_goals": 4,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Bryan Mbeumo",
-      "team": "Manchester United",
-      "opponent": "Crystal Palace",
-      "league": "Premier League",
-      "lambda": 0.48,
-      "anytime_pct": 38.1,
-      "season_goals": 4,
-      "season_xg": 5.5,
-      "pen_taker": false
-    },
-    {
-      "player": "Bruno Borges Fernandes",
-      "team": "Manchester United",
-      "opponent": "Crystal Palace",
-      "league": "Premier League",
-      "lambda": 0.48,
-      "anytime_pct": 38.1,
-      "season_goals": 5,
-      "season_xg": 4.93,
-      "pen_taker": true
     },
     {
       "player": "Milutin Osmajic",
@@ -1364,6 +720,116 @@
       "lambda": 0.47,
       "anytime_pct": 37.5,
       "season_goals": 10,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "J\u00f8rgen Strand Larsen",
+      "team": "Crystal Palace",
+      "opponent": "Manchester United",
+      "league": "Premier League",
+      "lambda": 0.45,
+      "anytime_pct": 36.2,
+      "season_goals": 3,
+      "season_xg": 2.6,
+      "pen_taker": false
+    },
+    {
+      "player": "Bruno Borges Fernandes",
+      "team": "Manchester United",
+      "opponent": "Crystal Palace",
+      "league": "Premier League",
+      "lambda": 0.45,
+      "anytime_pct": 36.2,
+      "season_goals": 5,
+      "season_xg": 5.02,
+      "pen_taker": true
+    },
+    {
+      "player": "Adrien Rabiot",
+      "team": "AC Milan",
+      "opponent": "Napoli",
+      "league": "Serie A",
+      "lambda": 0.43,
+      "anytime_pct": 34.9,
+      "season_goals": 6,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Alphadjo Ciss\u00e8",
+      "team": "AC Milan",
+      "opponent": "Napoli",
+      "league": "Serie A",
+      "lambda": 0.43,
+      "anytime_pct": 34.9,
+      "season_goals": 6,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Joshua Zirkzee",
+      "team": "Manchester United",
+      "opponent": "Crystal Palace",
+      "league": "Premier League",
+      "lambda": 0.42,
+      "anytime_pct": 34.3,
+      "season_goals": 1,
+      "season_xg": 1.6,
+      "pen_taker": false
+    },
+    {
+      "player": "James Maddison",
+      "team": "Tottenham Hotspur",
+      "opponent": "Hull City",
+      "league": "Premier League",
+      "lambda": 0.39,
+      "anytime_pct": 32.3,
+      "season_goals": 3,
+      "season_xg": 1.44,
+      "pen_taker": false
+    },
+    {
+      "player": "Christian Pulisic",
+      "team": "AC Milan",
+      "opponent": "Napoli",
+      "league": "Serie A",
+      "lambda": 0.39,
+      "anytime_pct": 32.3,
+      "season_goals": 5,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Franck Kessi\u00e9",
+      "team": "Atalanta",
+      "opponent": "Genoa",
+      "league": "Serie A",
+      "lambda": 0.39,
+      "anytime_pct": 32.3,
+      "season_goals": 3,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Jude Bellingham",
+      "team": "Real Madrid",
+      "opponent": "Osasuna",
+      "league": "La Liga",
+      "lambda": 0.37,
+      "anytime_pct": 30.9,
+      "season_goals": 5,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Ernest Nuamah",
+      "team": "Lyon",
+      "opponent": "Marseille",
+      "league": "Ligue 1",
+      "lambda": 0.37,
+      "anytime_pct": 30.9,
+      "season_goals": 4,
       "season_xg": null,
       "pen_taker": false
     }
