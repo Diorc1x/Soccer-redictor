@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T09:35:27.681522+00:00",
+  "generated_at_utc": "2026-12-13T12:58:08.133474+00:00",
   "total_matches": 23,
   "matches": [
     {
@@ -319,7 +319,7 @@
       "home_form": "DLLWW",
       "away_form": "WWDWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Atl\u00e9tico Madrid Win",
@@ -1620,7 +1620,7 @@
       "home_form": "DWWDW",
       "away_form": "DLWDW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Lazio Win",
