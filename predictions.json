@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T13:36:33.962410+00:00",
+  "generated_at_utc": "2026-12-14T17:25:28.633832+00:00",
   "total_matches": 4,
   "matches": [
     {
@@ -91,7 +91,7 @@
       "home_form": "WDWWD",
       "away_form": "DLLWL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Atalanta Win",
