@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-14T17:25:28.633832+00:00",
-  "total_matches": 4,
+  "generated_at_utc": "2026-12-14T21:05:38.711482+00:00",
+  "total_matches": 3,
   "matches": [
     {
       "id": "401874783",
@@ -15,7 +15,7 @@
       "home_form": "WWWLW",
       "away_form": "WLWLL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Juventus Win",
@@ -79,82 +79,6 @@
       ]
     },
     {
-      "id": "401875032",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-14T17:30Z",
-      "home_team": "Atalanta",
-      "away_team": "Genoa",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-      "home_rank": 10,
-      "away_rank": 11,
-      "home_form": "WDWWD",
-      "away_form": "DLLWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Atalanta Win",
-      "prediction_pct": 55.9,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 55.9,
-        "draw_pct": 22.6,
-        "away_win_pct": 21.5,
-        "over_25_pct": 63.8,
-        "btts_pct": 62.4,
-        "projected_score": "1-1",
-        "expected_goals_home": 2.06,
-        "expected_goals_away": 1.23
-      },
-      "top_scorers": [
-        {
-          "player": "Nikola Krstovic",
-          "team": "Atalanta",
-          "opponent": "Genoa",
-          "league": "Serie A",
-          "lambda": 0.71,
-          "anytime_pct": 50.8,
-          "season_goals": 9,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Milutin Osmajic",
-          "team": "Genoa",
-          "opponent": "Atalanta",
-          "league": "Serie A",
-          "lambda": 0.48,
-          "anytime_pct": 38.1,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Franck Kessi\u00e9",
-          "team": "Atalanta",
-          "opponent": "Genoa",
-          "league": "Serie A",
-          "lambda": 0.39,
-          "anytime_pct": 32.3,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Eljif Elmas",
-          "team": "Atalanta",
-          "opponent": "Genoa",
-          "league": "Serie A",
-          "lambda": 0.28,
-          "anytime_pct": 24.4,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401882772",
       "league": "La Liga",
       "kickoff_utc": "2026-12-14T20:00Z",
@@ -167,7 +91,7 @@
       "home_form": "DDWDW",
       "away_form": "DLLLL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Espanyol Win",
@@ -232,59 +156,58 @@
       "home_form": "WDWWL",
       "away_form": "DDWWL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Tim Iroegbunam (Hamstring injury - Unknown return date)",
         "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
-        "Joe Gelhardt (Thigh injury - 50% chance of playing)",
         "Elliot Stroud (Calf injury - Unknown return date)"
       ],
       "away_injuries": [
         "S\u00e1vio Moreira de Oliveira (Hamstring injury - Unknown return date)"
       ],
       "prediction": "Hull City Win",
-      "prediction_pct": 38.2,
+      "prediction_pct": 39.1,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 38.2,
-        "draw_pct": 34.4,
-        "away_win_pct": 27.5,
-        "over_25_pct": 28.0,
-        "btts_pct": 36.8,
+        "home_win_pct": 39.1,
+        "draw_pct": 34.0,
+        "away_win_pct": 27.0,
+        "over_25_pct": 28.7,
+        "btts_pct": 37.4,
         "projected_score": "0-0",
-        "expected_goals_home": 1.02,
+        "expected_goals_home": 1.05,
         "expected_goals_away": 0.82
       },
       "top_scorers": [
-        {
-          "player": "James Maddison",
-          "team": "Tottenham Hotspur",
-          "opponent": "Hull City",
-          "league": "Premier League",
-          "lambda": 0.39,
-          "anytime_pct": 32.3,
-          "season_goals": 3,
-          "season_xg": 1.44,
-          "pen_taker": false
-        },
         {
           "player": "Oli McBurnie",
           "team": "Hull City",
           "opponent": "Tottenham Hotspur",
           "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 6,
-          "season_xg": 4.26,
+          "lambda": 0.41,
+          "anytime_pct": 33.6,
+          "season_goals": 7,
+          "season_xg": 5.14,
           "pen_taker": true
+        },
+        {
+          "player": "James Maddison",
+          "team": "Tottenham Hotspur",
+          "opponent": "Hull City",
+          "league": "Premier League",
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
+          "season_goals": 3,
+          "season_xg": 1.61,
+          "pen_taker": false
         },
         {
           "player": "Dominic Solanke-Mitchell",
           "team": "Tottenham Hotspur",
           "opponent": "Hull City",
           "league": "Premier League",
-          "lambda": 0.31,
-          "anytime_pct": 26.7,
+          "lambda": 0.29,
+          "anytime_pct": 25.2,
           "season_goals": 2,
           "season_xg": 3.32,
           "pen_taker": true
@@ -304,17 +227,6 @@
     }
   ],
   "top_goal_scorers": [
-    {
-      "player": "Nikola Krstovic",
-      "team": "Atalanta",
-      "opponent": "Genoa",
-      "league": "Serie A",
-      "lambda": 0.71,
-      "anytime_pct": 50.8,
-      "season_goals": 9,
-      "season_xg": null,
-      "pen_taker": false
-    },
     {
       "player": "Gustavo Varela",
       "team": "Monza",
@@ -338,48 +250,26 @@
       "pen_taker": false
     },
     {
-      "player": "Milutin Osmajic",
-      "team": "Genoa",
-      "opponent": "Atalanta",
-      "league": "Serie A",
-      "lambda": 0.48,
-      "anytime_pct": 38.1,
-      "season_goals": 6,
-      "season_xg": null,
-      "pen_taker": false
+      "player": "Oli McBurnie",
+      "team": "Hull City",
+      "opponent": "Tottenham Hotspur",
+      "league": "Premier League",
+      "lambda": 0.41,
+      "anytime_pct": 33.6,
+      "season_goals": 7,
+      "season_xg": 5.14,
+      "pen_taker": true
     },
     {
       "player": "James Maddison",
       "team": "Tottenham Hotspur",
       "opponent": "Hull City",
       "league": "Premier League",
-      "lambda": 0.39,
-      "anytime_pct": 32.3,
+      "lambda": 0.37,
+      "anytime_pct": 30.9,
       "season_goals": 3,
-      "season_xg": 1.44,
+      "season_xg": 1.61,
       "pen_taker": false
-    },
-    {
-      "player": "Franck Kessi\u00e9",
-      "team": "Atalanta",
-      "opponent": "Genoa",
-      "league": "Serie A",
-      "lambda": 0.39,
-      "anytime_pct": 32.3,
-      "season_goals": 3,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Oli McBurnie",
-      "team": "Hull City",
-      "opponent": "Tottenham Hotspur",
-      "league": "Premier League",
-      "lambda": 0.36,
-      "anytime_pct": 30.2,
-      "season_goals": 6,
-      "season_xg": 4.26,
-      "pen_taker": true
     },
     {
       "player": "Nick Woltemade",
@@ -397,8 +287,8 @@
       "team": "Tottenham Hotspur",
       "opponent": "Hull City",
       "league": "Premier League",
-      "lambda": 0.31,
-      "anytime_pct": 26.7,
+      "lambda": 0.29,
+      "anytime_pct": 25.2,
       "season_goals": 2,
       "season_xg": 3.32,
       "pen_taker": true
@@ -415,14 +305,14 @@
       "pen_taker": false
     },
     {
-      "player": "Eljif Elmas",
-      "team": "Atalanta",
-      "opponent": "Genoa",
-      "league": "Serie A",
-      "lambda": 0.28,
-      "anytime_pct": 24.4,
-      "season_goals": 3,
-      "season_xg": null,
+      "player": "Mohamed-Ali Cho",
+      "team": "Hull City",
+      "opponent": "Tottenham Hotspur",
+      "league": "Premier League",
+      "lambda": 0.27,
+      "anytime_pct": 23.7,
+      "season_goals": 1,
+      "season_xg": 1.11,
       "pen_taker": false
     },
     {
@@ -437,14 +327,14 @@
       "pen_taker": false
     },
     {
-      "player": "Mohamed-Ali Cho",
-      "team": "Hull City",
-      "opponent": "Tottenham Hotspur",
+      "player": "Luca Williams-Barnett",
+      "team": "Tottenham Hotspur",
+      "opponent": "Hull City",
       "league": "Premier League",
       "lambda": 0.26,
       "anytime_pct": 22.9,
       "season_goals": 1,
-      "season_xg": 1.11,
+      "season_xg": 1.15,
       "pen_taker": false
     },
     {
@@ -459,17 +349,6 @@
       "pen_taker": false
     },
     {
-      "player": "Junior Messias",
-      "team": "Genoa",
-      "opponent": "Atalanta",
-      "league": "Serie A",
-      "lambda": 0.22,
-      "anytime_pct": 19.7,
-      "season_goals": 3,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Jay Robinson",
       "team": "Monza",
       "opponent": "Juventus",
@@ -478,17 +357,6 @@
       "anytime_pct": 18.9,
       "season_goals": 3,
       "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Conor Gallagher",
-      "team": "Tottenham Hotspur",
-      "opponent": "Hull City",
-      "league": "Premier League",
-      "lambda": 0.2,
-      "anytime_pct": 18.1,
-      "season_goals": 1,
-      "season_xg": 1.43,
       "pen_taker": false
     },
     {
@@ -514,12 +382,12 @@
       "pen_taker": false
     },
     {
-      "player": "Mikael Ellertsson",
-      "team": "Genoa",
-      "opponent": "Atalanta",
+      "player": "Ricardo Mangas",
+      "team": "Monza",
+      "opponent": "Juventus",
       "league": "Serie A",
-      "lambda": 0.15,
-      "anytime_pct": 13.9,
+      "lambda": 0.12,
+      "anytime_pct": 11.3,
       "season_goals": 2,
       "season_xg": null,
       "pen_taker": false
