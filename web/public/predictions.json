@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T16:25:32.447545+00:00",
+  "generated_at_utc": "2026-12-16T20:26:31.421083+00:00",
   "total_matches": 20,
   "matches": [
     {
@@ -13,23 +13,23 @@
       "home_rank": 1,
       "away_rank": 6,
       "home_form": "WWWWW",
-      "away_form": "WWLLL",
+      "away_form": "WWWLL",
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Barcelona Win",
-      "prediction_pct": 81.4,
+      "prediction_pct": 80.7,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 81.4,
-        "draw_pct": 11.3,
-        "away_win_pct": 7.3,
-        "over_25_pct": 83.4,
-        "btts_pct": 64.5,
+        "home_win_pct": 80.7,
+        "draw_pct": 11.5,
+        "away_win_pct": 7.8,
+        "over_25_pct": 83.9,
+        "btts_pct": 65.9,
         "projected_score": "3-1",
         "expected_goals_home": 3.5,
-        "expected_goals_away": 1.09
+        "expected_goals_away": 1.13
       },
       "top_scorers": [
         {
