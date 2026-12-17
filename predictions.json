@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T04:33:39.296077+00:00",
+  "generated_at_utc": "2026-12-17T08:40:33.567869+00:00",
   "total_matches": 37,
   "matches": [
     {
@@ -2625,86 +2625,6 @@
       ]
     },
     {
-      "id": "401878738",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-20T14:00Z",
-      "home_team": "Sunderland",
-      "away_team": "Crystal Palace",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "home_rank": 17,
-      "away_rank": 20,
-      "home_form": "LDLWL",
-      "away_form": "WWDDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Daniel Ballard (Hamstring injury - Expected back 2 Jan)",
-        "Enzo Le F\u00e9e (Knee injury - Unknown return date)",
-        "Granit Xhaka (Calf injury - Unknown return date)"
-      ],
-      "away_injuries": [],
-      "prediction": "Sunderland Win",
-      "prediction_pct": 37.7,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 37.7,
-        "draw_pct": 27.4,
-        "away_win_pct": 34.9,
-        "over_25_pct": 51.9,
-        "btts_pct": 56.8,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.41,
-        "expected_goals_away": 1.35
-      },
-      "top_scorers": [
-        {
-          "player": "Jean-Philippe Mateta",
-          "team": "Crystal Palace",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.89,
-          "anytime_pct": 58.9,
-          "season_goals": 5,
-          "season_xg": 4.92,
-          "pen_taker": true
-        },
-        {
-          "player": "Brian Brobbey",
-          "team": "Sunderland",
-          "opponent": "Crystal Palace",
-          "league": "Premier League",
-          "lambda": 0.58,
-          "anytime_pct": 44.0,
-          "season_goals": 3,
-          "season_xg": 4.21,
-          "pen_taker": false
-        },
-        {
-          "player": "Wilson Isidor",
-          "team": "Sunderland",
-          "opponent": "Crystal Palace",
-          "league": "Premier League",
-          "lambda": 0.57,
-          "anytime_pct": 43.4,
-          "season_goals": 3,
-          "season_xg": 3.72,
-          "pen_taker": false
-        },
-        {
-          "player": "Eddie Nketiah",
-          "team": "Crystal Palace",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.48,
-          "anytime_pct": 38.1,
-          "season_goals": 1,
-          "season_xg": 2.15,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401879198",
       "league": "Premier League",
       "kickoff_utc": "2026-12-20T14:00Z",
@@ -2779,6 +2699,87 @@
           "anytime_pct": 30.2,
           "season_goals": 3,
           "season_xg": 3.3,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401878738",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-20T14:00Z",
+      "home_team": "Sunderland",
+      "away_team": "Crystal Palace",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "home_rank": 17,
+      "away_rank": 20,
+      "home_form": "LDLWL",
+      "away_form": "WWDDL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Daniel Ballard (Hamstring injury - Expected back 2 Jan)",
+        "Enzo Le F\u00e9e (Knee injury - Unknown return date)",
+        "Granit Xhaka (Calf injury - Unknown return date)",
+        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
+      ],
+      "away_injuries": [],
+      "prediction": "Crystal Palace Win",
+      "prediction_pct": 36.4,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 35.7,
+        "draw_pct": 27.9,
+        "away_win_pct": 36.4,
+        "over_25_pct": 50.1,
+        "btts_pct": 55.4,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.33,
+        "expected_goals_away": 1.35
+      },
+      "top_scorers": [
+        {
+          "player": "Jean-Philippe Mateta",
+          "team": "Crystal Palace",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.89,
+          "anytime_pct": 58.9,
+          "season_goals": 5,
+          "season_xg": 4.92,
+          "pen_taker": true
+        },
+        {
+          "player": "Brian Brobbey",
+          "team": "Sunderland",
+          "opponent": "Crystal Palace",
+          "league": "Premier League",
+          "lambda": 0.56,
+          "anytime_pct": 42.9,
+          "season_goals": 3,
+          "season_xg": 4.21,
+          "pen_taker": false
+        },
+        {
+          "player": "Eddie Nketiah",
+          "team": "Crystal Palace",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.48,
+          "anytime_pct": 38.1,
+          "season_goals": 1,
+          "season_xg": 2.15,
+          "pen_taker": false
+        },
+        {
+          "player": "J\u00f8rgen Strand Larsen",
+          "team": "Crystal Palace",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 3,
+          "season_xg": 2.6,
           "pen_taker": false
         }
       ]
