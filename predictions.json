@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T12:32:46.235402+00:00",
+  "generated_at_utc": "2026-12-17T16:30:00.637328+00:00",
   "total_matches": 37,
   "matches": [
     {
@@ -1336,21 +1336,20 @@
       "away_injuries": [
         "Oscar Bobb (Groin injury - Expected back 16 Jan)",
         "Josh King (Ankle injury - Expected back 16 Jan)",
-        "Ryan Sessegnon (Thigh injury - Unknown return date)",
-        "Hugo Larsson (Muscular injury - Expected back 26 Dec)"
+        "Ryan Sessegnon (Thigh injury - Unknown return date)"
       ],
       "prediction": "Leeds United Win",
-      "prediction_pct": 56.1,
+      "prediction_pct": 55.7,
       "confidence": "Medium",
       "probabilities": {
-        "home_win_pct": 56.1,
-        "draw_pct": 30.0,
-        "away_win_pct": 13.8,
-        "over_25_pct": 29.2,
-        "btts_pct": 31.5,
+        "home_win_pct": 55.7,
+        "draw_pct": 30.1,
+        "away_win_pct": 14.2,
+        "over_25_pct": 29.6,
+        "btts_pct": 32.2,
         "projected_score": "1-0",
         "expected_goals_home": 1.35,
-        "expected_goals_away": 0.53
+        "expected_goals_away": 0.55
       },
       "top_scorers": [
         {
@@ -1369,8 +1368,8 @@
           "team": "Fulham",
           "opponent": "Leeds United",
           "league": "Premier League",
-          "lambda": 0.38,
-          "anytime_pct": 31.6,
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
           "season_goals": 4,
           "season_xg": 2.84,
           "pen_taker": true
@@ -2177,20 +2176,21 @@
       "away_injuries": [
         "Tim Iroegbunam (Hamstring injury - Unknown return date)",
         "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
+        "Oli McBurnie (Thigh injury - Unknown return date)",
         "Elliot Stroud (Calf injury - Unknown return date)"
       ],
       "prediction": "Manchester City Win",
-      "prediction_pct": 43.5,
+      "prediction_pct": 44.2,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 43.5,
-        "draw_pct": 27.0,
-        "away_win_pct": 29.5,
-        "over_25_pct": 52.2,
-        "btts_pct": 56.5,
+        "home_win_pct": 44.2,
+        "draw_pct": 27.1,
+        "away_win_pct": 28.7,
+        "over_25_pct": 51.4,
+        "btts_pct": 55.7,
         "projected_score": "1-1",
         "expected_goals_home": 1.54,
-        "expected_goals_away": 1.23
+        "expected_goals_away": 1.2
       },
       "top_scorers": [
         {
@@ -2202,17 +2202,6 @@
           "anytime_pct": 54.2,
           "season_goals": 13,
           "season_xg": 11.51,
-          "pen_taker": true
-        },
-        {
-          "player": "Oli McBurnie",
-          "team": "Hull City",
-          "opponent": "Manchester City",
-          "league": "Premier League",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
-          "season_goals": 7,
-          "season_xg": 5.22,
           "pen_taker": true
         },
         {
@@ -2235,6 +2224,17 @@
           "anytime_pct": 27.4,
           "season_goals": 1,
           "season_xg": 2.53,
+          "pen_taker": false
+        },
+        {
+          "player": "Mohamed Belloumi",
+          "team": "Hull City",
+          "opponent": "Manchester City",
+          "league": "Premier League",
+          "lambda": 0.29,
+          "anytime_pct": 25.2,
+          "season_goals": 4,
+          "season_xg": 3.12,
           "pen_taker": false
         }
       ]
@@ -2724,17 +2724,17 @@
         "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
       ],
       "away_injuries": [],
-      "prediction": "Crystal Palace Win",
-      "prediction_pct": 36.4,
+      "prediction": "Sunderland Win",
+      "prediction_pct": 36.7,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 35.7,
-        "draw_pct": 27.9,
-        "away_win_pct": 36.4,
-        "over_25_pct": 50.1,
-        "btts_pct": 55.4,
+        "home_win_pct": 36.7,
+        "draw_pct": 27.7,
+        "away_win_pct": 35.6,
+        "over_25_pct": 51.0,
+        "btts_pct": 56.1,
         "projected_score": "1-1",
-        "expected_goals_home": 1.33,
+        "expected_goals_home": 1.37,
         "expected_goals_away": 1.35
       },
       "top_scorers": [
@@ -2754,10 +2754,21 @@
           "team": "Sunderland",
           "opponent": "Crystal Palace",
           "league": "Premier League",
+          "lambda": 0.57,
+          "anytime_pct": 43.4,
+          "season_goals": 3,
+          "season_xg": 4.21,
+          "pen_taker": false
+        },
+        {
+          "player": "Wilson Isidor",
+          "team": "Sunderland",
+          "opponent": "Crystal Palace",
+          "league": "Premier League",
           "lambda": 0.56,
           "anytime_pct": 42.9,
           "season_goals": 3,
-          "season_xg": 4.21,
+          "season_xg": 3.72,
           "pen_taker": false
         },
         {
@@ -2769,17 +2780,6 @@
           "anytime_pct": 38.1,
           "season_goals": 1,
           "season_xg": 2.15,
-          "pen_taker": false
-        },
-        {
-          "player": "J\u00f8rgen Strand Larsen",
-          "team": "Crystal Palace",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.35,
-          "anytime_pct": 29.5,
-          "season_goals": 3,
-          "season_xg": 2.6,
           "pen_taker": false
         }
       ]
