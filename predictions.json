@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T08:39:56.068793+00:00",
+  "generated_at_utc": "2026-12-18T12:35:06.608997+00:00",
   "total_matches": 39,
   "matches": [
     {
@@ -178,7 +178,7 @@
       ],
       "away_injuries": [
         "Carlos Baleba (Hamstring injury - Expected back 1 Feb)",
-        "Lisandro Mart\u00ednez (Unspecified injury - 25% chance of playing)",
+        "Lisandro Mart\u00ednez (Unspecified injury - 50% chance of playing)",
         "Leny Yoro (Hamstring injury - Unknown return date)",
         "Benjamin Sesko (Shin injury - Unknown return date)"
       ],
@@ -2796,7 +2796,7 @@
       "lineups_confirmed": false,
       "home_injuries": [
         "Daniel Ballard (Hamstring injury - Expected back 2 Jan)",
-        "Enzo Le F\u00e9e (Knee injury - Unknown return date)",
+        "Enzo Le F\u00e9e (Knee injury - 50% chance of playing)",
         "Granit Xhaka (Calf injury - Unknown return date)",
         "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
       ],
