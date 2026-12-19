@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T08:29:05.561840+00:00",
+  "generated_at_utc": "2026-12-19T12:28:06.756924+00:00",
   "total_matches": 36,
   "matches": [
     {
@@ -483,7 +483,7 @@
       "home_form": "WDWWW",
       "away_form": "DLLWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Sevilla Win",
@@ -1017,12 +1017,12 @@
       "home_form": "WDDWW",
       "away_form": "DLWWD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Nathan Collins (Knee injury - Expected back 26 Dec)",
-        "Aaron Hickey (Hamstring injury - Expected back 19 Dec)",
-        "Jannik Schuster (Knock - Unknown return date)",
-        "Callum Wilson (Ankle injury - Expected back 19 Dec)"
+        "Aaron Hickey (Hamstring injury - Unknown return date)",
+        "Jannik Schuster (Ankle injury - Unknown return date)",
+        "Callum Wilson (Hamstring injury - Unknown return date)"
       ],
       "away_injuries": [
         "Tino Livramento (Hamstring injury - Unknown return date)"
