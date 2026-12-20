@@ -1,83 +1,7 @@
 {
-  "generated_at_utc": "2026-12-19T20:20:18.085927+00:00",
-  "total_matches": 21,
+  "generated_at_utc": "2026-12-20T00:24:00.817850+00:00",
+  "total_matches": 19,
   "matches": [
-    {
-      "id": "401882762",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-19T20:00Z",
-      "home_team": "Barcelona",
-      "away_team": "Real Sociedad",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-      "home_rank": 1,
-      "away_rank": 7,
-      "home_form": "WWWWW",
-      "away_form": "WWWLL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Barcelona Win",
-      "prediction_pct": 80.7,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 80.7,
-        "draw_pct": 11.5,
-        "away_win_pct": 7.8,
-        "over_25_pct": 83.9,
-        "btts_pct": 65.9,
-        "projected_score": "3-1",
-        "expected_goals_home": 3.5,
-        "expected_goals_away": 1.13
-      },
-      "top_scorers": [
-        {
-          "player": "Raphinha",
-          "team": "Barcelona",
-          "opponent": "Real Sociedad",
-          "league": "La Liga",
-          "lambda": 1.35,
-          "anytime_pct": 74.1,
-          "season_goals": 22,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Lamine Yamal",
-          "team": "Barcelona",
-          "opponent": "Real Sociedad",
-          "league": "La Liga",
-          "lambda": 0.78,
-          "anytime_pct": 54.2,
-          "season_goals": 12,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Ferm\u00edn L\u00f3pez",
-          "team": "Barcelona",
-          "opponent": "Real Sociedad",
-          "league": "La Liga",
-          "lambda": 0.7,
-          "anytime_pct": 50.3,
-          "season_goals": 10,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Luka Sucic",
-          "team": "Real Sociedad",
-          "opponent": "Barcelona",
-          "league": "La Liga",
-          "lambda": 0.31,
-          "anytime_pct": 26.7,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
     {
       "id": "401878739",
       "league": "Premier League",
@@ -395,82 +319,6 @@
       ]
     },
     {
-      "id": "401874813",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-19T19:45Z",
-      "home_team": "AS Roma",
-      "away_team": "Juventus",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-      "home_rank": 4,
-      "away_rank": 7,
-      "home_form": "LDLWD",
-      "away_form": "LWWWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "AS Roma Win",
-      "prediction_pct": 62.0,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 62.0,
-        "draw_pct": 21.7,
-        "away_win_pct": 16.2,
-        "over_25_pct": 59.8,
-        "btts_pct": 56.0,
-        "projected_score": "1-1",
-        "expected_goals_home": 2.1,
-        "expected_goals_away": 0.99
-      },
-      "top_scorers": [
-        {
-          "player": "Donyell Malen",
-          "team": "AS Roma",
-          "opponent": "Juventus",
-          "league": "Serie A",
-          "lambda": 0.91,
-          "anytime_pct": 59.7,
-          "season_goals": 14,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Rodrigo Mora",
-          "team": "AS Roma",
-          "opponent": "Juventus",
-          "league": "Serie A",
-          "lambda": 0.35,
-          "anytime_pct": 29.5,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Mat\u00ecas Soul\u00e8",
-          "team": "AS Roma",
-          "opponent": "Juventus",
-          "league": "Serie A",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Nick Woltemade",
-          "team": "Juventus",
-          "opponent": "AS Roma",
-          "league": "Serie A",
-          "lambda": 0.24,
-          "anytime_pct": 21.3,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401882759",
       "league": "La Liga",
       "kickoff_utc": "2026-12-20T13:00Z",
@@ -487,10 +335,10 @@
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Rayo Vallecano Win",
-      "prediction_pct": 60.5,
+      "prediction_pct": 60.6,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 60.5,
+        "home_win_pct": 60.6,
         "draw_pct": 22.8,
         "away_win_pct": 16.6,
         "over_25_pct": 56.2,
@@ -873,7 +721,7 @@
         "home_win_pct": 48.9,
         "draw_pct": 29.9,
         "away_win_pct": 21.2,
-        "over_25_pct": 36.8,
+        "over_25_pct": 36.9,
         "btts_pct": 42.2,
         "projected_score": "1-0",
         "expected_goals_home": 1.36,
@@ -1632,17 +1480,6 @@
   ],
   "top_goal_scorers": [
     {
-      "player": "Raphinha",
-      "team": "Barcelona",
-      "opponent": "Real Sociedad",
-      "league": "La Liga",
-      "lambda": 1.35,
-      "anytime_pct": 74.1,
-      "season_goals": 22,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Jack Hinshelwood",
       "team": "Brighton & Hove Albion",
       "opponent": "Ipswich Town",
@@ -1651,17 +1488,6 @@
       "anytime_pct": 63.9,
       "season_goals": 3,
       "season_xg": 3.28,
-      "pen_taker": false
-    },
-    {
-      "player": "Donyell Malen",
-      "team": "AS Roma",
-      "opponent": "Juventus",
-      "league": "Serie A",
-      "lambda": 0.91,
-      "anytime_pct": 59.7,
-      "season_goals": 14,
-      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -1698,17 +1524,6 @@
       "pen_taker": false
     },
     {
-      "player": "Lamine Yamal",
-      "team": "Barcelona",
-      "opponent": "Real Sociedad",
-      "league": "La Liga",
-      "lambda": 0.78,
-      "anytime_pct": 54.2,
-      "season_goals": 12,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Jo\u00e3o Pedro Junqueira de Jesus",
       "team": "Chelsea",
       "opponent": "Aston Villa",
@@ -1717,17 +1532,6 @@
       "anytime_pct": 50.3,
       "season_goals": 5,
       "season_xg": 3.05,
-      "pen_taker": false
-    },
-    {
-      "player": "Ferm\u00edn L\u00f3pez",
-      "team": "Barcelona",
-      "opponent": "Real Sociedad",
-      "league": "La Liga",
-      "lambda": 0.7,
-      "anytime_pct": 50.3,
-      "season_goals": 10,
-      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -1849,6 +1653,50 @@
       "anytime_pct": 41.1,
       "season_goals": 6,
       "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Adri\u00e1n Ni\u00f1o",
+      "team": "M\u00e1laga",
+      "opponent": "Rayo Vallecano",
+      "league": "La Liga",
+      "lambda": 0.5,
+      "anytime_pct": 39.3,
+      "season_goals": 7,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Kai Havertz",
+      "team": "Arsenal",
+      "opponent": "Manchester United",
+      "league": "Premier League",
+      "lambda": 0.49,
+      "anytime_pct": 38.7,
+      "season_goals": 5,
+      "season_xg": 4.31,
+      "pen_taker": false
+    },
+    {
+      "player": "Eddie Nketiah",
+      "team": "Crystal Palace",
+      "opponent": "Sunderland",
+      "league": "Premier League",
+      "lambda": 0.47,
+      "anytime_pct": 37.5,
+      "season_goals": 1,
+      "season_xg": 2.15,
+      "pen_taker": false
+    },
+    {
+      "player": "Charalampos Kostoulas",
+      "team": "Brighton & Hove Albion",
+      "opponent": "Ipswich Town",
+      "league": "Premier League",
+      "lambda": 0.46,
+      "anytime_pct": 36.9,
+      "season_goals": 4,
+      "season_xg": 3.58,
       "pen_taker": false
     }
   ]
