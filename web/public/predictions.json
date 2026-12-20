@@ -1,88 +1,7 @@
 {
-  "generated_at_utc": "2026-12-20T12:31:19.919130+00:00",
-  "total_matches": 19,
+  "generated_at_utc": "2026-12-20T16:44:21.731483+00:00",
+  "total_matches": 11,
   "matches": [
-    {
-      "id": "401878739",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-20T14:00Z",
-      "home_team": "Brighton & Hove Albion",
-      "away_team": "Ipswich Town",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "home_rank": 4,
-      "away_rank": 18,
-      "home_form": "DWDDD",
-      "away_form": "DLLDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Lewis Dunk (Hip injury - Unknown return date)",
-        "Malick Yalcouy\u00e9 (Knee injury - Unknown return date)"
-      ],
-      "away_injuries": [
-        "Exequiel Palacios (Hamstring injury - Unknown return date)"
-      ],
-      "prediction": "Brighton & Hove Albion Win",
-      "prediction_pct": 79.5,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 79.5,
-        "draw_pct": 14.5,
-        "away_win_pct": 6.0,
-        "over_25_pct": 62.6,
-        "btts_pct": 43.2,
-        "projected_score": "2-0",
-        "expected_goals_home": 2.61,
-        "expected_goals_away": 0.62
-      },
-      "top_scorers": [
-        {
-          "player": "Jack Hinshelwood",
-          "team": "Brighton & Hove Albion",
-          "opponent": "Ipswich Town",
-          "league": "Premier League",
-          "lambda": 1.02,
-          "anytime_pct": 63.9,
-          "season_goals": 3,
-          "season_xg": 3.28,
-          "pen_taker": false
-        },
-        {
-          "player": "Charalampos Kostoulas",
-          "team": "Brighton & Hove Albion",
-          "opponent": "Ipswich Town",
-          "league": "Premier League",
-          "lambda": 0.46,
-          "anytime_pct": 36.9,
-          "season_goals": 4,
-          "season_xg": 3.58,
-          "pen_taker": false
-        },
-        {
-          "player": "Pascal Gro\u00df",
-          "team": "Brighton & Hove Albion",
-          "opponent": "Ipswich Town",
-          "league": "Premier League",
-          "lambda": 0.43,
-          "anytime_pct": 34.9,
-          "season_goals": 5,
-          "season_xg": 4.51,
-          "pen_taker": true
-        },
-        {
-          "player": "Zian Flemming",
-          "team": "Ipswich Town",
-          "opponent": "Brighton & Hove Albion",
-          "league": "Premier League",
-          "lambda": 0.39,
-          "anytime_pct": 32.3,
-          "season_goals": 2,
-          "season_xg": 2.07,
-          "pen_taker": false
-        }
-      ]
-    },
     {
       "id": "401879204",
       "league": "Premier League",
@@ -92,11 +11,11 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "home_rank": 1,
-      "away_rank": 19,
+      "away_rank": 20,
       "home_form": "DLDDD",
       "away_form": "LDWLL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Bukayo Saka (Thigh injury - Expected back 27 Dec)"
       ],
@@ -107,16 +26,16 @@
         "Benjamin Sesko (Shin injury - Unknown return date)"
       ],
       "prediction": "Arsenal Win",
-      "prediction_pct": 75.6,
+      "prediction_pct": 75.4,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 75.6,
-        "draw_pct": 16.8,
+        "home_win_pct": 75.4,
+        "draw_pct": 16.9,
         "away_win_pct": 7.7,
-        "over_25_pct": 58.8,
-        "btts_pct": 44.2,
+        "over_25_pct": 58.5,
+        "btts_pct": 44.0,
         "projected_score": "2-0",
-        "expected_goals_home": 2.4,
+        "expected_goals_home": 2.39,
         "expected_goals_away": 0.65
       },
       "top_scorers": [
@@ -147,8 +66,8 @@
           "team": "Arsenal",
           "opponent": "Manchester United",
           "league": "Premier League",
-          "lambda": 0.4,
-          "anytime_pct": 33.0,
+          "lambda": 0.39,
+          "anytime_pct": 32.3,
           "season_goals": 5,
           "season_xg": 3.71,
           "pen_taker": false
@@ -158,86 +77,10 @@
           "team": "Manchester United",
           "opponent": "Arsenal",
           "league": "Premier League",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
+          "lambda": 0.33,
+          "anytime_pct": 28.1,
           "season_goals": 5,
           "season_xg": 6.62,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401884697",
-      "league": "Bundesliga",
-      "kickoff_utc": "2026-12-20T14:30Z",
-      "home_team": "SC Freiburg",
-      "away_team": "VfB Stuttgart",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-      "home_rank": 4,
-      "away_rank": 11,
-      "home_form": "WWWDW",
-      "away_form": "DLLWD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "SC Freiburg Win",
-      "prediction_pct": 69.3,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 69.3,
-        "draw_pct": 18.1,
-        "away_win_pct": 12.6,
-        "over_25_pct": 68.0,
-        "btts_pct": 58.8,
-        "projected_score": "2-1",
-        "expected_goals_home": 2.5,
-        "expected_goals_away": 1.01
-      },
-      "top_scorers": [
-        {
-          "player": "Igor Matanovic",
-          "team": "SC Freiburg",
-          "opponent": "VfB Stuttgart",
-          "league": "Bundesliga",
-          "lambda": 0.68,
-          "anytime_pct": 49.3,
-          "season_goals": 8,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Yuito Suzuki",
-          "team": "SC Freiburg",
-          "opponent": "VfB Stuttgart",
-          "league": "Bundesliga",
-          "lambda": 0.56,
-          "anytime_pct": 42.9,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Maximilian Eggestein",
-          "team": "SC Freiburg",
-          "opponent": "VfB Stuttgart",
-          "league": "Bundesliga",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Ermedin Demirovic",
-          "team": "VfB Stuttgart",
-          "opponent": "SC Freiburg",
-          "league": "Bundesliga",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
-          "season_goals": 5,
-          "season_xg": null,
           "pen_taker": false
         }
       ]
@@ -250,7 +93,7 @@
       "away_team": "Real Madrid",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "home_rank": 12,
+      "home_rank": 13,
       "away_rank": 2,
       "home_form": "WDWWL",
       "away_form": "WWWDW",
@@ -262,14 +105,14 @@
       "prediction_pct": 69.1,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 12.0,
-        "draw_pct": 18.8,
+        "home_win_pct": 12.1,
+        "draw_pct": 18.9,
         "away_win_pct": 69.1,
-        "over_25_pct": 63.2,
-        "btts_pct": 54.4,
+        "over_25_pct": 63.0,
+        "btts_pct": 54.3,
         "projected_score": "0-2",
         "expected_goals_home": 0.9,
-        "expected_goals_away": 2.36
+        "expected_goals_away": 2.35
       },
       "top_scorers": [
         {
@@ -319,82 +162,6 @@
       ]
     },
     {
-      "id": "401882759",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-20T13:00Z",
-      "home_team": "Rayo Vallecano",
-      "away_team": "M\u00e1laga",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-      "home_rank": 14,
-      "away_rank": 20,
-      "home_form": "LLWLW",
-      "away_form": "LLLWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Rayo Vallecano Win",
-      "prediction_pct": 60.6,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 60.6,
-        "draw_pct": 22.8,
-        "away_win_pct": 16.6,
-        "over_25_pct": 56.2,
-        "btts_pct": 53.8,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.98,
-        "expected_goals_away": 0.95
-      },
-      "top_scorers": [
-        {
-          "player": "Sergio Camello",
-          "team": "Rayo Vallecano",
-          "opponent": "M\u00e1laga",
-          "league": "La Liga",
-          "lambda": 0.64,
-          "anytime_pct": 47.3,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Adri\u00e1n Ni\u00f1o",
-          "team": "M\u00e1laga",
-          "opponent": "Rayo Vallecano",
-          "league": "La Liga",
-          "lambda": 0.5,
-          "anytime_pct": 39.3,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Jorge de Frutos",
-          "team": "Rayo Vallecano",
-          "opponent": "M\u00e1laga",
-          "league": "La Liga",
-          "lambda": 0.39,
-          "anytime_pct": 32.3,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "\u00c1lvaro Garc\u00eda",
-          "team": "Rayo Vallecano",
-          "opponent": "M\u00e1laga",
-          "league": "La Liga",
-          "lambda": 0.37,
-          "anytime_pct": 30.9,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401882766",
       "league": "La Liga",
       "kickoff_utc": "2026-12-20T17:30Z",
@@ -407,18 +174,18 @@
       "home_form": "WDDWW",
       "away_form": "DLLLD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Alav\u00e9s Win",
-      "prediction_pct": 58.8,
+      "prediction_pct": 58.7,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 58.8,
-        "draw_pct": 23.6,
+        "home_win_pct": 58.7,
+        "draw_pct": 23.7,
         "away_win_pct": 17.6,
-        "over_25_pct": 54.4,
-        "btts_pct": 53.1,
+        "over_25_pct": 54.2,
+        "btts_pct": 53.0,
         "projected_score": "1-1",
         "expected_goals_home": 1.9,
         "expected_goals_away": 0.95
@@ -483,16 +250,16 @@
       "home_form": "DLLLL",
       "away_form": "WWDLW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "TSG Hoffenheim Win",
-      "prediction_pct": 57.9,
-      "confidence": "Medium",
+      "prediction_pct": 58.0,
+      "confidence": "High",
       "probabilities": {
         "home_win_pct": 19.1,
-        "draw_pct": 23.0,
-        "away_win_pct": 57.9,
+        "draw_pct": 22.9,
+        "away_win_pct": 58.0,
         "over_25_pct": 59.4,
         "btts_pct": 57.8,
         "projected_score": "1-1",
@@ -559,7 +326,7 @@
       "home_form": "DDLLL",
       "away_form": "DDDLL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Atl\u00e9tico Madrid Win",
@@ -569,8 +336,8 @@
         "home_win_pct": 21.6,
         "draw_pct": 28.6,
         "away_win_pct": 49.8,
-        "over_25_pct": 41.3,
-        "btts_pct": 45.7,
+        "over_25_pct": 41.1,
+        "btts_pct": 45.6,
         "projected_score": "1-1",
         "expected_goals_home": 0.87,
         "expected_goals_away": 1.46
@@ -643,13 +410,13 @@
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 49.4,
-        "draw_pct": 25.0,
+        "draw_pct": 25.1,
         "away_win_pct": 25.6,
-        "over_25_pct": 57.7,
-        "btts_pct": 59.6,
+        "over_25_pct": 57.6,
+        "btts_pct": 59.5,
         "projected_score": "1-1",
-        "expected_goals_home": 1.78,
-        "expected_goals_away": 1.23
+        "expected_goals_home": 1.77,
+        "expected_goals_away": 1.22
       },
       "top_scorers": [
         {
@@ -690,161 +457,9 @@
           "team": "Real Betis",
           "opponent": "Athletic Club",
           "league": "La Liga",
-          "lambda": 0.23,
-          "anytime_pct": 20.5,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401874785",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-20T14:00Z",
-      "home_team": "Torino",
-      "away_team": "Cagliari",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-      "home_rank": 13,
-      "away_rank": 12,
-      "home_form": "DDLLD",
-      "away_form": "DLLLW",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Torino Win",
-      "prediction_pct": 48.9,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 48.9,
-        "draw_pct": 29.9,
-        "away_win_pct": 21.2,
-        "over_25_pct": 36.9,
-        "btts_pct": 42.2,
-        "projected_score": "1-0",
-        "expected_goals_home": 1.36,
-        "expected_goals_away": 0.81
-      },
-      "top_scorers": [
-        {
-          "player": "Ch\u00e9 Adams",
-          "team": "Torino",
-          "opponent": "Cagliari",
-          "league": "Serie A",
-          "lambda": 0.45,
-          "anytime_pct": 36.2,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Daniel Maldini",
-          "team": "Cagliari",
-          "opponent": "Torino",
-          "league": "Serie A",
-          "lambda": 0.32,
-          "anytime_pct": 27.4,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Sandro Kulenovic",
-          "team": "Torino",
-          "opponent": "Cagliari",
-          "league": "Serie A",
           "lambda": 0.22,
           "anytime_pct": 19.7,
-          "season_goals": 2,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "M'Bala Nzola",
-          "team": "Cagliari",
-          "opponent": "Torino",
-          "league": "Serie A",
-          "lambda": 0.21,
-          "anytime_pct": 18.9,
-          "season_goals": 2,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401875118",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-20T14:00Z",
-      "home_team": "Venezia",
-      "away_team": "Monza",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-      "home_rank": 18,
-      "away_rank": 14,
-      "home_form": "DWDLW",
-      "away_form": "WWLWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Monza Win",
-      "prediction_pct": 48.2,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 25.3,
-        "draw_pct": 26.4,
-        "away_win_pct": 48.2,
-        "over_25_pct": 52.0,
-        "btts_pct": 55.3,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.13,
-        "expected_goals_away": 1.63
-      },
-      "top_scorers": [
-        {
-          "player": "Gustavo Varela",
-          "team": "Monza",
-          "opponent": "Venezia",
-          "league": "Serie A",
-          "lambda": 0.79,
-          "anytime_pct": 54.6,
-          "season_goals": 12,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Andrea Adorante",
-          "team": "Venezia",
-          "opponent": "Monza",
-          "league": "Serie A",
-          "lambda": 0.27,
-          "anytime_pct": 23.7,
-          "season_goals": 2,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Jay Robinson",
-          "team": "Monza",
-          "opponent": "Venezia",
-          "league": "Serie A",
-          "lambda": 0.23,
-          "anytime_pct": 20.5,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Antoine Hainaut",
-          "team": "Venezia",
-          "opponent": "Monza",
-          "league": "Serie A",
-          "lambda": 0.16,
-          "anytime_pct": 14.8,
-          "season_goals": 2,
+          "season_goals": 4,
           "season_xg": null,
           "pen_taker": false
         }
@@ -858,12 +473,12 @@
       "away_team": "Udinese",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-      "home_rank": 11,
+      "home_rank": 13,
       "away_rank": 20,
       "home_form": "LDLLW",
       "away_form": "LLWDL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Genoa Win",
@@ -873,11 +488,11 @@
         "home_win_pct": 47.6,
         "draw_pct": 27.3,
         "away_win_pct": 25.1,
-        "over_25_pct": 48.5,
-        "btts_pct": 52.6,
+        "over_25_pct": 48.7,
+        "btts_pct": 52.7,
         "projected_score": "1-1",
         "expected_goals_home": 1.55,
-        "expected_goals_away": 1.06
+        "expected_goals_away": 1.07
       },
       "top_scorers": [
         {
@@ -927,82 +542,6 @@
       ]
     },
     {
-      "id": "401874836",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-20T11:30Z",
-      "home_team": "Fiorentina",
-      "away_team": "Bologna",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-      "home_rank": 17,
-      "away_rank": 8,
-      "home_form": "WLWLL",
-      "away_form": "WLWDD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Bologna Win",
-      "prediction_pct": 45.5,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 27.3,
-        "draw_pct": 27.2,
-        "away_win_pct": 45.5,
-        "over_25_pct": 50.6,
-        "btts_pct": 54.8,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.15,
-        "expected_goals_away": 1.55
-      },
-      "top_scorers": [
-        {
-          "player": "Samuel Mbangula",
-          "team": "Bologna",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.37,
-          "anytime_pct": 30.9,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Mateo Pellegrino",
-          "team": "Fiorentina",
-          "opponent": "Bologna",
-          "league": "Serie A",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Franco Mastantuono",
-          "team": "Fiorentina",
-          "opponent": "Bologna",
-          "league": "Serie A",
-          "lambda": 0.24,
-          "anytime_pct": 21.3,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Tommaso Pobega",
-          "team": "Bologna",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.23,
-          "anytime_pct": 20.5,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401882761",
       "league": "La Liga",
       "kickoff_utc": "2026-12-20T17:30Z",
@@ -1015,21 +554,21 @@
       "home_form": "WLWLL",
       "away_form": "DLLLD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Levante Win",
-      "prediction_pct": 44.6,
+      "prediction_pct": 44.5,
       "confidence": "Low",
       "probabilities": {
         "home_win_pct": 24.3,
-        "draw_pct": 31.1,
-        "away_win_pct": 44.6,
-        "over_25_pct": 35.4,
-        "btts_pct": 42.2,
+        "draw_pct": 31.2,
+        "away_win_pct": 44.5,
+        "over_25_pct": 35.3,
+        "btts_pct": 42.1,
         "projected_score": "0-1",
         "expected_goals_home": 0.86,
-        "expected_goals_away": 1.26
+        "expected_goals_away": 1.25
       },
       "top_scorers": [
         {
@@ -1106,13 +645,13 @@
       "confidence": "Low",
       "probabilities": {
         "home_win_pct": 42.5,
-        "draw_pct": 21.8,
+        "draw_pct": 21.9,
         "away_win_pct": 35.7,
-        "over_25_pct": 76.1,
-        "btts_pct": 75.2,
+        "over_25_pct": 75.9,
+        "btts_pct": 75.0,
         "projected_score": "1-1",
-        "expected_goals_home": 2.09,
-        "expected_goals_away": 1.91
+        "expected_goals_home": 2.08,
+        "expected_goals_away": 1.9
       },
       "top_scorers": [
         {
@@ -1184,8 +723,8 @@
         "home_win_pct": 41.7,
         "draw_pct": 26.1,
         "away_win_pct": 32.2,
-        "over_25_pct": 56.9,
-        "btts_pct": 60.4,
+        "over_25_pct": 57.1,
+        "btts_pct": 60.5,
         "projected_score": "1-1",
         "expected_goals_home": 1.59,
         "expected_goals_away": 1.38
@@ -1312,195 +851,9 @@
           "pen_taker": false
         }
       ]
-    },
-    {
-      "id": "401878738",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-20T14:00Z",
-      "home_team": "Sunderland",
-      "away_team": "Crystal Palace",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "home_rank": 17,
-      "away_rank": 20,
-      "home_form": "LDLWL",
-      "away_form": "WWDDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Daniel Ballard (Hamstring injury - Expected back 2 Jan)",
-        "Enzo Le F\u00e9e (Knee injury - 50% chance of playing)",
-        "Granit Xhaka (Calf injury - Unknown return date)",
-        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
-      ],
-      "away_injuries": [
-        "Tyrick Mitchell (Knee injury - 25% chance of playing)",
-        "Quinten Timber (Ankle injury - Expected back 2 Jan)"
-      ],
-      "prediction": "Sunderland Win",
-      "prediction_pct": 38.0,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 38.0,
-        "draw_pct": 28.1,
-        "away_win_pct": 33.9,
-        "over_25_pct": 49.2,
-        "btts_pct": 54.7,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.36,
-        "expected_goals_away": 1.28
-      },
-      "top_scorers": [
-        {
-          "player": "Jean-Philippe Mateta",
-          "team": "Crystal Palace",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.88,
-          "anytime_pct": 58.5,
-          "season_goals": 5,
-          "season_xg": 4.92,
-          "pen_taker": true
-        },
-        {
-          "player": "Brian Brobbey",
-          "team": "Sunderland",
-          "opponent": "Crystal Palace",
-          "league": "Premier League",
-          "lambda": 0.57,
-          "anytime_pct": 43.4,
-          "season_goals": 3,
-          "season_xg": 4.21,
-          "pen_taker": false
-        },
-        {
-          "player": "Wilson Isidor",
-          "team": "Sunderland",
-          "opponent": "Crystal Palace",
-          "league": "Premier League",
-          "lambda": 0.56,
-          "anytime_pct": 42.9,
-          "season_goals": 3,
-          "season_xg": 3.72,
-          "pen_taker": false
-        },
-        {
-          "player": "Eddie Nketiah",
-          "team": "Crystal Palace",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.47,
-          "anytime_pct": 37.5,
-          "season_goals": 1,
-          "season_xg": 2.15,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401879198",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-20T14:00Z",
-      "home_team": "Nottingham Forest",
-      "away_team": "Everton",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "home_rank": 15,
-      "away_rank": 13,
-      "home_form": "DDDWL",
-      "away_form": "WLDLD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Murillo Costa dos Santos (Suspended until 27 Dec)",
-        "James McAtee (Hamstring injury - Expected back 2 Jan)",
-        "Chris Wood (Hamstring injury - Expected back 5 Jan)"
-      ],
-      "away_injuries": [],
-      "prediction": "Nottingham Forest Win",
-      "prediction_pct": 35.6,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 35.6,
-        "draw_pct": 32.3,
-        "away_win_pct": 32.1,
-        "over_25_pct": 34.4,
-        "btts_pct": 42.8,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.07,
-        "expected_goals_away": 1.0
-      },
-      "top_scorers": [
-        {
-          "player": "Thierno Barry",
-          "team": "Everton",
-          "opponent": "Nottingham Forest",
-          "league": "Premier League",
-          "lambda": 0.56,
-          "anytime_pct": 42.9,
-          "season_goals": 7,
-          "season_xg": 9.24,
-          "pen_taker": true
-        },
-        {
-          "player": "Liam Delap",
-          "team": "Nottingham Forest",
-          "opponent": "Everton",
-          "league": "Premier League",
-          "lambda": 0.38,
-          "anytime_pct": 31.6,
-          "season_goals": 4,
-          "season_xg": 4.22,
-          "pen_taker": false
-        },
-        {
-          "player": "Igor Jesus Maciel da Cruz",
-          "team": "Nottingham Forest",
-          "opponent": "Everton",
-          "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 2,
-          "season_xg": 2.14,
-          "pen_taker": false
-        },
-        {
-          "player": "Dan Ndoye",
-          "team": "Nottingham Forest",
-          "opponent": "Everton",
-          "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 3,
-          "season_xg": 3.3,
-          "pen_taker": false
-        }
-      ]
     }
   ],
   "top_goal_scorers": [
-    {
-      "player": "Jack Hinshelwood",
-      "team": "Brighton & Hove Albion",
-      "opponent": "Ipswich Town",
-      "league": "Premier League",
-      "lambda": 1.02,
-      "anytime_pct": 63.9,
-      "season_goals": 3,
-      "season_xg": 3.28,
-      "pen_taker": false
-    },
-    {
-      "player": "Jean-Philippe Mateta",
-      "team": "Crystal Palace",
-      "opponent": "Sunderland",
-      "league": "Premier League",
-      "lambda": 0.88,
-      "anytime_pct": 58.5,
-      "season_goals": 5,
-      "season_xg": 4.92,
-      "pen_taker": true
-    },
     {
       "player": "Kylian Mbapp\u00e9",
       "team": "Real Madrid",
@@ -1509,17 +862,6 @@
       "lambda": 0.87,
       "anytime_pct": 58.1,
       "season_goals": 15,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Gustavo Varela",
-      "team": "Monza",
-      "opponent": "Venezia",
-      "league": "Serie A",
-      "lambda": 0.79,
-      "anytime_pct": 54.6,
-      "season_goals": 12,
       "season_xg": null,
       "pen_taker": false
     },
@@ -1535,17 +877,6 @@
       "pen_taker": false
     },
     {
-      "player": "Igor Matanovic",
-      "team": "SC Freiburg",
-      "opponent": "VfB Stuttgart",
-      "league": "Bundesliga",
-      "lambda": 0.68,
-      "anytime_pct": 49.3,
-      "season_goals": 8,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Nicolas Jackson",
       "team": "Aston Villa",
       "opponent": "Chelsea",
@@ -1554,17 +885,6 @@
       "anytime_pct": 47.8,
       "season_goals": 9,
       "season_xg": 6.46,
-      "pen_taker": false
-    },
-    {
-      "player": "Sergio Camello",
-      "team": "Rayo Vallecano",
-      "opponent": "M\u00e1laga",
-      "league": "La Liga",
-      "lambda": 0.64,
-      "anytime_pct": 47.3,
-      "season_goals": 7,
-      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -1586,50 +906,6 @@
       "lambda": 0.6,
       "anytime_pct": 45.1,
       "season_goals": 7,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Brian Brobbey",
-      "team": "Sunderland",
-      "opponent": "Crystal Palace",
-      "league": "Premier League",
-      "lambda": 0.57,
-      "anytime_pct": 43.4,
-      "season_goals": 3,
-      "season_xg": 4.21,
-      "pen_taker": false
-    },
-    {
-      "player": "Thierno Barry",
-      "team": "Everton",
-      "opponent": "Nottingham Forest",
-      "league": "Premier League",
-      "lambda": 0.56,
-      "anytime_pct": 42.9,
-      "season_goals": 7,
-      "season_xg": 9.24,
-      "pen_taker": true
-    },
-    {
-      "player": "Wilson Isidor",
-      "team": "Sunderland",
-      "opponent": "Crystal Palace",
-      "league": "Premier League",
-      "lambda": 0.56,
-      "anytime_pct": 42.9,
-      "season_goals": 3,
-      "season_xg": 3.72,
-      "pen_taker": false
-    },
-    {
-      "player": "Yuito Suzuki",
-      "team": "SC Freiburg",
-      "opponent": "VfB Stuttgart",
-      "league": "Bundesliga",
-      "lambda": 0.56,
-      "anytime_pct": 42.9,
-      "season_goals": 6,
       "season_xg": null,
       "pen_taker": false
     },
@@ -1656,17 +932,6 @@
       "pen_taker": false
     },
     {
-      "player": "Adri\u00e1n Ni\u00f1o",
-      "team": "M\u00e1laga",
-      "opponent": "Rayo Vallecano",
-      "league": "La Liga",
-      "lambda": 0.5,
-      "anytime_pct": 39.3,
-      "season_goals": 7,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Kai Havertz",
       "team": "Arsenal",
       "opponent": "Manchester United",
@@ -1678,25 +943,135 @@
       "pen_taker": false
     },
     {
-      "player": "Eddie Nketiah",
-      "team": "Crystal Palace",
-      "opponent": "Sunderland",
-      "league": "Premier League",
-      "lambda": 0.47,
-      "anytime_pct": 37.5,
-      "season_goals": 1,
-      "season_xg": 2.15,
+      "player": "Pierre-Emerick Aubameyang",
+      "team": "Deportivo",
+      "opponent": "Real Madrid",
+      "league": "La Liga",
+      "lambda": 0.45,
+      "anytime_pct": 36.2,
+      "season_goals": 7,
+      "season_xg": null,
       "pen_taker": false
     },
     {
-      "player": "Charalampos Kostoulas",
-      "team": "Brighton & Hove Albion",
-      "opponent": "Ipswich Town",
+      "player": "Alejandro Grimaldo",
+      "team": "Atl\u00e9tico Madrid",
+      "opponent": "Celta Vigo",
+      "league": "La Liga",
+      "lambda": 0.42,
+      "anytime_pct": 34.3,
+      "season_goals": 8,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Viktor Gy\u00f6keres",
+      "team": "Arsenal",
+      "opponent": "Manchester United",
       "league": "Premier League",
-      "lambda": 0.46,
-      "anytime_pct": 36.9,
+      "lambda": 0.41,
+      "anytime_pct": 33.6,
+      "season_goals": 0,
+      "season_xg": 2.02,
+      "pen_taker": false
+    },
+    {
+      "player": "\u00c1lex Berenguer",
+      "team": "Athletic Club",
+      "opponent": "Real Betis",
+      "league": "La Liga",
+      "lambda": 0.4,
+      "anytime_pct": 33.0,
+      "season_goals": 6,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Martin \u00d8degaard",
+      "team": "Arsenal",
+      "opponent": "Manchester United",
+      "league": "Premier League",
+      "lambda": 0.39,
+      "anytime_pct": 32.3,
+      "season_goals": 5,
+      "season_xg": 3.71,
+      "pen_taker": false
+    },
+    {
+      "player": "Est\u00eav\u00e3o Almeida de Oliveira Gon\u00e7alves",
+      "team": "Chelsea",
+      "opponent": "Aston Villa",
+      "league": "Premier League",
+      "lambda": 0.39,
+      "anytime_pct": 32.3,
+      "season_goals": 2,
+      "season_xg": 0.64,
+      "pen_taker": false
+    },
+    {
+      "player": "Jonathan David",
+      "team": "Atl\u00e9tico Madrid",
+      "opponent": "Celta Vigo",
+      "league": "La Liga",
+      "lambda": 0.38,
+      "anytime_pct": 31.6,
+      "season_goals": 5,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "\u00c1lex Baena",
+      "team": "Atl\u00e9tico Madrid",
+      "opponent": "Celta Vigo",
+      "league": "La Liga",
+      "lambda": 0.37,
+      "anytime_pct": 30.9,
+      "season_goals": 7,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Toni Mart\u00ednez",
+      "team": "Alav\u00e9s",
+      "opponent": "Elche",
+      "league": "La Liga",
+      "lambda": 0.37,
+      "anytime_pct": 30.9,
+      "season_goals": 5,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Adam Hlozek",
+      "team": "TSG Hoffenheim",
+      "opponent": "1. FC Union Berlin",
+      "league": "Bundesliga",
+      "lambda": 0.35,
+      "anytime_pct": 29.5,
       "season_goals": 4,
-      "season_xg": 3.58,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Morgan Rogers",
+      "team": "Chelsea",
+      "opponent": "Aston Villa",
+      "league": "Premier League",
+      "lambda": 0.34,
+      "anytime_pct": 28.8,
+      "season_goals": 6,
+      "season_xg": 3.92,
+      "pen_taker": false
+    },
+    {
+      "player": "Fer Ni\u00f1o",
+      "team": "Elche",
+      "opponent": "Alav\u00e9s",
+      "league": "La Liga",
+      "lambda": 0.34,
+      "anytime_pct": 28.8,
+      "season_goals": 6,
+      "season_xg": null,
       "pen_taker": false
     }
   ]
