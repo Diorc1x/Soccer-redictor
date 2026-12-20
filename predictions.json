@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T08:32:52.985817+00:00",
+  "generated_at_utc": "2026-12-20T12:31:19.919130+00:00",
   "total_matches": 19,
   "matches": [
     {
@@ -331,7 +331,7 @@
       "home_form": "LLWLW",
       "away_form": "LLLWL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Rayo Vallecano Win",
@@ -939,7 +939,7 @@
       "home_form": "WLWLL",
       "away_form": "WLWDD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Bologna Win",
