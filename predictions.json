@@ -1,83 +1,7 @@
 {
-  "generated_at_utc": "2026-12-20T20:33:28.317985+00:00",
-  "total_matches": 4,
+  "generated_at_utc": "2026-12-21T00:42:09.879473+00:00",
+  "total_matches": 2,
   "matches": [
-    {
-      "id": "401882763",
-      "league": "La Liga",
-      "kickoff_utc": "2026-12-20T20:00Z",
-      "home_team": "Deportivo",
-      "away_team": "Real Madrid",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "home_rank": 13,
-      "away_rank": 2,
-      "home_form": "WDWWL",
-      "away_form": "WWWDW",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Real Madrid Win",
-      "prediction_pct": 69.2,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 12.0,
-        "draw_pct": 18.8,
-        "away_win_pct": 69.2,
-        "over_25_pct": 63.4,
-        "btts_pct": 54.6,
-        "projected_score": "0-2",
-        "expected_goals_home": 0.9,
-        "expected_goals_away": 2.37
-      },
-      "top_scorers": [
-        {
-          "player": "Kylian Mbapp\u00e9",
-          "team": "Real Madrid",
-          "opponent": "Deportivo",
-          "league": "La Liga",
-          "lambda": 0.87,
-          "anytime_pct": 58.1,
-          "season_goals": 15,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Pierre-Emerick Aubameyang",
-          "team": "Deportivo",
-          "opponent": "Real Madrid",
-          "league": "La Liga",
-          "lambda": 0.45,
-          "anytime_pct": 36.2,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Jude Bellingham",
-          "team": "Real Madrid",
-          "opponent": "Deportivo",
-          "league": "La Liga",
-          "lambda": 0.31,
-          "anytime_pct": 26.7,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Arda G\u00fcler",
-          "team": "Real Madrid",
-          "opponent": "Deportivo",
-          "league": "La Liga",
-          "lambda": 0.29,
-          "anytime_pct": 25.2,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
     {
       "id": "401882765",
       "league": "La Liga",
@@ -236,96 +160,9 @@
           "pen_taker": false
         }
       ]
-    },
-    {
-      "id": "401874777",
-      "league": "Serie A",
-      "kickoff_utc": "2026-12-20T19:45Z",
-      "home_team": "Atalanta",
-      "away_team": "Napoli",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-      "home_rank": 9,
-      "away_rank": 10,
-      "home_form": "WWWDW",
-      "away_form": "LDWLD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Atalanta Win",
-      "prediction_pct": 41.7,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 41.7,
-        "draw_pct": 26.1,
-        "away_win_pct": 32.2,
-        "over_25_pct": 57.2,
-        "btts_pct": 60.6,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.6,
-        "expected_goals_away": 1.38
-      },
-      "top_scorers": [
-        {
-          "player": "Nikola Krstovic",
-          "team": "Atalanta",
-          "opponent": "Napoli",
-          "league": "Serie A",
-          "lambda": 0.62,
-          "anytime_pct": 46.2,
-          "season_goals": 10,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Scott McTominay",
-          "team": "Napoli",
-          "opponent": "Atalanta",
-          "league": "Serie A",
-          "lambda": 0.33,
-          "anytime_pct": 28.1,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Franck Kessi\u00e9",
-          "team": "Atalanta",
-          "opponent": "Napoli",
-          "league": "Serie A",
-          "lambda": 0.31,
-          "anytime_pct": 26.7,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Kevin De Bruyne",
-          "team": "Napoli",
-          "opponent": "Atalanta",
-          "league": "Serie A",
-          "lambda": 0.31,
-          "anytime_pct": 26.7,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
     }
   ],
   "top_goal_scorers": [
-    {
-      "player": "Kylian Mbapp\u00e9",
-      "team": "Real Madrid",
-      "opponent": "Deportivo",
-      "league": "La Liga",
-      "lambda": 0.87,
-      "anytime_pct": 58.1,
-      "season_goals": 15,
-      "season_xg": null,
-      "pen_taker": false
-    },
     {
       "player": "Jo\u00e3o Pedro Junqueira de Jesus",
       "team": "Chelsea",
@@ -349,17 +186,6 @@
       "pen_taker": false
     },
     {
-      "player": "Nikola Krstovic",
-      "team": "Atalanta",
-      "opponent": "Napoli",
-      "league": "Serie A",
-      "lambda": 0.62,
-      "anytime_pct": 46.2,
-      "season_goals": 10,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Alysson Edward Franco da Rocha dos Santos",
       "team": "Aston Villa",
       "opponent": "Chelsea",
@@ -368,17 +194,6 @@
       "anytime_pct": 42.3,
       "season_goals": 6,
       "season_xg": 1.69,
-      "pen_taker": false
-    },
-    {
-      "player": "Pierre-Emerick Aubameyang",
-      "team": "Deportivo",
-      "opponent": "Real Madrid",
-      "league": "La Liga",
-      "lambda": 0.45,
-      "anytime_pct": 36.2,
-      "season_goals": 7,
-      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -437,72 +252,6 @@
       "pen_taker": false
     },
     {
-      "player": "Scott McTominay",
-      "team": "Napoli",
-      "opponent": "Atalanta",
-      "league": "Serie A",
-      "lambda": 0.33,
-      "anytime_pct": 28.1,
-      "season_goals": 4,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Jude Bellingham",
-      "team": "Real Madrid",
-      "opponent": "Deportivo",
-      "league": "La Liga",
-      "lambda": 0.31,
-      "anytime_pct": 26.7,
-      "season_goals": 5,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Franck Kessi\u00e9",
-      "team": "Atalanta",
-      "opponent": "Napoli",
-      "league": "Serie A",
-      "lambda": 0.31,
-      "anytime_pct": 26.7,
-      "season_goals": 3,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Kevin De Bruyne",
-      "team": "Napoli",
-      "opponent": "Atalanta",
-      "league": "Serie A",
-      "lambda": 0.31,
-      "anytime_pct": 26.7,
-      "season_goals": 4,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Arda G\u00fcler",
-      "team": "Real Madrid",
-      "opponent": "Deportivo",
-      "league": "La Liga",
-      "lambda": 0.29,
-      "anytime_pct": 25.2,
-      "season_goals": 5,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Eljif Elmas",
-      "team": "Atalanta",
-      "opponent": "Napoli",
-      "league": "Serie A",
-      "lambda": 0.29,
-      "anytime_pct": 25.2,
-      "season_goals": 4,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
       "player": "Oihan Sancet",
       "team": "Athletic Club",
       "opponent": "Real Betis",
@@ -528,6 +277,17 @@
       "player": "Nico Williams",
       "team": "Athletic Club",
       "opponent": "Real Betis",
+      "league": "La Liga",
+      "lambda": 0.21,
+      "anytime_pct": 18.9,
+      "season_goals": 3,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Marc Bartra",
+      "team": "Real Betis",
+      "opponent": "Athletic Club",
       "league": "La Liga",
       "lambda": 0.21,
       "anytime_pct": 18.9,
