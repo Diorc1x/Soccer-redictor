@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T16:35:40.068092+00:00",
+  "generated_at_utc": "2026-12-21T20:28:34.855952+00:00",
   "total_matches": 2,
   "matches": [
     {
@@ -15,7 +15,7 @@
       "home_form": "WDWDW",
       "away_form": "WDDWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Athletic Club Win",
@@ -91,7 +91,7 @@
       "home_form": "DWWLL",
       "away_form": "WDDWD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Reece James (Knee injury - Unknown return date)",
         "Jorrel Hato (Back injury - Unknown return date)",
@@ -134,7 +134,7 @@
           "lambda": 0.64,
           "anytime_pct": 47.3,
           "season_goals": 9,
-          "season_xg": 6.46,
+          "season_xg": 6.58,
           "pen_taker": false
         },
         {
@@ -142,10 +142,10 @@
           "team": "Aston Villa",
           "opponent": "Chelsea",
           "league": "Premier League",
-          "lambda": 0.55,
-          "anytime_pct": 42.3,
-          "season_goals": 6,
-          "season_xg": 1.69,
+          "lambda": 0.63,
+          "anytime_pct": 46.7,
+          "season_goals": 7,
+          "season_xg": 2.11,
           "pen_taker": false
         },
         {
@@ -153,8 +153,8 @@
           "team": "Chelsea",
           "opponent": "Aston Villa",
           "league": "Premier League",
-          "lambda": 0.38,
-          "anytime_pct": 31.6,
+          "lambda": 0.36,
+          "anytime_pct": 30.2,
           "season_goals": 2,
           "season_xg": 0.64,
           "pen_taker": false
@@ -182,7 +182,7 @@
       "lambda": 0.64,
       "anytime_pct": 47.3,
       "season_goals": 9,
-      "season_xg": 6.46,
+      "season_xg": 6.58,
       "pen_taker": false
     },
     {
@@ -190,10 +190,10 @@
       "team": "Aston Villa",
       "opponent": "Chelsea",
       "league": "Premier League",
-      "lambda": 0.55,
-      "anytime_pct": 42.3,
-      "season_goals": 6,
-      "season_xg": 1.69,
+      "lambda": 0.63,
+      "anytime_pct": 46.7,
+      "season_goals": 7,
+      "season_xg": 2.11,
       "pen_taker": false
     },
     {
@@ -212,8 +212,8 @@
       "team": "Chelsea",
       "opponent": "Aston Villa",
       "league": "Premier League",
-      "lambda": 0.38,
-      "anytime_pct": 31.6,
+      "lambda": 0.36,
+      "anytime_pct": 30.2,
       "season_goals": 2,
       "season_xg": 0.64,
       "pen_taker": false
@@ -223,8 +223,8 @@
       "team": "Chelsea",
       "opponent": "Aston Villa",
       "league": "Premier League",
-      "lambda": 0.34,
-      "anytime_pct": 28.8,
+      "lambda": 0.33,
+      "anytime_pct": 28.1,
       "season_goals": 6,
       "season_xg": 3.92,
       "pen_taker": false
@@ -237,7 +237,7 @@
       "lambda": 0.33,
       "anytime_pct": 28.1,
       "season_goals": 3,
-      "season_xg": 2.67,
+      "season_xg": 2.69,
       "pen_taker": false
     },
     {
