@@ -1,6 +1,805 @@
 {
-  "generated_at_utc": "2026-12-22T20:30:45.701813+00:00",
-  "total_matches": 0,
-  "matches": [],
-  "top_goal_scorers": []
+  "generated_at_utc": "2026-12-23T00:31:25.908143+00:00",
+  "total_matches": 7,
+  "matches": [
+    {
+      "id": "401878734",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home_team": "Fulham",
+      "away_team": "Brighton & Hove Albion",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "home_rank": 17,
+      "away_rank": 3,
+      "home_form": "LLDDL",
+      "away_form": "WDWDD",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Antonee Robinson (Suspended until 30 Dec)",
+        "Oscar Bobb (Groin injury - Expected back 16 Jan)",
+        "Josh King (Ankle injury - Expected back 16 Jan)",
+        "Ryan Sessegnon (Thigh injury - Unknown return date)"
+      ],
+      "away_injuries": [
+        "Lewis Dunk (Hip injury - Unknown return date)",
+        "Malick Yalcouy\u00e9 (Knee injury - Unknown return date)"
+      ],
+      "prediction": "Brighton & Hove Albion Win",
+      "prediction_pct": 66.2,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 9.8,
+        "draw_pct": 24.0,
+        "away_win_pct": 66.2,
+        "over_25_pct": 38.8,
+        "btts_pct": 33.9,
+        "projected_score": "0-1",
+        "expected_goals_home": 0.52,
+        "expected_goals_away": 1.72
+      },
+      "top_scorers": [
+        {
+          "player": "Jack Hinshelwood",
+          "team": "Brighton & Hove Albion",
+          "opponent": "Fulham",
+          "league": "Premier League",
+          "lambda": 0.73,
+          "anytime_pct": 51.8,
+          "season_goals": 3,
+          "season_xg": 3.93,
+          "pen_taker": false
+        },
+        {
+          "player": "Rodrigo Muniz Carvalho",
+          "team": "Fulham",
+          "opponent": "Brighton & Hove Albion",
+          "league": "Premier League",
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
+          "season_goals": 4,
+          "season_xg": 2.88,
+          "pen_taker": true
+        },
+        {
+          "player": "Charalampos Kostoulas",
+          "team": "Brighton & Hove Albion",
+          "opponent": "Fulham",
+          "league": "Premier League",
+          "lambda": 0.33,
+          "anytime_pct": 28.1,
+          "season_goals": 4,
+          "season_xg": 3.81,
+          "pen_taker": false
+        },
+        {
+          "player": "Pascal Gro\u00df",
+          "team": "Brighton & Hove Albion",
+          "opponent": "Fulham",
+          "league": "Premier League",
+          "lambda": 0.33,
+          "anytime_pct": 28.1,
+          "season_goals": 6,
+          "season_xg": 4.57,
+          "pen_taker": true
+        }
+      ]
+    },
+    {
+      "id": "401879196",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home_team": "Ipswich Town",
+      "away_team": "Brentford",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "home_rank": 19,
+      "away_rank": 6,
+      "home_form": "LLLLD",
+      "away_form": "DWDDW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Exequiel Palacios (Hamstring injury - Unknown return date)"
+      ],
+      "away_injuries": [
+        "Caoimh\u00edn Kelleher (Suspended until 30 Dec)",
+        "Nathan Collins (Knee injury - Expected back 26 Dec)",
+        "Aaron Hickey (Hamstring injury - Unknown return date)",
+        "Jannik Schuster (Ankle injury - Unknown return date)"
+      ],
+      "prediction": "Brentford Win",
+      "prediction_pct": 63.8,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 14.7,
+        "draw_pct": 21.5,
+        "away_win_pct": 63.8,
+        "over_25_pct": 57.9,
+        "btts_pct": 53.3,
+        "projected_score": "0-2",
+        "expected_goals_home": 0.91,
+        "expected_goals_away": 2.1
+      },
+      "top_scorers": [
+        {
+          "player": "Igor Thiago Nascimento Rodrigues",
+          "team": "Brentford",
+          "opponent": "Ipswich Town",
+          "league": "Premier League",
+          "lambda": 0.49,
+          "anytime_pct": 38.7,
+          "season_goals": 3,
+          "season_xg": 6.27,
+          "pen_taker": true
+        },
+        {
+          "player": "Zian Flemming",
+          "team": "Ipswich Town",
+          "opponent": "Brentford",
+          "league": "Premier League",
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
+          "season_goals": 2,
+          "season_xg": 2.07,
+          "pen_taker": false
+        },
+        {
+          "player": "Kevin Schade",
+          "team": "Brentford",
+          "opponent": "Ipswich Town",
+          "league": "Premier League",
+          "lambda": 0.39,
+          "anytime_pct": 32.3,
+          "season_goals": 4,
+          "season_xg": 3.82,
+          "pen_taker": false
+        },
+        {
+          "player": "Keane Lewis-Potter",
+          "team": "Brentford",
+          "opponent": "Ipswich Town",
+          "league": "Premier League",
+          "lambda": 0.31,
+          "anytime_pct": 26.7,
+          "season_goals": 5,
+          "season_xg": 2.91,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401879197",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home_team": "Everton",
+      "away_team": "Sunderland",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "home_rank": 14,
+      "away_rank": 16,
+      "home_form": "DWLDL",
+      "away_form": "DLDLW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "James Garner (Suspended until 29 Dec)"
+      ],
+      "away_injuries": [
+        "Daniel Ballard (Hamstring injury - Expected back 2 Jan)",
+        "Enzo Le F\u00e9e (Knee injury - 50% chance of playing)",
+        "Granit Xhaka (Calf injury - Unknown return date)",
+        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
+      ],
+      "prediction": "Everton Win",
+      "prediction_pct": 48.8,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 48.8,
+        "draw_pct": 30.3,
+        "away_win_pct": 20.9,
+        "over_25_pct": 35.3,
+        "btts_pct": 40.8,
+        "projected_score": "1-0",
+        "expected_goals_home": 1.33,
+        "expected_goals_away": 0.78
+      },
+      "top_scorers": [
+        {
+          "player": "Thierno Barry",
+          "team": "Everton",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.63,
+          "anytime_pct": 46.7,
+          "season_goals": 7,
+          "season_xg": 9.35,
+          "pen_taker": true
+        },
+        {
+          "player": "Brian Brobbey",
+          "team": "Sunderland",
+          "opponent": "Everton",
+          "league": "Premier League",
+          "lambda": 0.42,
+          "anytime_pct": 34.3,
+          "season_goals": 3,
+          "season_xg": 4.21,
+          "pen_taker": false
+        },
+        {
+          "player": "Wilson Isidor",
+          "team": "Sunderland",
+          "opponent": "Everton",
+          "league": "Premier League",
+          "lambda": 0.41,
+          "anytime_pct": 33.6,
+          "season_goals": 3,
+          "season_xg": 3.72,
+          "pen_taker": false
+        },
+        {
+          "player": "Kiernan Dewsbury-Hall",
+          "team": "Everton",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.24,
+          "anytime_pct": 21.3,
+          "season_goals": 4,
+          "season_xg": 3.26,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401878732",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T20:00Z",
+      "home_team": "Newcastle United",
+      "away_team": "Manchester City",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "home_rank": 8,
+      "away_rank": 2,
+      "home_form": "DWLWW",
+      "away_form": "WWDLD",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Tino Livramento (Hamstring injury - Unknown return date)",
+        "Yoane Wissa (Suspended until 30 Dec)"
+      ],
+      "away_injuries": [],
+      "prediction": "Manchester City Win",
+      "prediction_pct": 39.3,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 35.7,
+        "draw_pct": 24.9,
+        "away_win_pct": 39.3,
+        "over_25_pct": 62.7,
+        "btts_pct": 65.0,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.57,
+        "expected_goals_away": 1.66
+      },
+      "top_scorers": [
+        {
+          "player": "Erling Haaland",
+          "team": "Manchester City",
+          "opponent": "Newcastle United",
+          "league": "Premier League",
+          "lambda": 0.85,
+          "anytime_pct": 57.3,
+          "season_goals": 15,
+          "season_xg": 12.68,
+          "pen_taker": true
+        },
+        {
+          "player": "Harvey Barnes",
+          "team": "Newcastle United",
+          "opponent": "Manchester City",
+          "league": "Premier League",
+          "lambda": 0.44,
+          "anytime_pct": 35.6,
+          "season_goals": 8,
+          "season_xg": 5.2,
+          "pen_taker": true
+        },
+        {
+          "player": "Matias Fernandez-Pardo",
+          "team": "Newcastle United",
+          "opponent": "Manchester City",
+          "league": "Premier League",
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
+          "season_goals": 3,
+          "season_xg": 1.55,
+          "pen_taker": false
+        },
+        {
+          "player": "Rayan Cherki",
+          "team": "Manchester City",
+          "opponent": "Newcastle United",
+          "league": "Premier League",
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
+          "season_goals": 5,
+          "season_xg": 2.21,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401878731",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "AFC Bournemouth",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "home_rank": 12,
+      "away_rank": 11,
+      "home_form": "LLDDW",
+      "away_form": "DLLLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "S\u00e1vio Moreira de Oliveira (Hamstring injury - Unknown return date)",
+        "Luca Williams-Barnett (Fatigue - Expected back 26 Dec)"
+      ],
+      "away_injuries": [],
+      "prediction": "Tottenham Hotspur Win",
+      "prediction_pct": 38.8,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 38.8,
+        "draw_pct": 32.5,
+        "away_win_pct": 28.6,
+        "over_25_pct": 33.1,
+        "btts_pct": 41.4,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.11,
+        "expected_goals_away": 0.92
+      },
+      "top_scorers": [
+        {
+          "player": "James Maddison",
+          "team": "Tottenham Hotspur",
+          "opponent": "AFC Bournemouth",
+          "league": "Premier League",
+          "lambda": 0.44,
+          "anytime_pct": 35.6,
+          "season_goals": 4,
+          "season_xg": 1.95,
+          "pen_taker": false
+        },
+        {
+          "player": "Dominic Solanke-Mitchell",
+          "team": "Tottenham Hotspur",
+          "opponent": "AFC Bournemouth",
+          "league": "Premier League",
+          "lambda": 0.36,
+          "anytime_pct": 30.2,
+          "season_goals": 2,
+          "season_xg": 4.39,
+          "pen_taker": true
+        },
+        {
+          "player": "Francisco Evanilson de Lima Barbosa",
+          "team": "AFC Bournemouth",
+          "opponent": "Tottenham Hotspur",
+          "league": "Premier League",
+          "lambda": 0.34,
+          "anytime_pct": 28.8,
+          "season_goals": 6,
+          "season_xg": 6.11,
+          "pen_taker": false
+        },
+        {
+          "player": "Marcus Tavernier",
+          "team": "AFC Bournemouth",
+          "opponent": "Tottenham Hotspur",
+          "league": "Premier League",
+          "lambda": 0.31,
+          "anytime_pct": 26.7,
+          "season_goals": 6,
+          "season_xg": 4.93,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401878737",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T12:30Z",
+      "home_team": "Aston Villa",
+      "away_team": "Leeds United",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "home_rank": 7,
+      "away_rank": 5,
+      "home_form": "WWDDW",
+      "away_form": "WDWLW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Victor Lindel\u00f6f (Hamstring injury - Expected back 2 Jan)",
+        "Joao Gomes (Suspended until 2 Jan)",
+        "Leon Goretzka (Unspecified injury - Expected back 16 Jan)"
+      ],
+      "away_injuries": [
+        "Noah Okafor (Thigh injury - Expected back 1 Jan)",
+        "Brenden Aaronson (Foot injury - Unknown return date)",
+        "Ethan Ampadu (Suspended until 29 Dec)"
+      ],
+      "prediction": "Leeds United Win",
+      "prediction_pct": 37.3,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 32.7,
+        "draw_pct": 30.0,
+        "away_win_pct": 37.3,
+        "over_25_pct": 42.1,
+        "btts_pct": 49.1,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.14,
+        "expected_goals_away": 1.23
+      },
+      "top_scorers": [
+        {
+          "player": "Dominic Calvert-Lewin",
+          "team": "Leeds United",
+          "opponent": "Aston Villa",
+          "league": "Premier League",
+          "lambda": 0.63,
+          "anytime_pct": 46.7,
+          "season_goals": 9,
+          "season_xg": 10.13,
+          "pen_taker": true
+        },
+        {
+          "player": "Alysson Edward Franco da Rocha dos Santos",
+          "team": "Aston Villa",
+          "opponent": "Leeds United",
+          "league": "Premier League",
+          "lambda": 0.52,
+          "anytime_pct": 40.5,
+          "season_goals": 8,
+          "season_xg": 2.57,
+          "pen_taker": false
+        },
+        {
+          "player": "Nicolas Jackson",
+          "team": "Aston Villa",
+          "opponent": "Leeds United",
+          "league": "Premier League",
+          "lambda": 0.46,
+          "anytime_pct": 36.9,
+          "season_goals": 9,
+          "season_xg": 6.6,
+          "pen_taker": false
+        },
+        {
+          "player": "Johan Manzambi",
+          "team": "Aston Villa",
+          "opponent": "Leeds United",
+          "league": "Premier League",
+          "lambda": 0.23,
+          "anytime_pct": 20.5,
+          "season_goals": 3,
+          "season_xg": 2.69,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401878733",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T17:30Z",
+      "home_team": "Hull City",
+      "away_team": "Liverpool",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "home_rank": 9,
+      "away_rank": 4,
+      "home_form": "LWWDW",
+      "away_form": "WWDLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Tim Iroegbunam (Hamstring injury - Unknown return date)",
+        "Ryan Giles (Calf injury - Expected back 26 Dec)",
+        "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
+        "Oli McBurnie (Thigh injury - Unknown return date)"
+      ],
+      "away_injuries": [
+        "Virgil van Dijk (Knee injury - 25% chance of playing)",
+        "Ryan Gravenberch (Foot injury - Unknown return date)",
+        "Ronald Araujo (Suspended until 30 Dec)"
+      ],
+      "prediction": "Hull City Win",
+      "prediction_pct": 36.8,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 36.8,
+        "draw_pct": 33.3,
+        "away_win_pct": 29.9,
+        "over_25_pct": 31.1,
+        "btts_pct": 39.8,
+        "projected_score": "0-0",
+        "expected_goals_home": 1.04,
+        "expected_goals_away": 0.91
+      },
+      "top_scorers": [
+        {
+          "player": "Alexander Isak",
+          "team": "Liverpool",
+          "opponent": "Hull City",
+          "league": "Premier League",
+          "lambda": 0.45,
+          "anytime_pct": 36.2,
+          "season_goals": 7,
+          "season_xg": 8.16,
+          "pen_taker": false
+        },
+        {
+          "player": "Mohamed Belloumi",
+          "team": "Hull City",
+          "opponent": "Liverpool",
+          "league": "Premier League",
+          "lambda": 0.26,
+          "anytime_pct": 22.9,
+          "season_goals": 4,
+          "season_xg": 3.31,
+          "pen_taker": false
+        },
+        {
+          "player": "Mohamed-Ali Cho",
+          "team": "Hull City",
+          "opponent": "Liverpool",
+          "league": "Premier League",
+          "lambda": 0.25,
+          "anytime_pct": 22.1,
+          "season_goals": 1,
+          "season_xg": 1.11,
+          "pen_taker": false
+        },
+        {
+          "player": "Victor Munoz",
+          "team": "Liverpool",
+          "opponent": "Hull City",
+          "league": "Premier League",
+          "lambda": 0.24,
+          "anytime_pct": 21.3,
+          "season_goals": 3,
+          "season_xg": 2.0,
+          "pen_taker": false
+        }
+      ]
+    }
+  ],
+  "top_goal_scorers": [
+    {
+      "player": "Erling Haaland",
+      "team": "Manchester City",
+      "opponent": "Newcastle United",
+      "league": "Premier League",
+      "lambda": 0.85,
+      "anytime_pct": 57.3,
+      "season_goals": 15,
+      "season_xg": 12.68,
+      "pen_taker": true
+    },
+    {
+      "player": "Jack Hinshelwood",
+      "team": "Brighton & Hove Albion",
+      "opponent": "Fulham",
+      "league": "Premier League",
+      "lambda": 0.73,
+      "anytime_pct": 51.8,
+      "season_goals": 3,
+      "season_xg": 3.93,
+      "pen_taker": false
+    },
+    {
+      "player": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "opponent": "Aston Villa",
+      "league": "Premier League",
+      "lambda": 0.63,
+      "anytime_pct": 46.7,
+      "season_goals": 9,
+      "season_xg": 10.13,
+      "pen_taker": true
+    },
+    {
+      "player": "Thierno Barry",
+      "team": "Everton",
+      "opponent": "Sunderland",
+      "league": "Premier League",
+      "lambda": 0.63,
+      "anytime_pct": 46.7,
+      "season_goals": 7,
+      "season_xg": 9.35,
+      "pen_taker": true
+    },
+    {
+      "player": "Alysson Edward Franco da Rocha dos Santos",
+      "team": "Aston Villa",
+      "opponent": "Leeds United",
+      "league": "Premier League",
+      "lambda": 0.52,
+      "anytime_pct": 40.5,
+      "season_goals": 8,
+      "season_xg": 2.57,
+      "pen_taker": false
+    },
+    {
+      "player": "Igor Thiago Nascimento Rodrigues",
+      "team": "Brentford",
+      "opponent": "Ipswich Town",
+      "league": "Premier League",
+      "lambda": 0.49,
+      "anytime_pct": 38.7,
+      "season_goals": 3,
+      "season_xg": 6.27,
+      "pen_taker": true
+    },
+    {
+      "player": "Nicolas Jackson",
+      "team": "Aston Villa",
+      "opponent": "Leeds United",
+      "league": "Premier League",
+      "lambda": 0.46,
+      "anytime_pct": 36.9,
+      "season_goals": 9,
+      "season_xg": 6.6,
+      "pen_taker": false
+    },
+    {
+      "player": "Alexander Isak",
+      "team": "Liverpool",
+      "opponent": "Hull City",
+      "league": "Premier League",
+      "lambda": 0.45,
+      "anytime_pct": 36.2,
+      "season_goals": 7,
+      "season_xg": 8.16,
+      "pen_taker": false
+    },
+    {
+      "player": "James Maddison",
+      "team": "Tottenham Hotspur",
+      "opponent": "AFC Bournemouth",
+      "league": "Premier League",
+      "lambda": 0.44,
+      "anytime_pct": 35.6,
+      "season_goals": 4,
+      "season_xg": 1.95,
+      "pen_taker": false
+    },
+    {
+      "player": "Harvey Barnes",
+      "team": "Newcastle United",
+      "opponent": "Manchester City",
+      "league": "Premier League",
+      "lambda": 0.44,
+      "anytime_pct": 35.6,
+      "season_goals": 8,
+      "season_xg": 5.2,
+      "pen_taker": true
+    },
+    {
+      "player": "Brian Brobbey",
+      "team": "Sunderland",
+      "opponent": "Everton",
+      "league": "Premier League",
+      "lambda": 0.42,
+      "anytime_pct": 34.3,
+      "season_goals": 3,
+      "season_xg": 4.21,
+      "pen_taker": false
+    },
+    {
+      "player": "Wilson Isidor",
+      "team": "Sunderland",
+      "opponent": "Everton",
+      "league": "Premier League",
+      "lambda": 0.41,
+      "anytime_pct": 33.6,
+      "season_goals": 3,
+      "season_xg": 3.72,
+      "pen_taker": false
+    },
+    {
+      "player": "Zian Flemming",
+      "team": "Ipswich Town",
+      "opponent": "Brentford",
+      "league": "Premier League",
+      "lambda": 0.4,
+      "anytime_pct": 33.0,
+      "season_goals": 2,
+      "season_xg": 2.07,
+      "pen_taker": false
+    },
+    {
+      "player": "Matias Fernandez-Pardo",
+      "team": "Newcastle United",
+      "opponent": "Manchester City",
+      "league": "Premier League",
+      "lambda": 0.4,
+      "anytime_pct": 33.0,
+      "season_goals": 3,
+      "season_xg": 1.55,
+      "pen_taker": false
+    },
+    {
+      "player": "Rayan Cherki",
+      "team": "Manchester City",
+      "opponent": "Newcastle United",
+      "league": "Premier League",
+      "lambda": 0.4,
+      "anytime_pct": 33.0,
+      "season_goals": 5,
+      "season_xg": 2.21,
+      "pen_taker": false
+    },
+    {
+      "player": "Kevin Schade",
+      "team": "Brentford",
+      "opponent": "Ipswich Town",
+      "league": "Premier League",
+      "lambda": 0.39,
+      "anytime_pct": 32.3,
+      "season_goals": 4,
+      "season_xg": 3.82,
+      "pen_taker": false
+    },
+    {
+      "player": "Rodrigo Muniz Carvalho",
+      "team": "Fulham",
+      "opponent": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "lambda": 0.37,
+      "anytime_pct": 30.9,
+      "season_goals": 4,
+      "season_xg": 2.88,
+      "pen_taker": true
+    },
+    {
+      "player": "Dominic Solanke-Mitchell",
+      "team": "Tottenham Hotspur",
+      "opponent": "AFC Bournemouth",
+      "league": "Premier League",
+      "lambda": 0.36,
+      "anytime_pct": 30.2,
+      "season_goals": 2,
+      "season_xg": 4.39,
+      "pen_taker": true
+    },
+    {
+      "player": "Francisco Evanilson de Lima Barbosa",
+      "team": "AFC Bournemouth",
+      "opponent": "Tottenham Hotspur",
+      "league": "Premier League",
+      "lambda": 0.34,
+      "anytime_pct": 28.8,
+      "season_goals": 6,
+      "season_xg": 6.11,
+      "pen_taker": false
+    },
+    {
+      "player": "Charalampos Kostoulas",
+      "team": "Brighton & Hove Albion",
+      "opponent": "Fulham",
+      "league": "Premier League",
+      "lambda": 0.33,
+      "anytime_pct": 28.1,
+      "season_goals": 4,
+      "season_xg": 3.81,
+      "pen_taker": false
+    }
+  ]
 }
