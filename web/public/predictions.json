@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-23T04:41:48.618515+00:00",
-  "total_matches": 7,
+  "generated_at_utc": "2026-12-23T08:44:12.586250+00:00",
+  "total_matches": 12,
   "matches": [
     {
       "id": "401878734",
@@ -83,6 +83,82 @@
           "season_goals": 6,
           "season_xg": 4.57,
           "pen_taker": true
+        }
+      ]
+    },
+    {
+      "id": "401876361",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home_team": "Toulouse",
+      "away_team": "Angers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "home_rank": 12,
+      "away_rank": 17,
+      "home_form": "LDLWD",
+      "away_form": "LWLLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Toulouse Win",
+      "prediction_pct": 65.7,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 65.7,
+        "draw_pct": 20.9,
+        "away_win_pct": 13.4,
+        "over_25_pct": 57.7,
+        "btts_pct": 51.9,
+        "projected_score": "2-0",
+        "expected_goals_home": 2.13,
+        "expected_goals_away": 0.87
+      },
+      "top_scorers": [
+        {
+          "player": "Casper Tengstedt",
+          "team": "Toulouse",
+          "opponent": "Angers",
+          "league": "Ligue 1",
+          "lambda": 0.63,
+          "anytime_pct": 46.7,
+          "season_goals": 6,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Amine El Ouazzani",
+          "team": "Angers",
+          "opponent": "Toulouse",
+          "league": "Ligue 1",
+          "lambda": 0.44,
+          "anytime_pct": 35.6,
+          "season_goals": 6,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Thomas J\u00f8rgensen",
+          "team": "Toulouse",
+          "opponent": "Angers",
+          "league": "Ligue 1",
+          "lambda": 0.36,
+          "anytime_pct": 30.2,
+          "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Jacen Russell-Rowe",
+          "team": "Toulouse",
+          "opponent": "Angers",
+          "league": "Ligue 1",
+          "lambda": 0.27,
+          "anytime_pct": 23.7,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
         }
       ]
     },
@@ -170,6 +246,158 @@
       ]
     },
     {
+      "id": "401876364",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home_team": "Lorient",
+      "away_team": "AJ Auxerre",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "home_rank": 8,
+      "away_rank": 16,
+      "home_form": "WWWLD",
+      "away_form": "WDDLD",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Lorient Win",
+      "prediction_pct": 60.6,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 60.6,
+        "draw_pct": 25.6,
+        "away_win_pct": 13.8,
+        "over_25_pct": 41.4,
+        "btts_pct": 40.5,
+        "projected_score": "1-0",
+        "expected_goals_home": 1.67,
+        "expected_goals_away": 0.67
+      },
+      "top_scorers": [
+        {
+          "player": "Cameron Archer",
+          "team": "AJ Auxerre",
+          "opponent": "Lorient",
+          "league": "Ligue 1",
+          "lambda": 0.43,
+          "anytime_pct": 34.9,
+          "season_goals": 7,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Noah Mbamba",
+          "team": "Lorient",
+          "opponent": "AJ Auxerre",
+          "league": "Ligue 1",
+          "lambda": 0.31,
+          "anytime_pct": 26.7,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Mamadou Kon\u00e9",
+          "team": "Lorient",
+          "opponent": "AJ Auxerre",
+          "league": "Ligue 1",
+          "lambda": 0.3,
+          "anytime_pct": 25.9,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Danny Namaso",
+          "team": "AJ Auxerre",
+          "opponent": "Lorient",
+          "league": "Ligue 1",
+          "lambda": 0.21,
+          "anytime_pct": 18.9,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401876360",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home_team": "Troyes",
+      "away_team": "Stade Rennais",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+      "home_rank": 14,
+      "away_rank": 6,
+      "home_form": "WWLLW",
+      "away_form": "WWWWL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Stade Rennais Win",
+      "prediction_pct": 54.5,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 24.9,
+        "draw_pct": 20.5,
+        "away_win_pct": 54.5,
+        "over_25_pct": 76.0,
+        "btts_pct": 73.1,
+        "projected_score": "1-2",
+        "expected_goals_home": 1.6,
+        "expected_goals_away": 2.39
+      },
+      "top_scorers": [
+        {
+          "player": "Esteban Lepaul",
+          "team": "Stade Rennais",
+          "opponent": "Troyes",
+          "league": "Ligue 1",
+          "lambda": 1.08,
+          "anytime_pct": 66.0,
+          "season_goals": 12,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Boulaye Dia",
+          "team": "Stade Rennais",
+          "opponent": "Troyes",
+          "league": "Ligue 1",
+          "lambda": 0.62,
+          "anytime_pct": 46.2,
+          "season_goals": 7,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Sebastian Szymanski",
+          "team": "Stade Rennais",
+          "opponent": "Troyes",
+          "league": "Ligue 1",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Antoine Mille",
+          "team": "Troyes",
+          "opponent": "Stade Rennais",
+          "league": "Ligue 1",
+          "lambda": 0.28,
+          "anytime_pct": 24.4,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401879197",
       "league": "Premier League",
       "kickoff_utc": "2026-12-26T15:00Z",
@@ -248,6 +476,82 @@
           "anytime_pct": 21.3,
           "season_goals": 4,
           "season_xg": 3.26,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401876363",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "home_team": "AS Monaco",
+      "away_team": "Nice",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+      "home_rank": 5,
+      "away_rank": 11,
+      "home_form": "WWLDW",
+      "away_form": "WLLWL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "AS Monaco Win",
+      "prediction_pct": 44.7,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 44.7,
+        "draw_pct": 26.3,
+        "away_win_pct": 29.0,
+        "over_25_pct": 54.8,
+        "btts_pct": 58.3,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.61,
+        "expected_goals_away": 1.26
+      },
+      "top_scorers": [
+        {
+          "player": "Elye Wahi",
+          "team": "Nice",
+          "opponent": "AS Monaco",
+          "league": "Ligue 1",
+          "lambda": 0.62,
+          "anytime_pct": 46.2,
+          "season_goals": 9,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Paris Brunner",
+          "team": "AS Monaco",
+          "opponent": "Nice",
+          "league": "Ligue 1",
+          "lambda": 0.46,
+          "anytime_pct": 36.9,
+          "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Folarin Balogun",
+          "team": "AS Monaco",
+          "opponent": "Nice",
+          "league": "Ligue 1",
+          "lambda": 0.42,
+          "anytime_pct": 34.3,
+          "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Matthis Abline",
+          "team": "AS Monaco",
+          "opponent": "Nice",
+          "league": "Ligue 1",
+          "lambda": 0.32,
+          "anytime_pct": 27.4,
+          "season_goals": 4,
+          "season_xg": null,
           "pen_taker": false
         }
       ]
@@ -406,6 +710,82 @@
           "anytime_pct": 26.7,
           "season_goals": 6,
           "season_xg": 4.93,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401876367",
+      "league": "Ligue 1",
+      "kickoff_utc": "2027-01-02T16:00Z",
+      "home_team": "Brest",
+      "away_team": "Marseille",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "home_rank": 9,
+      "away_rank": 2,
+      "home_form": "WLLWW",
+      "away_form": "WWDWW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Marseille Win",
+      "prediction_pct": 38.2,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 37.2,
+        "draw_pct": 24.6,
+        "away_win_pct": 38.2,
+        "over_25_pct": 64.3,
+        "btts_pct": 66.3,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.64,
+        "expected_goals_away": 1.67
+      },
+      "top_scorers": [
+        {
+          "player": "Amine Gouiri",
+          "team": "Marseille",
+          "opponent": "Brest",
+          "league": "Ligue 1",
+          "lambda": 0.72,
+          "anytime_pct": 51.3,
+          "season_goals": 11,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Ludovic Ajorque",
+          "team": "Brest",
+          "opponent": "Marseille",
+          "league": "Ligue 1",
+          "lambda": 0.43,
+          "anytime_pct": 34.9,
+          "season_goals": 6,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Noah Edjouma",
+          "team": "Brest",
+          "opponent": "Marseille",
+          "league": "Ligue 1",
+          "lambda": 0.34,
+          "anytime_pct": 28.8,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Kamory Doumbia",
+          "team": "Brest",
+          "opponent": "Marseille",
+          "league": "Ligue 1",
+          "lambda": 0.31,
+          "anytime_pct": 26.7,
+          "season_goals": 4,
+          "season_xg": null,
           "pen_taker": false
         }
       ]
@@ -582,6 +962,17 @@
   ],
   "top_goal_scorers": [
     {
+      "player": "Esteban Lepaul",
+      "team": "Stade Rennais",
+      "opponent": "Troyes",
+      "league": "Ligue 1",
+      "lambda": 1.08,
+      "anytime_pct": 66.0,
+      "season_goals": 12,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
       "player": "Erling Haaland",
       "team": "Manchester City",
       "opponent": "Newcastle United",
@@ -601,6 +992,17 @@
       "anytime_pct": 51.8,
       "season_goals": 3,
       "season_xg": 3.93,
+      "pen_taker": false
+    },
+    {
+      "player": "Amine Gouiri",
+      "team": "Marseille",
+      "opponent": "Brest",
+      "league": "Ligue 1",
+      "lambda": 0.72,
+      "anytime_pct": 51.3,
+      "season_goals": 11,
+      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -624,6 +1026,39 @@
       "season_goals": 7,
       "season_xg": 9.35,
       "pen_taker": true
+    },
+    {
+      "player": "Casper Tengstedt",
+      "team": "Toulouse",
+      "opponent": "Angers",
+      "league": "Ligue 1",
+      "lambda": 0.63,
+      "anytime_pct": 46.7,
+      "season_goals": 6,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Elye Wahi",
+      "team": "Nice",
+      "opponent": "AS Monaco",
+      "league": "Ligue 1",
+      "lambda": 0.62,
+      "anytime_pct": 46.2,
+      "season_goals": 9,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Boulaye Dia",
+      "team": "Stade Rennais",
+      "opponent": "Troyes",
+      "league": "Ligue 1",
+      "lambda": 0.62,
+      "anytime_pct": 46.2,
+      "season_goals": 7,
+      "season_xg": null,
+      "pen_taker": false
     },
     {
       "player": "Alysson Edward Franco da Rocha dos Santos",
@@ -656,6 +1091,17 @@
       "anytime_pct": 36.9,
       "season_goals": 9,
       "season_xg": 6.6,
+      "pen_taker": false
+    },
+    {
+      "player": "Paris Brunner",
+      "team": "AS Monaco",
+      "opponent": "Nice",
+      "league": "Ligue 1",
+      "lambda": 0.46,
+      "anytime_pct": 36.9,
+      "season_goals": 4,
+      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -692,6 +1138,39 @@
       "pen_taker": true
     },
     {
+      "player": "Amine El Ouazzani",
+      "team": "Angers",
+      "opponent": "Toulouse",
+      "league": "Ligue 1",
+      "lambda": 0.44,
+      "anytime_pct": 35.6,
+      "season_goals": 6,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Ludovic Ajorque",
+      "team": "Brest",
+      "opponent": "Marseille",
+      "league": "Ligue 1",
+      "lambda": 0.43,
+      "anytime_pct": 34.9,
+      "season_goals": 6,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Cameron Archer",
+      "team": "AJ Auxerre",
+      "opponent": "Lorient",
+      "league": "Ligue 1",
+      "lambda": 0.43,
+      "anytime_pct": 34.9,
+      "season_goals": 7,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
       "player": "Brian Brobbey",
       "team": "Sunderland",
       "opponent": "Everton",
@@ -700,105 +1179,6 @@
       "anytime_pct": 34.3,
       "season_goals": 3,
       "season_xg": 4.21,
-      "pen_taker": false
-    },
-    {
-      "player": "Wilson Isidor",
-      "team": "Sunderland",
-      "opponent": "Everton",
-      "league": "Premier League",
-      "lambda": 0.41,
-      "anytime_pct": 33.6,
-      "season_goals": 3,
-      "season_xg": 3.72,
-      "pen_taker": false
-    },
-    {
-      "player": "Zian Flemming",
-      "team": "Ipswich Town",
-      "opponent": "Brentford",
-      "league": "Premier League",
-      "lambda": 0.4,
-      "anytime_pct": 33.0,
-      "season_goals": 2,
-      "season_xg": 2.07,
-      "pen_taker": false
-    },
-    {
-      "player": "Matias Fernandez-Pardo",
-      "team": "Newcastle United",
-      "opponent": "Manchester City",
-      "league": "Premier League",
-      "lambda": 0.4,
-      "anytime_pct": 33.0,
-      "season_goals": 3,
-      "season_xg": 1.55,
-      "pen_taker": false
-    },
-    {
-      "player": "Rayan Cherki",
-      "team": "Manchester City",
-      "opponent": "Newcastle United",
-      "league": "Premier League",
-      "lambda": 0.4,
-      "anytime_pct": 33.0,
-      "season_goals": 5,
-      "season_xg": 2.21,
-      "pen_taker": false
-    },
-    {
-      "player": "Kevin Schade",
-      "team": "Brentford",
-      "opponent": "Ipswich Town",
-      "league": "Premier League",
-      "lambda": 0.39,
-      "anytime_pct": 32.3,
-      "season_goals": 4,
-      "season_xg": 3.82,
-      "pen_taker": false
-    },
-    {
-      "player": "Rodrigo Muniz Carvalho",
-      "team": "Fulham",
-      "opponent": "Brighton & Hove Albion",
-      "league": "Premier League",
-      "lambda": 0.37,
-      "anytime_pct": 30.9,
-      "season_goals": 4,
-      "season_xg": 2.88,
-      "pen_taker": true
-    },
-    {
-      "player": "Dominic Solanke-Mitchell",
-      "team": "Tottenham Hotspur",
-      "opponent": "AFC Bournemouth",
-      "league": "Premier League",
-      "lambda": 0.36,
-      "anytime_pct": 30.2,
-      "season_goals": 2,
-      "season_xg": 4.39,
-      "pen_taker": true
-    },
-    {
-      "player": "Francisco Evanilson de Lima Barbosa",
-      "team": "AFC Bournemouth",
-      "opponent": "Tottenham Hotspur",
-      "league": "Premier League",
-      "lambda": 0.34,
-      "anytime_pct": 28.8,
-      "season_goals": 6,
-      "season_xg": 6.11,
-      "pen_taker": false
-    },
-    {
-      "player": "Charalampos Kostoulas",
-      "team": "Brighton & Hove Albion",
-      "opponent": "Fulham",
-      "league": "Premier League",
-      "lambda": 0.33,
-      "anytime_pct": 28.1,
-      "season_goals": 4,
-      "season_xg": 3.81,
       "pen_taker": false
     }
   ]
