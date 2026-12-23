@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T08:44:12.586250+00:00",
+  "generated_at_utc": "2026-12-23T12:39:28.356651+00:00",
   "total_matches": 12,
   "matches": [
     {
@@ -557,6 +557,84 @@
       ]
     },
     {
+      "id": "401878731",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-26T15:00Z",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "AFC Bournemouth",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "home_rank": 12,
+      "away_rank": 11,
+      "home_form": "LLDDW",
+      "away_form": "DLLLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "S\u00e1vio Moreira de Oliveira (Hamstring injury - Unknown return date)"
+      ],
+      "away_injuries": [],
+      "prediction": "Tottenham Hotspur Win",
+      "prediction_pct": 39.7,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 39.7,
+        "draw_pct": 32.2,
+        "away_win_pct": 28.1,
+        "over_25_pct": 33.9,
+        "btts_pct": 41.9,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.14,
+        "expected_goals_away": 0.92
+      },
+      "top_scorers": [
+        {
+          "player": "James Maddison",
+          "team": "Tottenham Hotspur",
+          "opponent": "AFC Bournemouth",
+          "league": "Premier League",
+          "lambda": 0.45,
+          "anytime_pct": 36.2,
+          "season_goals": 4,
+          "season_xg": 1.95,
+          "pen_taker": false
+        },
+        {
+          "player": "Dominic Solanke-Mitchell",
+          "team": "Tottenham Hotspur",
+          "opponent": "AFC Bournemouth",
+          "league": "Premier League",
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
+          "season_goals": 2,
+          "season_xg": 4.39,
+          "pen_taker": true
+        },
+        {
+          "player": "Francisco Evanilson de Lima Barbosa",
+          "team": "AFC Bournemouth",
+          "opponent": "Tottenham Hotspur",
+          "league": "Premier League",
+          "lambda": 0.34,
+          "anytime_pct": 28.8,
+          "season_goals": 6,
+          "season_xg": 6.11,
+          "pen_taker": false
+        },
+        {
+          "player": "Marcus Tavernier",
+          "team": "AFC Bournemouth",
+          "opponent": "Tottenham Hotspur",
+          "league": "Premier League",
+          "lambda": 0.31,
+          "anytime_pct": 26.7,
+          "season_goals": 6,
+          "season_xg": 4.93,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401878732",
       "league": "Premier League",
       "kickoff_utc": "2026-12-26T20:00Z",
@@ -631,85 +709,6 @@
           "anytime_pct": 33.0,
           "season_goals": 5,
           "season_xg": 2.21,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401878731",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-26T15:00Z",
-      "home_team": "Tottenham Hotspur",
-      "away_team": "AFC Bournemouth",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "home_rank": 12,
-      "away_rank": 11,
-      "home_form": "LLDDW",
-      "away_form": "DLLLL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "S\u00e1vio Moreira de Oliveira (Hamstring injury - Unknown return date)",
-        "Luca Williams-Barnett (Fatigue - Expected back 26 Dec)"
-      ],
-      "away_injuries": [],
-      "prediction": "Tottenham Hotspur Win",
-      "prediction_pct": 38.8,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 38.8,
-        "draw_pct": 32.5,
-        "away_win_pct": 28.6,
-        "over_25_pct": 33.1,
-        "btts_pct": 41.4,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.11,
-        "expected_goals_away": 0.92
-      },
-      "top_scorers": [
-        {
-          "player": "James Maddison",
-          "team": "Tottenham Hotspur",
-          "opponent": "AFC Bournemouth",
-          "league": "Premier League",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
-          "season_goals": 4,
-          "season_xg": 1.95,
-          "pen_taker": false
-        },
-        {
-          "player": "Dominic Solanke-Mitchell",
-          "team": "Tottenham Hotspur",
-          "opponent": "AFC Bournemouth",
-          "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 2,
-          "season_xg": 4.39,
-          "pen_taker": true
-        },
-        {
-          "player": "Francisco Evanilson de Lima Barbosa",
-          "team": "AFC Bournemouth",
-          "opponent": "Tottenham Hotspur",
-          "league": "Premier League",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
-          "season_goals": 6,
-          "season_xg": 6.11,
-          "pen_taker": false
-        },
-        {
-          "player": "Marcus Tavernier",
-          "team": "AFC Bournemouth",
-          "opponent": "Tottenham Hotspur",
-          "league": "Premier League",
-          "lambda": 0.31,
-          "anytime_pct": 26.7,
-          "season_goals": 6,
-          "season_xg": 4.93,
           "pen_taker": false
         }
       ]
@@ -890,9 +889,9 @@
       "lineups_confirmed": false,
       "home_injuries": [
         "Tim Iroegbunam (Hamstring injury - Unknown return date)",
-        "Ryan Giles (Calf injury - Expected back 26 Dec)",
-        "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
-        "Oli McBurnie (Thigh injury - Unknown return date)"
+        "Lewie Coyle (Concussion - Expected back 29 Dec)",
+        "Ryan Giles (Calf injury - 50% chance of playing)",
+        "Liam Millar (Has joined Birmingham on loan for the rest of the season)"
       ],
       "away_injuries": [
         "Virgil van Dijk (Knee injury - 25% chance of playing)",
@@ -900,16 +899,16 @@
         "Ronald Araujo (Suspended until 30 Dec)"
       ],
       "prediction": "Hull City Win",
-      "prediction_pct": 36.8,
+      "prediction_pct": 36.2,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 36.8,
-        "draw_pct": 33.3,
-        "away_win_pct": 29.9,
-        "over_25_pct": 31.1,
-        "btts_pct": 39.8,
+        "home_win_pct": 36.2,
+        "draw_pct": 33.5,
+        "away_win_pct": 30.2,
+        "over_25_pct": 30.6,
+        "btts_pct": 39.5,
         "projected_score": "0-0",
-        "expected_goals_home": 1.04,
+        "expected_goals_home": 1.03,
         "expected_goals_away": 0.91
       },
       "top_scorers": [
@@ -1105,6 +1104,17 @@
       "pen_taker": false
     },
     {
+      "player": "James Maddison",
+      "team": "Tottenham Hotspur",
+      "opponent": "AFC Bournemouth",
+      "league": "Premier League",
+      "lambda": 0.45,
+      "anytime_pct": 36.2,
+      "season_goals": 4,
+      "season_xg": 1.95,
+      "pen_taker": false
+    },
+    {
       "player": "Alexander Isak",
       "team": "Liverpool",
       "opponent": "Hull City",
@@ -1113,17 +1123,6 @@
       "anytime_pct": 36.2,
       "season_goals": 7,
       "season_xg": 8.16,
-      "pen_taker": false
-    },
-    {
-      "player": "James Maddison",
-      "team": "Tottenham Hotspur",
-      "opponent": "AFC Bournemouth",
-      "league": "Premier League",
-      "lambda": 0.44,
-      "anytime_pct": 35.6,
-      "season_goals": 4,
-      "season_xg": 1.95,
       "pen_taker": false
     },
     {
