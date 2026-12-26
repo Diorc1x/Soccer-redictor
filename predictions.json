@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T08:31:35.956056+00:00",
+  "generated_at_utc": "2026-12-26T12:30:07.420913+00:00",
   "total_matches": 18,
   "matches": [
     {
@@ -1199,87 +1199,86 @@
       ]
     },
     {
-      "id": "401879190",
+      "id": "401878737",
       "league": "Premier League",
-      "kickoff_utc": "2026-12-29T19:30Z",
-      "home_team": "Hull City",
+      "kickoff_utc": "2026-12-26T12:30Z",
+      "home_team": "Aston Villa",
       "away_team": "Leeds United",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "home_rank": 9,
+      "home_rank": 7,
       "away_rank": 5,
-      "home_form": "LWWDW",
+      "home_form": "WWDDW",
       "away_form": "WDWLW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
-        "Tim Iroegbunam (Hamstring injury - Unknown return date)",
-        "Lewie Coyle (Concussion - Expected back 29 Dec)",
-        "Ryan Giles (Calf injury - 50% chance of playing)",
-        "Liam Millar (Has joined Birmingham on loan for the rest of the season)"
+        "Victor Lindel\u00f6f (Hamstring injury - Expected back 2 Jan)",
+        "Joao Gomes (Suspended until 2 Jan)",
+        "Leon Goretzka (Unspecified injury - Expected back 16 Jan)"
       ],
       "away_injuries": [
         "Gabriel Gudmundsson (Groin injury - 50% chance of playing)",
         "Anton Stach (Knock - 50% chance of playing)",
-        "Noah Okafor (Thigh injury - 50% chance of playing)",
-        "Brenden Aaronson (Foot injury - Unknown return date)"
+        "Brenden Aaronson (Foot injury - Unknown return date)",
+        "Ethan Ampadu (Suspended until 29 Dec)"
       ],
-      "prediction": "Draw",
-      "prediction_pct": 36.3,
+      "prediction": "Leeds United Win",
+      "prediction_pct": 36.4,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 30.7,
-        "draw_pct": 36.3,
-        "away_win_pct": 33.0,
-        "over_25_pct": 23.9,
-        "btts_pct": 33.5,
-        "projected_score": "0-0",
-        "expected_goals_home": 0.82,
-        "expected_goals_away": 0.86
+        "home_win_pct": 33.4,
+        "draw_pct": 30.2,
+        "away_win_pct": 36.4,
+        "over_25_pct": 41.3,
+        "btts_pct": 48.4,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.14,
+        "expected_goals_away": 1.2
       },
       "top_scorers": [
         {
           "player": "Dominic Calvert-Lewin",
           "team": "Leeds United",
-          "opponent": "Hull City",
+          "opponent": "Aston Villa",
           "league": "Premier League",
-          "lambda": 0.53,
-          "anytime_pct": 41.1,
+          "lambda": 0.62,
+          "anytime_pct": 46.2,
           "season_goals": 9,
           "season_xg": 10.13,
           "pen_taker": true
         },
         {
-          "player": "Mohamed Belloumi",
-          "team": "Hull City",
+          "player": "Alysson Edward Franco da Rocha dos Santos",
+          "team": "Aston Villa",
           "opponent": "Leeds United",
           "league": "Premier League",
-          "lambda": 0.23,
-          "anytime_pct": 20.5,
-          "season_goals": 4,
-          "season_xg": 3.31,
+          "lambda": 0.52,
+          "anytime_pct": 40.5,
+          "season_goals": 8,
+          "season_xg": 2.57,
           "pen_taker": false
         },
         {
-          "player": "Mohamed-Ali Cho",
-          "team": "Hull City",
+          "player": "Nicolas Jackson",
+          "team": "Aston Villa",
           "opponent": "Leeds United",
           "league": "Premier League",
-          "lambda": 0.23,
-          "anytime_pct": 20.5,
-          "season_goals": 1,
-          "season_xg": 1.11,
+          "lambda": 0.46,
+          "anytime_pct": 36.9,
+          "season_goals": 9,
+          "season_xg": 6.6,
           "pen_taker": false
         },
         {
-          "player": "Sean Longstaff",
+          "player": "Noah Okafor",
           "team": "Leeds United",
-          "opponent": "Hull City",
+          "opponent": "Aston Villa",
           "league": "Premier League",
-          "lambda": 0.18,
-          "anytime_pct": 16.5,
-          "season_goals": 2,
-          "season_xg": 1.11,
+          "lambda": 0.28,
+          "anytime_pct": 24.4,
+          "season_goals": 4,
+          "season_xg": 1.4,
           "pen_taker": false
         }
       ]
@@ -1370,86 +1369,87 @@
       ]
     },
     {
-      "id": "401878737",
+      "id": "401879190",
       "league": "Premier League",
-      "kickoff_utc": "2026-12-26T12:30Z",
-      "home_team": "Aston Villa",
+      "kickoff_utc": "2026-12-29T19:30Z",
+      "home_team": "Hull City",
       "away_team": "Leeds United",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "home_rank": 7,
+      "home_rank": 9,
       "away_rank": 5,
-      "home_form": "WWDDW",
+      "home_form": "LWWDW",
       "away_form": "WDWLW",
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
       "home_injuries": [
-        "Victor Lindel\u00f6f (Hamstring injury - Expected back 2 Jan)",
-        "Joao Gomes (Suspended until 2 Jan)",
-        "Leon Goretzka (Unspecified injury - Expected back 16 Jan)"
+        "Tim Iroegbunam (Hamstring injury - Unknown return date)",
+        "Lewie Coyle (Concussion - Expected back 29 Dec)",
+        "Ryan Giles (Calf injury - 50% chance of playing)",
+        "Liam Millar (Has joined Birmingham on loan for the rest of the season)"
       ],
       "away_injuries": [
         "Gabriel Gudmundsson (Groin injury - 50% chance of playing)",
         "Anton Stach (Knock - 50% chance of playing)",
-        "Noah Okafor (Thigh injury - 50% chance of playing)",
-        "Brenden Aaronson (Foot injury - Unknown return date)"
+        "Brenden Aaronson (Foot injury - Unknown return date)",
+        "Ethan Ampadu (Suspended until 29 Dec)"
       ],
-      "prediction": "Leeds United Win",
-      "prediction_pct": 35.4,
+      "prediction": "Draw",
+      "prediction_pct": 36.0,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 34.1,
-        "draw_pct": 30.5,
-        "away_win_pct": 35.4,
-        "over_25_pct": 40.4,
-        "btts_pct": 47.8,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.14,
-        "expected_goals_away": 1.16
+        "home_win_pct": 30.2,
+        "draw_pct": 36.0,
+        "away_win_pct": 33.9,
+        "over_25_pct": 24.6,
+        "btts_pct": 34.1,
+        "projected_score": "0-0",
+        "expected_goals_home": 0.82,
+        "expected_goals_away": 0.89
       },
       "top_scorers": [
         {
           "player": "Dominic Calvert-Lewin",
           "team": "Leeds United",
-          "opponent": "Aston Villa",
+          "opponent": "Hull City",
           "league": "Premier League",
-          "lambda": 0.61,
-          "anytime_pct": 45.7,
+          "lambda": 0.54,
+          "anytime_pct": 41.7,
           "season_goals": 9,
           "season_xg": 10.13,
           "pen_taker": true
         },
         {
-          "player": "Alysson Edward Franco da Rocha dos Santos",
-          "team": "Aston Villa",
-          "opponent": "Leeds United",
+          "player": "Noah Okafor",
+          "team": "Leeds United",
+          "opponent": "Hull City",
           "league": "Premier League",
-          "lambda": 0.52,
-          "anytime_pct": 40.5,
-          "season_goals": 8,
-          "season_xg": 2.57,
+          "lambda": 0.24,
+          "anytime_pct": 21.3,
+          "season_goals": 4,
+          "season_xg": 1.4,
           "pen_taker": false
         },
         {
-          "player": "Nicolas Jackson",
-          "team": "Aston Villa",
-          "opponent": "Leeds United",
-          "league": "Premier League",
-          "lambda": 0.46,
-          "anytime_pct": 36.9,
-          "season_goals": 9,
-          "season_xg": 6.6,
-          "pen_taker": false
-        },
-        {
-          "player": "Johan Manzambi",
-          "team": "Aston Villa",
+          "player": "Mohamed Belloumi",
+          "team": "Hull City",
           "opponent": "Leeds United",
           "league": "Premier League",
           "lambda": 0.23,
           "anytime_pct": 20.5,
-          "season_goals": 3,
-          "season_xg": 2.69,
+          "season_goals": 4,
+          "season_xg": 3.31,
+          "pen_taker": false
+        },
+        {
+          "player": "Mohamed-Ali Cho",
+          "team": "Hull City",
+          "opponent": "Leeds United",
+          "league": "Premier League",
+          "lambda": 0.23,
+          "anytime_pct": 20.5,
+          "season_goals": 1,
+          "season_xg": 1.11,
           "pen_taker": false
         }
       ]
@@ -1556,6 +1556,17 @@
       "pen_taker": false
     },
     {
+      "player": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "opponent": "Aston Villa",
+      "league": "Premier League",
+      "lambda": 0.62,
+      "anytime_pct": 46.2,
+      "season_goals": 9,
+      "season_xg": 10.13,
+      "pen_taker": true
+    },
+    {
       "player": "Elye Wahi",
       "team": "Nice",
       "opponent": "AS Monaco",
@@ -1578,17 +1589,6 @@
       "pen_taker": false
     },
     {
-      "player": "Dominic Calvert-Lewin",
-      "team": "Leeds United",
-      "opponent": "Aston Villa",
-      "league": "Premier League",
-      "lambda": 0.61,
-      "anytime_pct": 45.7,
-      "season_goals": 9,
-      "season_xg": 10.13,
-      "pen_taker": true
-    },
-    {
       "player": "Thierno Barry",
       "team": "Everton",
       "opponent": "Manchester City",
@@ -1604,8 +1604,8 @@
       "team": "Leeds United",
       "opponent": "Hull City",
       "league": "Premier League",
-      "lambda": 0.53,
-      "anytime_pct": 41.1,
+      "lambda": 0.54,
+      "anytime_pct": 41.7,
       "season_goals": 9,
       "season_xg": 10.13,
       "pen_taker": true
