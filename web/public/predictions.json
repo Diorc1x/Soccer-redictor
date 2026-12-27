@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-27T12:29:49.429344+00:00",
-  "total_matches": 27,
+  "generated_at_utc": "2026-12-27T16:25:32.808793+00:00",
+  "total_matches": 26,
   "matches": [
     {
       "id": "401875014",
@@ -260,8 +260,8 @@
         "home_win_pct": 12.5,
         "draw_pct": 18.5,
         "away_win_pct": 69.0,
-        "over_25_pct": 65.9,
-        "btts_pct": 57.0,
+        "over_25_pct": 65.7,
+        "btts_pct": 56.9,
         "projected_score": "0-2",
         "expected_goals_home": 0.96,
         "expected_goals_away": 2.43
@@ -279,17 +279,6 @@
           "pen_taker": false
         },
         {
-          "player": "Viktor Gy\u00f6keres",
-          "team": "Arsenal",
-          "opponent": "Crystal Palace",
-          "league": "Premier League",
-          "lambda": 0.41,
-          "anytime_pct": 33.6,
-          "season_goals": 0,
-          "season_xg": 2.02,
-          "pen_taker": false
-        },
-        {
           "player": "Eddie Nketiah",
           "team": "Crystal Palace",
           "opponent": "Arsenal",
@@ -298,6 +287,17 @@
           "anytime_pct": 33.0,
           "season_goals": 1,
           "season_xg": 2.15,
+          "pen_taker": false
+        },
+        {
+          "player": "Viktor Gy\u00f6keres",
+          "team": "Arsenal",
+          "opponent": "Crystal Palace",
+          "league": "Premier League",
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
+          "season_goals": 0,
+          "season_xg": 2.02,
           "pen_taker": false
         },
         {
@@ -390,6 +390,90 @@
       ]
     },
     {
+      "id": "401878730",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-30T19:30Z",
+      "home_team": "Coventry City",
+      "away_team": "Brentford",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "home_rank": 16,
+      "away_rank": 7,
+      "home_form": "LDLLW",
+      "away_form": "DLWDD",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Taiwo Awoniyi (Ankle injury - Unknown return date)",
+        "Caleb Yirenkyi (Suspended until 2 Jan)"
+      ],
+      "away_injuries": [
+        "Nathan Collins (Knee injury - Unknown return date)",
+        "Aaron Hickey (Hamstring injury - Unknown return date)",
+        "Jannik Schuster (Ankle injury - Unknown return date)",
+        "Callum Wilson (Hamstring injury - Unknown return date)"
+      ],
+      "prediction": "Brentford Win",
+      "prediction_pct": 63.1,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 14.4,
+        "draw_pct": 22.4,
+        "away_win_pct": 63.1,
+        "over_25_pct": 53.6,
+        "btts_pct": 49.9,
+        "projected_score": "0-2",
+        "expected_goals_home": 0.84,
+        "expected_goals_away": 1.98
+      },
+      "top_scorers": [
+        {
+          "player": "Igor Thiago Nascimento Rodrigues",
+          "team": "Brentford",
+          "opponent": "Coventry City",
+          "league": "Premier League",
+          "lambda": 0.47,
+          "anytime_pct": 37.5,
+          "season_goals": 3,
+          "season_xg": 6.6,
+          "pen_taker": true
+        },
+        {
+          "player": "Kevin Schade",
+          "team": "Brentford",
+          "opponent": "Coventry City",
+          "league": "Premier League",
+          "lambda": 0.38,
+          "anytime_pct": 31.6,
+          "season_goals": 4,
+          "season_xg": 3.92,
+          "pen_taker": false
+        },
+        {
+          "player": "Dango Ouattara",
+          "team": "Brentford",
+          "opponent": "Coventry City",
+          "league": "Premier League",
+          "lambda": 0.3,
+          "anytime_pct": 25.9,
+          "season_goals": 3,
+          "season_xg": 2.71,
+          "pen_taker": false
+        },
+        {
+          "player": "Brandon Thomas-Asante",
+          "team": "Coventry City",
+          "opponent": "Brentford",
+          "league": "Premier League",
+          "lambda": 0.28,
+          "anytime_pct": 24.4,
+          "season_goals": 2,
+          "season_xg": 3.98,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401879191",
       "league": "Premier League",
       "kickoff_utc": "2026-12-30T19:30Z",
@@ -418,11 +502,11 @@
         "home_win_pct": 12.6,
         "draw_pct": 24.9,
         "away_win_pct": 62.5,
-        "over_25_pct": 41.5,
-        "btts_pct": 39.3,
+        "over_25_pct": 41.4,
+        "btts_pct": 39.2,
         "projected_score": "0-1",
         "expected_goals_home": 0.63,
-        "expected_goals_away": 1.71
+        "expected_goals_away": 1.7
       },
       "top_scorers": [
         {
@@ -543,89 +627,6 @@
           "anytime_pct": 33.6,
           "season_goals": 7,
           "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401878730",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T19:30Z",
-      "home_team": "Coventry City",
-      "away_team": "Brentford",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "home_rank": 16,
-      "away_rank": 7,
-      "home_form": "DLLWL",
-      "away_form": "DLWDD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Taiwo Awoniyi (Ankle injury - Unknown return date)"
-      ],
-      "away_injuries": [
-        "Nathan Collins (Knee injury - Unknown return date)",
-        "Aaron Hickey (Hamstring injury - Unknown return date)",
-        "Jannik Schuster (Ankle injury - Unknown return date)",
-        "Callum Wilson (Hamstring injury - Unknown return date)"
-      ],
-      "prediction": "Brentford Win",
-      "prediction_pct": 61.5,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 15.5,
-        "draw_pct": 23.0,
-        "away_win_pct": 61.5,
-        "over_25_pct": 53.2,
-        "btts_pct": 50.6,
-        "projected_score": "0-2",
-        "expected_goals_home": 0.87,
-        "expected_goals_away": 1.94
-      },
-      "top_scorers": [
-        {
-          "player": "Igor Thiago Nascimento Rodrigues",
-          "team": "Brentford",
-          "opponent": "Coventry City",
-          "league": "Premier League",
-          "lambda": 0.46,
-          "anytime_pct": 36.9,
-          "season_goals": 3,
-          "season_xg": 6.6,
-          "pen_taker": true
-        },
-        {
-          "player": "Kevin Schade",
-          "team": "Brentford",
-          "opponent": "Coventry City",
-          "league": "Premier League",
-          "lambda": 0.37,
-          "anytime_pct": 30.9,
-          "season_goals": 4,
-          "season_xg": 3.92,
-          "pen_taker": false
-        },
-        {
-          "player": "Brandon Thomas-Asante",
-          "team": "Coventry City",
-          "opponent": "Brentford",
-          "league": "Premier League",
-          "lambda": 0.29,
-          "anytime_pct": 25.2,
-          "season_goals": 2,
-          "season_xg": 3.98,
-          "pen_taker": false
-        },
-        {
-          "player": "Dango Ouattara",
-          "team": "Brentford",
-          "opponent": "Coventry City",
-          "league": "Premier League",
-          "lambda": 0.29,
-          "anytime_pct": 25.2,
-          "season_goals": 3,
-          "season_xg": 2.71,
           "pen_taker": false
         }
       ]
@@ -778,6 +779,88 @@
           "anytime_pct": 18.1,
           "season_goals": 2,
           "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401879189",
+      "league": "Premier League",
+      "kickoff_utc": "2026-12-30T20:15Z",
+      "home_team": "Ipswich Town",
+      "away_team": "Chelsea",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "home_rank": 18,
+      "away_rank": 8,
+      "home_form": "DLLLL",
+      "away_form": "WLDWW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Exequiel Palacios (Hamstring injury - Unknown return date)"
+      ],
+      "away_injuries": [
+        "Reece James (Knee injury - Unknown return date)",
+        "Jorrel Hato (Back injury - Unknown return date)",
+        "Emmanuel Emegha (Hamstring injury - Unknown return date)"
+      ],
+      "prediction": "Chelsea Win",
+      "prediction_pct": 58.1,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 21.0,
+        "draw_pct": 21.0,
+        "away_win_pct": 58.1,
+        "over_25_pct": 70.2,
+        "btts_pct": 66.9,
+        "projected_score": "1-2",
+        "expected_goals_home": 1.34,
+        "expected_goals_away": 2.29
+      },
+      "top_scorers": [
+        {
+          "player": "Jo\u00e3o Pedro Junqueira de Jesus",
+          "team": "Chelsea",
+          "opponent": "Ipswich Town",
+          "league": "Premier League",
+          "lambda": 0.96,
+          "anytime_pct": 61.7,
+          "season_goals": 8,
+          "season_xg": 4.59,
+          "pen_taker": false
+        },
+        {
+          "player": "Zian Flemming",
+          "team": "Ipswich Town",
+          "opponent": "Chelsea",
+          "league": "Premier League",
+          "lambda": 0.44,
+          "anytime_pct": 35.6,
+          "season_goals": 2,
+          "season_xg": 2.07,
+          "pen_taker": false
+        },
+        {
+          "player": "Emersonn Correia da Silva",
+          "team": "Ipswich Town",
+          "opponent": "Chelsea",
+          "league": "Premier League",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 3,
+          "season_xg": 3.47,
+          "pen_taker": false
+        },
+        {
+          "player": "Est\u00eav\u00e3o Almeida de Oliveira Gon\u00e7alves",
+          "team": "Chelsea",
+          "opponent": "Ipswich Town",
+          "league": "Premier League",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 2,
+          "season_xg": 0.83,
           "pen_taker": false
         }
       ]
@@ -951,14 +1034,14 @@
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Manchester City Win",
-      "prediction_pct": 55.1,
+      "prediction_pct": 55.0,
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 20.9,
         "draw_pct": 24.0,
-        "away_win_pct": 55.1,
-        "over_25_pct": 57.5,
-        "btts_pct": 57.5,
+        "away_win_pct": 55.0,
+        "over_25_pct": 57.4,
+        "btts_pct": 57.4,
         "projected_score": "1-1",
         "expected_goals_home": 1.1,
         "expected_goals_away": 1.89
@@ -1108,14 +1191,14 @@
         "Malick Yalcouy\u00e9 (Knee injury - Unknown return date)"
       ],
       "prediction": "Brighton & Hove Albion Win",
-      "prediction_pct": 53.6,
+      "prediction_pct": 53.5,
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 16.4,
         "draw_pct": 30.1,
-        "away_win_pct": 53.6,
-        "over_25_pct": 32.0,
-        "btts_pct": 35.7,
+        "away_win_pct": 53.5,
+        "over_25_pct": 31.9,
+        "btts_pct": 35.6,
         "projected_score": "0-1",
         "expected_goals_home": 0.63,
         "expected_goals_away": 1.36
@@ -1168,172 +1251,6 @@
       ]
     },
     {
-      "id": "401879189",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-30T20:15Z",
-      "home_team": "Ipswich Town",
-      "away_team": "Chelsea",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "home_rank": 18,
-      "away_rank": 10,
-      "home_form": "DLLLL",
-      "away_form": "LDWWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Exequiel Palacios (Hamstring injury - Unknown return date)"
-      ],
-      "away_injuries": [
-        "Reece James (Knee injury - Unknown return date)",
-        "Jorrel Hato (Back injury - Unknown return date)",
-        "Levi Samuels Colwill (Suspended until 30 Dec)",
-        "Emmanuel Emegha (Hamstring injury - Unknown return date)"
-      ],
-      "prediction": "Chelsea Win",
-      "prediction_pct": 53.0,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 24.4,
-        "draw_pct": 22.6,
-        "away_win_pct": 53.0,
-        "over_25_pct": 66.9,
-        "btts_pct": 65.9,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.37,
-        "expected_goals_away": 2.07
-      },
-      "top_scorers": [
-        {
-          "player": "Jo\u00e3o Pedro Junqueira de Jesus",
-          "team": "Chelsea",
-          "opponent": "Ipswich Town",
-          "league": "Premier League",
-          "lambda": 0.68,
-          "anytime_pct": 49.3,
-          "season_goals": 5,
-          "season_xg": 3.08,
-          "pen_taker": false
-        },
-        {
-          "player": "Zian Flemming",
-          "team": "Ipswich Town",
-          "opponent": "Chelsea",
-          "league": "Premier League",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
-          "season_goals": 2,
-          "season_xg": 2.07,
-          "pen_taker": false
-        },
-        {
-          "player": "Emersonn Correia da Silva",
-          "team": "Ipswich Town",
-          "opponent": "Chelsea",
-          "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 3,
-          "season_xg": 3.47,
-          "pen_taker": false
-        },
-        {
-          "player": "Est\u00eav\u00e3o Almeida de Oliveira Gon\u00e7alves",
-          "team": "Chelsea",
-          "opponent": "Ipswich Town",
-          "league": "Premier League",
-          "lambda": 0.33,
-          "anytime_pct": 28.1,
-          "season_goals": 2,
-          "season_xg": 0.83,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401878736",
-      "league": "Premier League",
-      "kickoff_utc": "2026-12-27T14:00Z",
-      "home_team": "Coventry City",
-      "away_team": "Chelsea",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "home_rank": 16,
-      "away_rank": 10,
-      "home_form": "DLLWL",
-      "away_form": "LDWWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Taiwo Awoniyi (Ankle injury - Unknown return date)"
-      ],
-      "away_injuries": [
-        "Reece James (Knee injury - Unknown return date)",
-        "Jorrel Hato (Back injury - Unknown return date)",
-        "Levi Samuels Colwill (Suspended until 30 Dec)",
-        "Emmanuel Emegha (Hamstring injury - Unknown return date)"
-      ],
-      "prediction": "Chelsea Win",
-      "prediction_pct": 52.7,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 25.1,
-        "draw_pct": 22.2,
-        "away_win_pct": 52.7,
-        "over_25_pct": 69.1,
-        "btts_pct": 67.9,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.44,
-        "expected_goals_away": 2.13
-      },
-      "top_scorers": [
-        {
-          "player": "Jo\u00e3o Pedro Junqueira de Jesus",
-          "team": "Chelsea",
-          "opponent": "Coventry City",
-          "league": "Premier League",
-          "lambda": 0.69,
-          "anytime_pct": 49.8,
-          "season_goals": 5,
-          "season_xg": 3.08,
-          "pen_taker": false
-        },
-        {
-          "player": "Brandon Thomas-Asante",
-          "team": "Coventry City",
-          "opponent": "Chelsea",
-          "league": "Premier League",
-          "lambda": 0.38,
-          "anytime_pct": 31.6,
-          "season_goals": 2,
-          "season_xg": 3.98,
-          "pen_taker": false
-        },
-        {
-          "player": "Jack Rudoni",
-          "team": "Coventry City",
-          "opponent": "Chelsea",
-          "league": "Premier League",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
-          "season_goals": 4,
-          "season_xg": 3.51,
-          "pen_taker": true
-        },
-        {
-          "player": "Est\u00eav\u00e3o Almeida de Oliveira Gon\u00e7alves",
-          "team": "Chelsea",
-          "opponent": "Coventry City",
-          "league": "Premier League",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
-          "season_goals": 2,
-          "season_xg": 0.83,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401879187",
       "league": "Premier League",
       "kickoff_utc": "2026-12-30T19:30Z",
@@ -1341,7 +1258,7 @@
       "away_team": "Nottingham Forest",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "home_rank": 9,
+      "home_rank": 10,
       "away_rank": 13,
       "home_form": "LWWLW",
       "away_form": "DDDDW",
@@ -1358,13 +1275,13 @@
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 50.7,
-        "draw_pct": 27.1,
+        "draw_pct": 27.2,
         "away_win_pct": 22.1,
-        "over_25_pct": 46.8,
-        "btts_pct": 50.2,
+        "over_25_pct": 46.7,
+        "btts_pct": 50.1,
         "projected_score": "1-1",
         "expected_goals_home": 1.58,
-        "expected_goals_away": 0.97
+        "expected_goals_away": 0.96
       },
       "top_scorers": [
         {
@@ -1519,10 +1436,10 @@
         "home_win_pct": 30.0,
         "draw_pct": 25.4,
         "away_win_pct": 44.6,
-        "over_25_pct": 59.2,
-        "btts_pct": 61.8,
+        "over_25_pct": 59.1,
+        "btts_pct": 61.7,
         "projected_score": "1-1",
-        "expected_goals_home": 1.37,
+        "expected_goals_home": 1.36,
         "expected_goals_away": 1.7
       },
       "top_scorers": [
@@ -1585,7 +1502,7 @@
       "home_form": "LLDWL",
       "away_form": "DDDDW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Carlos Baleba (Hamstring injury - Expected back 1 Feb)",
         "Matthijs de Ligt (Unspecified injury - 25% chance of playing)",
@@ -1600,13 +1517,13 @@
       "confidence": "Low",
       "probabilities": {
         "home_win_pct": 29.1,
-        "draw_pct": 27.8,
+        "draw_pct": 27.9,
         "away_win_pct": 43.1,
-        "over_25_pct": 48.9,
-        "btts_pct": 53.9,
+        "over_25_pct": 48.8,
+        "btts_pct": 53.8,
         "projected_score": "1-1",
         "expected_goals_home": 1.16,
-        "expected_goals_away": 1.47
+        "expected_goals_away": 1.46
       },
       "top_scorers": [
         {
@@ -1686,8 +1603,8 @@
         "home_win_pct": 42.0,
         "draw_pct": 28.1,
         "away_win_pct": 29.9,
-        "over_25_pct": 48.4,
-        "btts_pct": 53.6,
+        "over_25_pct": 48.3,
+        "btts_pct": 53.5,
         "projected_score": "1-1",
         "expected_goals_home": 1.43,
         "expected_goals_away": 1.17
@@ -1842,14 +1759,14 @@
         "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
       ],
       "prediction": "Manchester United Win",
-      "prediction_pct": 38.7,
+      "prediction_pct": 38.6,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 38.7,
+        "home_win_pct": 38.6,
         "draw_pct": 29.5,
         "away_win_pct": 31.8,
-        "over_25_pct": 43.6,
-        "btts_pct": 50.2,
+        "over_25_pct": 43.5,
+        "btts_pct": 50.1,
         "projected_score": "1-1",
         "expected_goals_home": 1.28,
         "expected_goals_away": 1.14
@@ -1985,7 +1902,7 @@
       "away_team": "Leeds United",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "home_rank": 8,
+      "home_rank": 9,
       "away_rank": 6,
       "home_form": "DLWWD",
       "away_form": "LWDWL",
@@ -2009,8 +1926,8 @@
         "home_win_pct": 32.2,
         "draw_pct": 36.3,
         "away_win_pct": 31.5,
-        "over_25_pct": 24.0,
-        "btts_pct": 33.6,
+        "over_25_pct": 23.9,
+        "btts_pct": 33.5,
         "projected_score": "0-0",
         "expected_goals_home": 0.85,
         "expected_goals_away": 0.84
@@ -2174,6 +2091,17 @@
       "pen_taker": false
     },
     {
+      "player": "Jo\u00e3o Pedro Junqueira de Jesus",
+      "team": "Chelsea",
+      "opponent": "Ipswich Town",
+      "league": "Premier League",
+      "lambda": 0.96,
+      "anytime_pct": 61.7,
+      "season_goals": 8,
+      "season_xg": 4.59,
+      "pen_taker": false
+    },
+    {
       "player": "Erling Haaland",
       "team": "Manchester City",
       "opponent": "Everton",
@@ -2215,28 +2143,6 @@
       "anytime_pct": 50.3,
       "season_goals": 5,
       "season_xg": 4.64,
-      "pen_taker": false
-    },
-    {
-      "player": "Jo\u00e3o Pedro Junqueira de Jesus",
-      "team": "Chelsea",
-      "opponent": "Coventry City",
-      "league": "Premier League",
-      "lambda": 0.69,
-      "anytime_pct": 49.8,
-      "season_goals": 5,
-      "season_xg": 3.08,
-      "pen_taker": false
-    },
-    {
-      "player": "Jo\u00e3o Pedro Junqueira de Jesus",
-      "team": "Chelsea",
-      "opponent": "Ipswich Town",
-      "league": "Premier League",
-      "lambda": 0.68,
-      "anytime_pct": 49.3,
-      "season_goals": 5,
-      "season_xg": 3.08,
       "pen_taker": false
     },
     {
@@ -2358,6 +2264,17 @@
       "anytime_pct": 41.7,
       "season_goals": 7,
       "season_xg": 9.79,
+      "pen_taker": false
+    },
+    {
+      "player": "Tijjani Noslin",
+      "team": "Lazio",
+      "opponent": "Fiorentina",
+      "league": "Serie A",
+      "lambda": 0.54,
+      "anytime_pct": 41.7,
+      "season_goals": 7,
+      "season_xg": null,
       "pen_taker": false
     }
   ]
