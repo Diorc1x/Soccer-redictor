@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T00:31:38.484218+00:00",
+  "generated_at_utc": "2026-12-27T04:39:13.005812+00:00",
   "total_matches": 18,
   "matches": [
     {
@@ -440,7 +440,7 @@
           "lambda": 0.91,
           "anytime_pct": 59.7,
           "season_goals": 16,
-          "season_xg": 13.46,
+          "season_xg": 13.43,
           "pen_taker": true
         },
         {
@@ -462,7 +462,7 @@
           "lambda": 0.45,
           "anytime_pct": 36.2,
           "season_goals": 5,
-          "season_xg": 2.44,
+          "season_xg": 2.52,
           "pen_taker": false
         },
         {
@@ -1475,7 +1475,7 @@
       "lambda": 0.91,
       "anytime_pct": 59.7,
       "season_goals": 16,
-      "season_xg": 13.46,
+      "season_xg": 13.43,
       "pen_taker": true
     },
     {
