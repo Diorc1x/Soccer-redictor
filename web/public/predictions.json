@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T00:34:32.795063+00:00",
+  "generated_at_utc": "2026-12-28T04:55:41.957082+00:00",
   "total_matches": 24,
   "matches": [
     {
@@ -507,10 +507,10 @@
           "team": "Arsenal",
           "opponent": "Fulham",
           "league": "Premier League",
-          "lambda": 0.45,
-          "anytime_pct": 36.2,
+          "lambda": 0.44,
+          "anytime_pct": 35.6,
           "season_goals": 7,
-          "season_xg": 5.48,
+          "season_xg": 5.35,
           "pen_taker": false
         },
         {
@@ -1375,10 +1375,10 @@
           "team": "Crystal Palace",
           "opponent": "AFC Bournemouth",
           "league": "Premier League",
-          "lambda": 0.42,
-          "anytime_pct": 34.3,
+          "lambda": 0.43,
+          "anytime_pct": 34.9,
           "season_goals": 1,
-          "season_xg": 2.28,
+          "season_xg": 2.33,
           "pen_taker": false
         },
         {
