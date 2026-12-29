@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T20:28:15.376145+00:00",
-  "total_matches": 24,
+  "generated_at_utc": "2026-12-29T01:01:57.947611+00:00",
+  "total_matches": 25,
   "matches": [
     {
       "id": "401875014",
@@ -294,13 +294,13 @@
           "pen_taker": false
         },
         {
-          "player": "Jacen Russell-Rowe",
+          "player": "Sion Oppong",
           "team": "Toulouse",
           "opponent": "Angers",
           "league": "Ligue 1",
-          "lambda": 0.27,
-          "anytime_pct": 23.7,
-          "season_goals": 3,
+          "lambda": 0.23,
+          "anytime_pct": 20.5,
+          "season_goals": 2,
           "season_xg": null,
           "pen_taker": false
         }
@@ -1006,6 +1006,86 @@
           "anytime_pct": 29.5,
           "season_goals": 1,
           "season_xg": 2.53,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401879182",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-01T20:00Z",
+      "home_team": "Leeds United",
+      "away_team": "Everton",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "home_rank": 6,
+      "away_rank": 14,
+      "home_form": "LWDWL",
+      "away_form": "LLWLD",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Gabriel Gudmundsson (Groin injury - 50% chance of playing)",
+        "Anton Stach (Knock - 50% chance of playing)",
+        "Brenden Aaronson (Foot injury - Unknown return date)"
+      ],
+      "away_injuries": [],
+      "prediction": "Leeds United Win",
+      "prediction_pct": 54.5,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 54.5,
+        "draw_pct": 29.5,
+        "away_win_pct": 16.0,
+        "over_25_pct": 33.1,
+        "btts_pct": 36.2,
+        "projected_score": "1-0",
+        "expected_goals_home": 1.39,
+        "expected_goals_away": 0.63
+      },
+      "top_scorers": [
+        {
+          "player": "Dominic Calvert-Lewin",
+          "team": "Leeds United",
+          "opponent": "Everton",
+          "league": "Premier League",
+          "lambda": 0.65,
+          "anytime_pct": 47.8,
+          "season_goals": 9,
+          "season_xg": 10.19,
+          "pen_taker": true
+        },
+        {
+          "player": "Thierno Barry",
+          "team": "Everton",
+          "opponent": "Leeds United",
+          "league": "Premier League",
+          "lambda": 0.44,
+          "anytime_pct": 35.6,
+          "season_goals": 7,
+          "season_xg": 10.0,
+          "pen_taker": true
+        },
+        {
+          "player": "Noah Okafor",
+          "team": "Leeds United",
+          "opponent": "Everton",
+          "league": "Premier League",
+          "lambda": 0.31,
+          "anytime_pct": 26.7,
+          "season_goals": 4,
+          "season_xg": 1.56,
+          "pen_taker": false
+        },
+        {
+          "player": "Lukas Nmecha",
+          "team": "Leeds United",
+          "opponent": "Everton",
+          "league": "Premier League",
+          "lambda": 0.2,
+          "anytime_pct": 18.1,
+          "season_goals": 0,
+          "season_xg": 1.0,
           "pen_taker": false
         }
       ]
@@ -1990,6 +2070,17 @@
       "pen_taker": false
     },
     {
+      "player": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "opponent": "Everton",
+      "league": "Premier League",
+      "lambda": 0.65,
+      "anytime_pct": 47.8,
+      "season_goals": 9,
+      "season_xg": 10.19,
+      "pen_taker": true
+    },
+    {
       "player": "Casper Tengstedt",
       "team": "Toulouse",
       "opponent": "Angers",
@@ -2097,17 +2188,6 @@
       "anytime_pct": 41.7,
       "season_goals": 7,
       "season_xg": 9.79,
-      "pen_taker": false
-    },
-    {
-      "player": "Tijjani Noslin",
-      "team": "Lazio",
-      "opponent": "Fiorentina",
-      "league": "Serie A",
-      "lambda": 0.54,
-      "anytime_pct": 41.7,
-      "season_goals": 7,
-      "season_xg": null,
       "pen_taker": false
     }
   ]
