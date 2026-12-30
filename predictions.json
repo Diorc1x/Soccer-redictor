@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-30T04:44:57.366040+00:00",
-  "total_matches": 29,
+  "generated_at_utc": "2026-12-30T08:44:42.753574+00:00",
+  "total_matches": 39,
   "matches": [
     {
       "id": "401878728",
@@ -59,7 +59,7 @@
           "lambda": 0.54,
           "anytime_pct": 41.7,
           "season_goals": 6,
-          "season_xg": 4.85,
+          "season_xg": 4.82,
           "pen_taker": false
         },
         {
@@ -67,10 +67,10 @@
           "team": "Brighton & Hove Albion",
           "opponent": "Manchester United",
           "league": "Premier League",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
+          "lambda": 0.45,
+          "anytime_pct": 36.2,
           "season_goals": 6,
-          "season_xg": 5.4,
+          "season_xg": 5.56,
           "pen_taker": true
         },
         {
@@ -83,6 +83,60 @@
           "season_goals": 7,
           "season_xg": 6.54,
           "pen_taker": true
+        }
+      ]
+    },
+    {
+      "id": "401915361",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T20:00Z",
+      "home_team": "Lille",
+      "away_team": "Slovan Bratislava",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+      "home_rank": 27,
+      "away_rank": 36,
+      "home_form": "WLWDL",
+      "away_form": "LLLLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Lille Win",
+      "prediction_pct": 79.0,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 79.0,
+        "draw_pct": 14.9,
+        "away_win_pct": 6.1,
+        "over_25_pct": 60.8,
+        "btts_pct": 42.0,
+        "projected_score": "2-0",
+        "expected_goals_home": 2.54,
+        "expected_goals_away": 0.6
+      },
+      "top_scorers": [
+        {
+          "player": "Ayase Ueda",
+          "team": "Lille",
+          "opponent": "Slovan Bratislava",
+          "league": "UEFA Champions League",
+          "lambda": 0.97,
+          "anytime_pct": 62.1,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Soriba Diaoune",
+          "team": "Lille",
+          "opponent": "Slovan Bratislava",
+          "league": "UEFA Champions League",
+          "lambda": 0.58,
+          "anytime_pct": 44.0,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
         }
       ]
     },
@@ -313,6 +367,82 @@
           "lambda": 0.46,
           "anytime_pct": 36.9,
           "season_goals": 9,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401915280",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T20:00Z",
+      "home_team": "Real Madrid",
+      "away_team": "LASK Linz",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+      "home_rank": 1,
+      "away_rank": 22,
+      "home_form": "WWWWD",
+      "away_form": "WDWDL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Real Madrid Win",
+      "prediction_pct": 71.2,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 71.2,
+        "draw_pct": 14.1,
+        "away_win_pct": 14.7,
+        "over_25_pct": 88.9,
+        "btts_pct": 79.3,
+        "projected_score": "3-1",
+        "expected_goals_home": 3.5,
+        "expected_goals_away": 1.69
+      },
+      "top_scorers": [
+        {
+          "player": "Kylian Mbapp\u00e9",
+          "team": "Real Madrid",
+          "opponent": "LASK Linz",
+          "league": "UEFA Champions League",
+          "lambda": 1.44,
+          "anytime_pct": 76.3,
+          "season_goals": 8,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Federico Valverde",
+          "team": "Real Madrid",
+          "opponent": "LASK Linz",
+          "league": "UEFA Champions League",
+          "lambda": 0.54,
+          "anytime_pct": 41.7,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Jude Bellingham",
+          "team": "Real Madrid",
+          "opponent": "LASK Linz",
+          "league": "UEFA Champions League",
+          "lambda": 0.54,
+          "anytime_pct": 41.7,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Florian Flecker",
+          "team": "LASK Linz",
+          "opponent": "Real Madrid",
+          "league": "UEFA Champions League",
+          "lambda": 0.52,
+          "anytime_pct": 40.5,
+          "season_goals": 2,
           "season_xg": null,
           "pen_taker": false
         }
@@ -563,6 +693,60 @@
       ]
     },
     {
+      "id": "401915363",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T17:45Z",
+      "home_team": "Galatasaray",
+      "away_team": "Feyenoord Rotterdam",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "home_rank": 12,
+      "away_rank": 34,
+      "home_form": "DWDWD",
+      "away_form": "LWLLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Galatasaray Win",
+      "prediction_pct": 69.6,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 69.6,
+        "draw_pct": 17.0,
+        "away_win_pct": 13.4,
+        "over_25_pct": 74.6,
+        "btts_pct": 65.0,
+        "projected_score": "2-1",
+        "expected_goals_home": 2.73,
+        "expected_goals_away": 1.17
+      },
+      "top_scorers": [
+        {
+          "player": "Alexey Batrakov",
+          "team": "Galatasaray",
+          "opponent": "Feyenoord Rotterdam",
+          "league": "UEFA Champions League",
+          "lambda": 0.81,
+          "anytime_pct": 55.5,
+          "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Baris Alper Yilmaz",
+          "team": "Galatasaray",
+          "opponent": "Feyenoord Rotterdam",
+          "league": "UEFA Champions League",
+          "lambda": 0.41,
+          "anytime_pct": 33.6,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401876361",
       "league": "Ligue 1",
       "kickoff_utc": "2027-01-02T20:00Z",
@@ -633,6 +817,82 @@
           "lambda": 0.27,
           "anytime_pct": 23.7,
           "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401884691",
+      "league": "Bundesliga",
+      "kickoff_utc": "2027-01-08T19:30Z",
+      "home_team": "Borussia Dortmund",
+      "away_team": "Mainz",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+      "home_rank": 3,
+      "away_rank": 12,
+      "home_form": "LWWWL",
+      "away_form": "DLWWL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Borussia Dortmund Win",
+      "prediction_pct": 63.0,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 63.0,
+        "draw_pct": 20.8,
+        "away_win_pct": 16.2,
+        "over_25_pct": 63.9,
+        "btts_pct": 59.1,
+        "projected_score": "2-1",
+        "expected_goals_home": 2.23,
+        "expected_goals_away": 1.06
+      },
+      "top_scorers": [
+        {
+          "player": "Felix Nmecha",
+          "team": "Borussia Dortmund",
+          "opponent": "Mainz",
+          "league": "Bundesliga",
+          "lambda": 0.64,
+          "anytime_pct": 47.3,
+          "season_goals": 7,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Serhou Guirassy",
+          "team": "Borussia Dortmund",
+          "opponent": "Mainz",
+          "league": "Bundesliga",
+          "lambda": 0.5,
+          "anytime_pct": 39.3,
+          "season_goals": 5,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Phillip Tietz",
+          "team": "Mainz",
+          "opponent": "Borussia Dortmund",
+          "league": "Bundesliga",
+          "lambda": 0.49,
+          "anytime_pct": 38.7,
+          "season_goals": 9,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "F\u00e1bio Silva",
+          "team": "Borussia Dortmund",
+          "opponent": "Mainz",
+          "league": "Bundesliga",
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
+          "season_goals": 4,
           "season_xg": null,
           "pen_taker": false
         }
@@ -1111,6 +1371,82 @@
       ]
     },
     {
+      "id": "401915278",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T20:00Z",
+      "home_team": "FC Porto",
+      "away_team": "Slavia Prague",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+      "home_rank": 14,
+      "away_rank": 32,
+      "home_form": "WWWWW",
+      "away_form": "WLLDL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "FC Porto Win",
+      "prediction_pct": 58.6,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 58.6,
+        "draw_pct": 21.5,
+        "away_win_pct": 19.9,
+        "over_25_pct": 66.7,
+        "btts_pct": 63.7,
+        "projected_score": "2-1",
+        "expected_goals_home": 2.2,
+        "expected_goals_away": 1.23
+      },
+      "top_scorers": [
+        {
+          "player": "Samu Aghehowa",
+          "team": "FC Porto",
+          "opponent": "Slavia Prague",
+          "league": "UEFA Champions League",
+          "lambda": 0.48,
+          "anytime_pct": 38.1,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "David Jur\u00e1sek",
+          "team": "Slavia Prague",
+          "opponent": "FC Porto",
+          "league": "UEFA Champions League",
+          "lambda": 0.42,
+          "anytime_pct": 34.3,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Danijel Sturm",
+          "team": "Slavia Prague",
+          "opponent": "FC Porto",
+          "league": "UEFA Champions League",
+          "lambda": 0.42,
+          "anytime_pct": 34.3,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Gabri Veiga",
+          "team": "FC Porto",
+          "opponent": "Slavia Prague",
+          "league": "UEFA Champions League",
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401874986",
       "league": "Serie A",
       "kickoff_utc": "2027-01-02T19:45Z",
@@ -1502,6 +1838,158 @@
       ]
     },
     {
+      "id": "401915362",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T20:00Z",
+      "home_team": "AEK Athens",
+      "away_team": "AS Roma",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "home_rank": 33,
+      "away_rank": 29,
+      "home_form": "DDWWD",
+      "away_form": "LLDLW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "AS Roma Win",
+      "prediction_pct": 49.1,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 28.6,
+        "draw_pct": 22.3,
+        "away_win_pct": 49.1,
+        "over_25_pct": 71.5,
+        "btts_pct": 70.7,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.59,
+        "expected_goals_away": 2.11
+      },
+      "top_scorers": [
+        {
+          "player": "Donyell Malen",
+          "team": "AS Roma",
+          "opponent": "AEK Athens",
+          "league": "UEFA Champions League",
+          "lambda": 0.87,
+          "anytime_pct": 58.1,
+          "season_goals": 5,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Mario Hermoso",
+          "team": "AS Roma",
+          "opponent": "AEK Athens",
+          "league": "UEFA Champions League",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Stavros Pilios",
+          "team": "AEK Athens",
+          "opponent": "AS Roma",
+          "league": "UEFA Champions League",
+          "lambda": 0.34,
+          "anytime_pct": 28.8,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Zini",
+          "team": "AEK Athens",
+          "opponent": "AS Roma",
+          "league": "UEFA Champions League",
+          "lambda": 0.34,
+          "anytime_pct": 28.8,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401915279",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T20:00Z",
+      "home_team": "Aston Villa",
+      "away_team": "Borussia Dortmund",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "home_rank": 10,
+      "away_rank": 6,
+      "home_form": "WWWDD",
+      "away_form": "LWWWL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Aston Villa Win",
+      "prediction_pct": 48.1,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 48.1,
+        "draw_pct": 24.7,
+        "away_win_pct": 27.3,
+        "over_25_pct": 60.4,
+        "btts_pct": 62.1,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.81,
+        "expected_goals_away": 1.32
+      },
+      "top_scorers": [
+        {
+          "player": "Serhou Guirassy",
+          "team": "Borussia Dortmund",
+          "opponent": "Aston Villa",
+          "league": "UEFA Champions League",
+          "lambda": 0.7,
+          "anytime_pct": 50.3,
+          "season_goals": 5,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Ross Barkley",
+          "team": "Aston Villa",
+          "opponent": "Borussia Dortmund",
+          "league": "UEFA Champions League",
+          "lambda": 0.56,
+          "anytime_pct": 42.9,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Nicolas Jackson",
+          "team": "Aston Villa",
+          "opponent": "Borussia Dortmund",
+          "league": "UEFA Champions League",
+          "lambda": 0.47,
+          "anytime_pct": 37.5,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Emiliano Buend\u00eda",
+          "team": "Aston Villa",
+          "opponent": "Borussia Dortmund",
+          "league": "UEFA Champions League",
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401879179",
       "league": "Premier League",
       "kickoff_utc": "2027-01-02T15:00Z",
@@ -1584,6 +2072,49 @@
       ]
     },
     {
+      "id": "401915364",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T17:45Z",
+      "home_team": "Bodo/Glimt",
+      "away_team": "Atl\u00e9tico Madrid",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+      "home_rank": 28,
+      "away_rank": 19,
+      "home_form": "WLWWW",
+      "away_form": "WWDDL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Atl\u00e9tico Madrid Win",
+      "prediction_pct": 47.3,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 24.1,
+        "draw_pct": 28.7,
+        "away_win_pct": 47.3,
+        "over_25_pct": 42.9,
+        "btts_pct": 48.0,
+        "projected_score": "1-1",
+        "expected_goals_home": 0.96,
+        "expected_goals_away": 1.44
+      },
+      "top_scorers": [
+        {
+          "player": "Juli\u00e1n \u00c1lvarez",
+          "team": "Atl\u00e9tico Madrid",
+          "opponent": "Bodo/Glimt",
+          "league": "UEFA Champions League",
+          "lambda": 0.34,
+          "anytime_pct": 28.8,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401876363",
       "league": "Ligue 1",
       "kickoff_utc": "2027-01-02T20:00Z",
@@ -1654,6 +2185,71 @@
           "lambda": 0.32,
           "anytime_pct": 27.4,
           "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401915359",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T20:00Z",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Club Brugge",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+      "home_rank": 23,
+      "away_rank": 15,
+      "home_form": "LWLLW",
+      "away_form": "DDWLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "VfB Stuttgart Win",
+      "prediction_pct": 43.3,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 43.3,
+        "draw_pct": 26.3,
+        "away_win_pct": 30.4,
+        "over_25_pct": 55.6,
+        "btts_pct": 59.1,
+        "projected_score": "1-1",
+        "expected_goals_home": 1.6,
+        "expected_goals_away": 1.31
+      },
+      "top_scorers": [
+        {
+          "player": "Nicolo Tresoldi",
+          "team": "Club Brugge",
+          "opponent": "VfB Stuttgart",
+          "league": "UEFA Champions League",
+          "lambda": 0.77,
+          "anytime_pct": 53.7,
+          "season_goals": 6,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Ermedin Demirovic",
+          "team": "VfB Stuttgart",
+          "opponent": "Club Brugge",
+          "league": "UEFA Champions League",
+          "lambda": 0.7,
+          "anytime_pct": 50.3,
+          "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Carlos Forbs",
+          "team": "Club Brugge",
+          "opponent": "VfB Stuttgart",
+          "league": "UEFA Champions League",
+          "lambda": 0.27,
+          "anytime_pct": 23.7,
+          "season_goals": 2,
           "season_xg": null,
           "pen_taker": false
         }
@@ -1994,6 +2590,82 @@
       ]
     },
     {
+      "id": "401915360",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T20:00Z",
+      "home_team": "Internazionale",
+      "away_team": "Liverpool",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "home_rank": 13,
+      "away_rank": 7,
+      "home_form": "LWDLD",
+      "away_form": "DWWDL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Internazionale Win",
+      "prediction_pct": 41.2,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 41.2,
+        "draw_pct": 21.7,
+        "away_win_pct": 37.1,
+        "over_25_pct": 77.0,
+        "btts_pct": 75.9,
+        "projected_score": "1-1",
+        "expected_goals_home": 2.08,
+        "expected_goals_away": 1.97
+      },
+      "top_scorers": [
+        {
+          "player": "Lautaro Mart\u00ednez",
+          "team": "Internazionale",
+          "opponent": "Liverpool",
+          "league": "UEFA Champions League",
+          "lambda": 0.8,
+          "anytime_pct": 55.1,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Carlos Augusto",
+          "team": "Internazionale",
+          "opponent": "Liverpool",
+          "league": "UEFA Champions League",
+          "lambda": 0.54,
+          "anytime_pct": 41.7,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Alexander Isak",
+          "team": "Liverpool",
+          "opponent": "Internazionale",
+          "league": "UEFA Champions League",
+          "lambda": 0.52,
+          "anytime_pct": 40.5,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Alexis Mac Allister",
+          "team": "Liverpool",
+          "opponent": "Internazionale",
+          "league": "UEFA Champions League",
+          "lambda": 0.43,
+          "anytime_pct": 34.9,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401882753",
       "league": "La Liga",
       "kickoff_utc": "2027-01-02T15:15Z",
@@ -2310,6 +2982,17 @@
   ],
   "top_goal_scorers": [
     {
+      "player": "Kylian Mbapp\u00e9",
+      "team": "Real Madrid",
+      "opponent": "LASK Linz",
+      "league": "UEFA Champions League",
+      "lambda": 1.44,
+      "anytime_pct": 76.3,
+      "season_goals": 8,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
       "player": "Raphinha",
       "team": "Barcelona",
       "opponent": "Espanyol",
@@ -2354,6 +3037,17 @@
       "pen_taker": false
     },
     {
+      "player": "Ayase Ueda",
+      "team": "Lille",
+      "opponent": "Slovan Bratislava",
+      "league": "UEFA Champions League",
+      "lambda": 0.97,
+      "anytime_pct": 62.1,
+      "season_goals": 3,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
       "player": "Jo\u00e3o Pedro Junqueira de Jesus",
       "team": "Chelsea",
       "opponent": "Ipswich Town",
@@ -2362,6 +3056,50 @@
       "anytime_pct": 60.9,
       "season_goals": 8,
       "season_xg": 4.56,
+      "pen_taker": false
+    },
+    {
+      "player": "Donyell Malen",
+      "team": "AS Roma",
+      "opponent": "AEK Athens",
+      "league": "UEFA Champions League",
+      "lambda": 0.87,
+      "anytime_pct": 58.1,
+      "season_goals": 5,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Alexey Batrakov",
+      "team": "Galatasaray",
+      "opponent": "Feyenoord Rotterdam",
+      "league": "UEFA Champions League",
+      "lambda": 0.81,
+      "anytime_pct": 55.5,
+      "season_goals": 4,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Lautaro Mart\u00ednez",
+      "team": "Internazionale",
+      "opponent": "Liverpool",
+      "league": "UEFA Champions League",
+      "lambda": 0.8,
+      "anytime_pct": 55.1,
+      "season_goals": 3,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Nicolo Tresoldi",
+      "team": "Club Brugge",
+      "opponent": "VfB Stuttgart",
+      "league": "UEFA Champions League",
+      "lambda": 0.77,
+      "anytime_pct": 53.7,
+      "season_goals": 6,
+      "season_xg": null,
       "pen_taker": false
     },
     {
@@ -2409,6 +3147,28 @@
       "pen_taker": true
     },
     {
+      "player": "Serhou Guirassy",
+      "team": "Borussia Dortmund",
+      "opponent": "Aston Villa",
+      "league": "UEFA Champions League",
+      "lambda": 0.7,
+      "anytime_pct": 50.3,
+      "season_goals": 5,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Ermedin Demirovic",
+      "team": "VfB Stuttgart",
+      "opponent": "Club Brugge",
+      "league": "UEFA Champions League",
+      "lambda": 0.7,
+      "anytime_pct": 50.3,
+      "season_goals": 4,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
       "player": "Lamine Yamal",
       "team": "Barcelona",
       "opponent": "Espanyol",
@@ -2420,6 +3180,17 @@
       "pen_taker": false
     },
     {
+      "player": "Felix Nmecha",
+      "team": "Borussia Dortmund",
+      "opponent": "Mainz",
+      "league": "Bundesliga",
+      "lambda": 0.64,
+      "anytime_pct": 47.3,
+      "season_goals": 7,
+      "season_xg": null,
+      "pen_taker": false
+    },
+    {
       "player": "Casper Tengstedt",
       "team": "Toulouse",
       "opponent": "Angers",
@@ -2427,105 +3198,6 @@
       "lambda": 0.63,
       "anytime_pct": 46.7,
       "season_goals": 6,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Elye Wahi",
-      "team": "Nice",
-      "opponent": "AS Monaco",
-      "league": "Ligue 1",
-      "lambda": 0.62,
-      "anytime_pct": 46.2,
-      "season_goals": 9,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Boulaye Dia",
-      "team": "Stade Rennais",
-      "opponent": "Troyes",
-      "league": "Ligue 1",
-      "lambda": 0.62,
-      "anytime_pct": 46.2,
-      "season_goals": 7,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Alysson Edward Franco da Rocha dos Santos",
-      "team": "Aston Villa",
-      "opponent": "AFC Bournemouth",
-      "league": "Premier League",
-      "lambda": 0.6,
-      "anytime_pct": 45.1,
-      "season_goals": 8,
-      "season_xg": 2.57,
-      "pen_taker": false
-    },
-    {
-      "player": "Christian Pulisic",
-      "team": "AC Milan",
-      "opponent": "Monza",
-      "league": "Serie A",
-      "lambda": 0.59,
-      "anytime_pct": 44.6,
-      "season_goals": 7,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Alysson Edward Franco da Rocha dos Santos",
-      "team": "Aston Villa",
-      "opponent": "Liverpool",
-      "league": "Premier League",
-      "lambda": 0.58,
-      "anytime_pct": 44.0,
-      "season_goals": 8,
-      "season_xg": 2.57,
-      "pen_taker": false
-    },
-    {
-      "player": "Ante Budimir",
-      "team": "Osasuna",
-      "opponent": "Real Sociedad",
-      "league": "La Liga",
-      "lambda": 0.58,
-      "anytime_pct": 44.0,
-      "season_goals": 10,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Kai Havertz",
-      "team": "Arsenal",
-      "opponent": "Ipswich Town",
-      "league": "Premier League",
-      "lambda": 0.57,
-      "anytime_pct": 43.4,
-      "season_goals": 7,
-      "season_xg": 5.35,
-      "pen_taker": false
-    },
-    {
-      "player": "Antonio Raimondo",
-      "team": "Frosinone",
-      "opponent": "AS Roma",
-      "league": "Serie A",
-      "lambda": 0.57,
-      "anytime_pct": 43.4,
-      "season_goals": 9,
-      "season_xg": null,
-      "pen_taker": false
-    },
-    {
-      "player": "Ferm\u00edn L\u00f3pez",
-      "team": "Barcelona",
-      "opponent": "Espanyol",
-      "league": "La Liga",
-      "lambda": 0.56,
-      "anytime_pct": 42.9,
-      "season_goals": 10,
       "season_xg": null,
       "pen_taker": false
     }
