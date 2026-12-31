@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T00:33:09.912327+00:00",
+  "generated_at_utc": "2026-12-31T04:45:03.795760+00:00",
   "total_matches": 48,
   "matches": [
     {
@@ -157,7 +157,7 @@
           "lambda": 0.33,
           "anytime_pct": 28.1,
           "season_goals": 8,
-          "season_xg": 7.56,
+          "season_xg": 7.5,
           "pen_taker": true
         }
       ]
@@ -208,6 +208,17 @@
           "pen_taker": false
         },
         {
+          "player": "Piero Hincapi\u00e9",
+          "team": "Arsenal",
+          "opponent": "Ipswich Town",
+          "league": "Premier League",
+          "lambda": 0.43,
+          "anytime_pct": 34.9,
+          "season_goals": 2,
+          "season_xg": 1.38,
+          "pen_taker": false
+        },
+        {
           "player": "Viktor Gy\u00f6keres",
           "team": "Arsenal",
           "opponent": "Ipswich Town",
@@ -215,18 +226,7 @@
           "lambda": 0.42,
           "anytime_pct": 34.3,
           "season_goals": 0,
-          "season_xg": 2.05,
-          "pen_taker": false
-        },
-        {
-          "player": "Piero Hincapi\u00e9",
-          "team": "Arsenal",
-          "opponent": "Ipswich Town",
-          "league": "Premier League",
-          "lambda": 0.41,
-          "anytime_pct": 33.6,
-          "season_goals": 2,
-          "season_xg": 1.31,
+          "season_xg": 2.04,
           "pen_taker": false
         },
         {
@@ -489,10 +489,10 @@
           "team": "Liverpool",
           "opponent": "Coventry City",
           "league": "Premier League",
-          "lambda": 0.77,
-          "anytime_pct": 53.7,
+          "lambda": 0.78,
+          "anytime_pct": 54.2,
           "season_goals": 7,
-          "season_xg": 10.14,
+          "season_xg": 10.19,
           "pen_taker": false
         },
         {
@@ -525,7 +525,7 @@
           "lambda": 0.25,
           "anytime_pct": 22.1,
           "season_goals": 2,
-          "season_xg": 4.47,
+          "season_xg": 4.46,
           "pen_taker": false
         }
       ]
@@ -578,7 +578,7 @@
           "lambda": 0.61,
           "anytime_pct": 45.7,
           "season_goals": 4,
-          "season_xg": 7.74,
+          "season_xg": 7.84,
           "pen_taker": true
         },
         {
@@ -589,7 +589,7 @@
           "lambda": 0.41,
           "anytime_pct": 33.6,
           "season_goals": 4,
-          "season_xg": 4.0,
+          "season_xg": 4.04,
           "pen_taker": false
         },
         {
@@ -597,10 +597,10 @@
           "team": "Brentford",
           "opponent": "Crystal Palace",
           "league": "Premier League",
-          "lambda": 0.35,
-          "anytime_pct": 29.5,
+          "lambda": 0.34,
+          "anytime_pct": 28.8,
           "season_goals": 3,
-          "season_xg": 3.66,
+          "season_xg": 3.62,
           "pen_taker": false
         },
         {
@@ -2312,7 +2312,7 @@
           "lambda": 0.46,
           "anytime_pct": 36.9,
           "season_goals": 6,
-          "season_xg": 5.34,
+          "season_xg": 5.36,
           "pen_taker": false
         },
         {
@@ -2345,7 +2345,7 @@
           "lambda": 0.38,
           "anytime_pct": 31.6,
           "season_goals": 4,
-          "season_xg": 3.17,
+          "season_xg": 3.14,
           "pen_taker": true
         }
       ]
@@ -2480,10 +2480,10 @@
           "team": "Newcastle United",
           "opponent": "Chelsea",
           "league": "Premier League",
-          "lambda": 0.47,
-          "anytime_pct": 37.5,
+          "lambda": 0.46,
+          "anytime_pct": 36.9,
           "season_goals": 10,
-          "season_xg": 6.14,
+          "season_xg": 5.98,
           "pen_taker": true
         },
         {
@@ -3291,7 +3291,7 @@
           "lambda": 0.51,
           "anytime_pct": 40.0,
           "season_goals": 10,
-          "season_xg": 7.49,
+          "season_xg": 7.51,
           "pen_taker": false
         },
         {
@@ -3313,7 +3313,7 @@
           "lambda": 0.37,
           "anytime_pct": 30.9,
           "season_goals": 4,
-          "season_xg": 3.85,
+          "season_xg": 3.88,
           "pen_taker": false
         }
       ]
@@ -3794,10 +3794,10 @@
       "team": "Liverpool",
       "opponent": "Coventry City",
       "league": "Premier League",
-      "lambda": 0.77,
-      "anytime_pct": 53.7,
+      "lambda": 0.78,
+      "anytime_pct": 54.2,
       "season_goals": 7,
-      "season_xg": 10.14,
+      "season_xg": 10.19,
       "pen_taker": false
     },
     {
