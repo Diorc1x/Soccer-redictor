@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T12:40:21.472975+00:00",
+  "generated_at_utc": "2026-12-31T16:38:44.893067+00:00",
   "total_matches": 48,
   "matches": [
     {
@@ -3022,22 +3022,22 @@
       ],
       "away_injuries": [
         "Tim Iroegbunam (Hamstring injury - Unknown return date)",
-        "Lewie Coyle (Concussion - Expected back 2 Jan)",
         "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
-        "Oli McBurnie (Thigh injury - Unknown return date)"
+        "Oli McBurnie (Thigh injury - Unknown return date)",
+        "Elliot Stroud (Calf injury - Unknown return date)"
       ],
       "prediction": "Hull City Win",
-      "prediction_pct": 40.8,
+      "prediction_pct": 41.4,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 25.4,
-        "draw_pct": 33.9,
-        "away_win_pct": 40.8,
-        "over_25_pct": 28.6,
-        "btts_pct": 36.9,
+        "home_win_pct": 25.0,
+        "draw_pct": 33.6,
+        "away_win_pct": 41.4,
+        "over_25_pct": 29.1,
+        "btts_pct": 37.3,
         "projected_score": "0-0",
         "expected_goals_home": 0.79,
-        "expected_goals_away": 1.07
+        "expected_goals_away": 1.09
       },
       "top_scorers": [
         {
