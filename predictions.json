@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T12:38:53.799639+00:00",
+  "generated_at_utc": "2027-01-01T16:37:28.195934+00:00",
   "total_matches": 49,
   "matches": [
     {
@@ -180,20 +180,21 @@
         "Bukayo Saka (Thigh injury - Expected back 2 Jan)"
       ],
       "away_injuries": [
+        "Sa\u0161a Luki\u0107 (Hamstring injury - 50% chance of playing)",
         "Exequiel Palacios (Hamstring injury - Unknown return date)"
       ],
       "prediction": "Arsenal Win",
-      "prediction_pct": 81.7,
+      "prediction_pct": 82.0,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 81.7,
-        "draw_pct": 13.2,
-        "away_win_pct": 5.2,
-        "over_25_pct": 64.6,
-        "btts_pct": 42.2,
+        "home_win_pct": 82.0,
+        "draw_pct": 13.0,
+        "away_win_pct": 5.0,
+        "over_25_pct": 64.3,
+        "btts_pct": 41.4,
         "projected_score": "2-0",
         "expected_goals_home": 2.74,
-        "expected_goals_away": 0.59
+        "expected_goals_away": 0.58
       },
       "top_scorers": [
         {
@@ -463,8 +464,8 @@
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
       "home_injuries": [
-        "Virgil van Dijk (Knee injury - 50% chance of playing)",
-        "Ryan Gravenberch (Foot injury - Unknown return date)"
+        "Virgil van Dijk (Knee injury - 25% chance of playing)",
+        "Ryan Gravenberch (Foot injury - 50% chance of playing)"
       ],
       "away_injuries": [
         "Frank Onyeka (Suspended until 6 Jan)",
@@ -2285,7 +2286,7 @@
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
       "home_injuries": [
-        "Dan Ndoye (Thigh injury - 25% chance of playing)"
+        "Dan Ndoye (Hip injury - 25% chance of playing)"
       ],
       "away_injuries": [
         "Oscar Bobb (Groin injury - Expected back 16 Jan)",
@@ -3091,28 +3092,28 @@
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
       "home_injuries": [
-        "Thomas Meunier (Muscular injury - 25% chance of playing)",
+        "Thomas Meunier (Muscular injury - 50% chance of playing)",
         "Habib Diarra (Unspecified injury - 50% chance of playing)",
         "Granit Xhaka (Calf injury - Unknown return date)",
-        "Chris Rigg (Unspecified injury - 50% chance of playing)"
+        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
       ],
       "away_injuries": [
         "Tim Iroegbunam (Hamstring injury - Unknown return date)",
         "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
         "Oli McBurnie (Thigh injury - Unknown return date)",
-        "Elliot Stroud (Calf injury - Unknown return date)"
+        "Elliot Stroud (Calf injury - 50% chance of playing)"
       ],
       "prediction": "Hull City Win",
-      "prediction_pct": 41.4,
+      "prediction_pct": 41.0,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 25.0,
-        "draw_pct": 33.6,
-        "away_win_pct": 41.4,
-        "over_25_pct": 29.1,
-        "btts_pct": 37.3,
+        "home_win_pct": 25.5,
+        "draw_pct": 33.5,
+        "away_win_pct": 41.0,
+        "over_25_pct": 29.5,
+        "btts_pct": 37.7,
         "projected_score": "0-0",
-        "expected_goals_home": 0.79,
+        "expected_goals_home": 0.8,
         "expected_goals_away": 1.09
       },
       "top_scorers": [
