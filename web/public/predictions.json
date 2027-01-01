@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T16:37:28.195934+00:00",
+  "generated_at_utc": "2027-01-01T20:27:36.210634+00:00",
   "total_matches": 49,
   "matches": [
     {
@@ -1216,7 +1216,7 @@
       "home_form": "WLWDW",
       "away_form": "DLLWL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Brenden Aaronson (Foot injury - Unknown return date)"
       ],
@@ -1240,10 +1240,10 @@
           "team": "Leeds United",
           "opponent": "Everton",
           "league": "Premier League",
-          "lambda": 0.7,
-          "anytime_pct": 50.3,
+          "lambda": 0.71,
+          "anytime_pct": 50.8,
           "season_goals": 10,
-          "season_xg": 10.98,
+          "season_xg": 11.56,
           "pen_taker": true
         },
         {
@@ -1262,10 +1262,10 @@
           "team": "Leeds United",
           "opponent": "Everton",
           "league": "Premier League",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
-          "season_goals": 4,
-          "season_xg": 1.63,
+          "lambda": 0.36,
+          "anytime_pct": 30.2,
+          "season_goals": 5,
+          "season_xg": 2.03,
           "pen_taker": false
         },
         {
