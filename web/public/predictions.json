@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T08:32:56.236555+00:00",
+  "generated_at_utc": "2027-01-02T12:29:25.494596+00:00",
   "total_matches": 56,
   "matches": [
     {
@@ -8,7 +8,7 @@
       "kickoff_utc": "2027-01-03T15:15Z",
       "home_team": "Real Madrid",
       "away_team": "Getafe",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "home_logo": "",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
       "home_rank": 2,
       "away_rank": 16,
@@ -91,7 +91,7 @@
       "home_form": "DWWDW",
       "away_form": "WWLLD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Lewis Dunk (Hip injury - Unknown return date)",
         "Malick Yalcouy\u00e9 (Knee injury - Unknown return date)"
@@ -1449,7 +1449,7 @@
       "home_form": "WLLWL",
       "away_form": "WWDDL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Atl\u00e9tico Madrid Win",
@@ -4043,7 +4043,7 @@
       "home_form": "LDLLL",
       "away_form": "LLDLL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Draw",
