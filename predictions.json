@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-02T12:29:25.494596+00:00",
-  "total_matches": 56,
+  "generated_at_utc": "2027-01-02T16:26:18.732374+00:00",
+  "total_matches": 51,
   "matches": [
     {
       "id": "401882749",
@@ -8,7 +8,7 @@
       "kickoff_utc": "2027-01-03T15:15Z",
       "home_team": "Real Madrid",
       "away_team": "Getafe",
-      "home_logo": "",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
       "home_rank": 2,
       "away_rank": 16,
@@ -28,7 +28,7 @@
         "over_25_pct": 63.8,
         "btts_pct": 28.9,
         "projected_score": "2-0",
-        "expected_goals_home": 2.93,
+        "expected_goals_home": 2.94,
         "expected_goals_away": 0.36
       },
       "top_scorers": [
@@ -79,90 +79,6 @@
       ]
     },
     {
-      "id": "401878728",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T12:30Z",
-      "home_team": "Brighton & Hove Albion",
-      "away_team": "Manchester United",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "home_rank": 3,
-      "away_rank": 15,
-      "home_form": "DWWDW",
-      "away_form": "WWLLD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [
-        "Lewis Dunk (Hip injury - Unknown return date)",
-        "Malick Yalcouy\u00e9 (Knee injury - Unknown return date)"
-      ],
-      "away_injuries": [
-        "Carlos Baleba (Hamstring injury - Expected back 1 Feb)",
-        "Andrey Nascimento dos Santos (Suspended until 7 Jan)",
-        "Matthijs de Ligt (Unspecified injury - 25% chance of playing)",
-        "Leny Yoro (Hamstring injury - Unknown return date)"
-      ],
-      "prediction": "Brighton & Hove Albion Win",
-      "prediction_pct": 83.1,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 83.1,
-        "draw_pct": 12.2,
-        "away_win_pct": 4.7,
-        "over_25_pct": 67.1,
-        "btts_pct": 42.9,
-        "projected_score": "2-0",
-        "expected_goals_home": 2.86,
-        "expected_goals_away": 0.6
-      },
-      "top_scorers": [
-        {
-          "player": "Jack Hinshelwood",
-          "team": "Brighton & Hove Albion",
-          "opponent": "Manchester United",
-          "league": "Premier League",
-          "lambda": 0.95,
-          "anytime_pct": 61.3,
-          "season_goals": 5,
-          "season_xg": 4.69,
-          "pen_taker": false
-        },
-        {
-          "player": "Charalampos Kostoulas",
-          "team": "Brighton & Hove Albion",
-          "opponent": "Manchester United",
-          "league": "Premier League",
-          "lambda": 0.52,
-          "anytime_pct": 40.5,
-          "season_goals": 6,
-          "season_xg": 4.82,
-          "pen_taker": false
-        },
-        {
-          "player": "Pascal Gro\u00df",
-          "team": "Brighton & Hove Albion",
-          "opponent": "Manchester United",
-          "league": "Premier League",
-          "lambda": 0.43,
-          "anytime_pct": 34.9,
-          "season_goals": 6,
-          "season_xg": 5.56,
-          "pen_taker": true
-        },
-        {
-          "player": "Bruno Borges Fernandes",
-          "team": "Manchester United",
-          "opponent": "Brighton & Hove Albion",
-          "league": "Premier League",
-          "lambda": 0.33,
-          "anytime_pct": 28.1,
-          "season_goals": 8,
-          "season_xg": 7.5,
-          "pen_taker": true
-        }
-      ]
-    },
-    {
       "id": "401879185",
       "league": "Premier League",
       "kickoff_utc": "2027-01-02T15:00Z",
@@ -175,28 +91,37 @@
       "home_form": "WDWWL",
       "away_form": "LDLLL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Bukayo Saka (Thigh injury - 50% chance of playing)"
-      ],
+      "lineups_confirmed": true,
+      "home_injuries": [],
       "away_injuries": [
         "Sa\u0161a Luki\u0107 (Hamstring injury - 50% chance of playing)",
         "Exequiel Palacios (Hamstring injury - Unknown return date)"
       ],
       "prediction": "Arsenal Win",
-      "prediction_pct": 81.9,
+      "prediction_pct": 82.7,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 81.9,
-        "draw_pct": 13.1,
-        "away_win_pct": 5.0,
-        "over_25_pct": 64.1,
+        "home_win_pct": 82.7,
+        "draw_pct": 12.6,
+        "away_win_pct": 4.8,
+        "over_25_pct": 65.2,
         "btts_pct": 41.4,
         "projected_score": "2-0",
-        "expected_goals_home": 2.73,
-        "expected_goals_away": 0.58
+        "expected_goals_home": 2.79,
+        "expected_goals_away": 0.57
       },
       "top_scorers": [
+        {
+          "player": "Bukayo Saka",
+          "team": "Arsenal",
+          "opponent": "Ipswich Town",
+          "league": "Premier League",
+          "lambda": 0.74,
+          "anytime_pct": 52.3,
+          "season_goals": 3,
+          "season_xg": 3.63,
+          "pen_taker": true
+        },
         {
           "player": "Kai Havertz",
           "team": "Arsenal",
@@ -220,101 +145,14 @@
           "pen_taker": false
         },
         {
-          "player": "Viktor Gy\u00f6keres",
-          "team": "Arsenal",
-          "opponent": "Ipswich Town",
-          "league": "Premier League",
-          "lambda": 0.42,
-          "anytime_pct": 34.3,
-          "season_goals": 0,
-          "season_xg": 2.04,
-          "pen_taker": false
-        },
-        {
           "player": "Zian Flemming",
           "team": "Ipswich Town",
           "opponent": "Arsenal",
           "league": "Premier League",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
+          "lambda": 0.28,
+          "anytime_pct": 24.4,
           "season_goals": 2,
-          "season_xg": 2.07,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401875034",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-05T19:45Z",
-      "home_team": "AC Milan",
-      "away_team": "Fiorentina",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "home_rank": 3,
-      "away_rank": 17,
-      "home_form": "DDWWW",
-      "away_form": "LWLWL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "AC Milan Win",
-      "prediction_pct": 79.0,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 79.0,
-        "draw_pct": 13.6,
-        "away_win_pct": 7.4,
-        "over_25_pct": 72.8,
-        "btts_pct": 54.7,
-        "projected_score": "2-0",
-        "expected_goals_home": 2.93,
-        "expected_goals_away": 0.85
-      },
-      "top_scorers": [
-        {
-          "player": "Christian Pulisic",
-          "team": "AC Milan",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.69,
-          "anytime_pct": 49.8,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Adrien Rabiot",
-          "team": "AC Milan",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.64,
-          "anytime_pct": 47.3,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Alphadjo Ciss\u00e8",
-          "team": "AC Milan",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.55,
-          "anytime_pct": 42.3,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Mateo Pellegrino",
-          "team": "Fiorentina",
-          "opponent": "AC Milan",
-          "league": "Serie A",
-          "lambda": 0.35,
-          "anytime_pct": 29.5,
-          "season_goals": 7,
-          "season_xg": null,
+          "season_xg": 2.39,
           "pen_taker": false
         }
       ]
@@ -390,17 +228,17 @@
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Internazionale Win",
-      "prediction_pct": 78.0,
+      "prediction_pct": 78.1,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 78.0,
-        "draw_pct": 12.4,
-        "away_win_pct": 9.6,
-        "over_25_pct": 85.5,
-        "btts_pct": 70.5,
+        "home_win_pct": 78.1,
+        "draw_pct": 12.3,
+        "away_win_pct": 9.5,
+        "over_25_pct": 85.4,
+        "btts_pct": 70.3,
         "projected_score": "3-1",
         "expected_goals_home": 3.5,
-        "expected_goals_away": 1.29
+        "expected_goals_away": 1.28
       },
       "top_scorers": [
         {
@@ -450,82 +288,6 @@
       ]
     },
     {
-      "id": "401875014",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-02T14:00Z",
-      "home_team": "Fiorentina",
-      "away_team": "Lazio",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-      "home_rank": 17,
-      "away_rank": 1,
-      "home_form": "LWLWL",
-      "away_form": "WWWDW",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Lazio Win",
-      "prediction_pct": 77.9,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 8.5,
-        "draw_pct": 13.7,
-        "away_win_pct": 77.9,
-        "over_25_pct": 76.3,
-        "btts_pct": 59.8,
-        "projected_score": "0-3",
-        "expected_goals_home": 0.98,
-        "expected_goals_away": 3.04
-      },
-      "top_scorers": [
-        {
-          "player": "Tijjani Noslin",
-          "team": "Lazio",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.54,
-          "anytime_pct": 41.7,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Davide Frattesi",
-          "team": "Lazio",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Gustav Isaksen",
-          "team": "Lazio",
-          "opponent": "Fiorentina",
-          "league": "Serie A",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Mateo Pellegrino",
-          "team": "Fiorentina",
-          "opponent": "Lazio",
-          "league": "Serie A",
-          "lambda": 0.37,
-          "anytime_pct": 30.9,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401879181",
       "league": "Premier League",
       "kickoff_utc": "2027-01-02T15:00Z",
@@ -538,7 +300,7 @@
       "home_form": "WDWWD",
       "away_form": "LLDLL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Virgil van Dijk (Knee injury - 25% chance of playing)",
         "Ryan Gravenberch (Foot injury - 50% chance of playing)"
@@ -548,16 +310,16 @@
         "Taiwo Awoniyi (Ankle injury - Unknown return date)"
       ],
       "prediction": "Liverpool Win",
-      "prediction_pct": 77.8,
+      "prediction_pct": 77.7,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 77.8,
-        "draw_pct": 15.1,
+        "home_win_pct": 77.7,
+        "draw_pct": 15.2,
         "away_win_pct": 7.1,
-        "over_25_pct": 63.9,
-        "btts_pct": 46.7,
+        "over_25_pct": 63.6,
+        "btts_pct": 46.6,
         "projected_score": "2-0",
-        "expected_goals_home": 2.6,
+        "expected_goals_home": 2.59,
         "expected_goals_away": 0.69
       },
       "top_scorers": [
@@ -566,10 +328,10 @@
           "team": "Liverpool",
           "opponent": "Coventry City",
           "league": "Premier League",
-          "lambda": 0.77,
-          "anytime_pct": 53.7,
+          "lambda": 0.74,
+          "anytime_pct": 52.3,
           "season_goals": 7,
-          "season_xg": 10.19,
+          "season_xg": 10.33,
           "pen_taker": false
         },
         {
@@ -599,10 +361,86 @@
           "team": "Coventry City",
           "opponent": "Liverpool",
           "league": "Premier League",
-          "lambda": 0.25,
-          "anytime_pct": 22.1,
+          "lambda": 0.24,
+          "anytime_pct": 21.3,
           "season_goals": 2,
-          "season_xg": 4.46,
+          "season_xg": 4.57,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401875034",
+      "league": "Serie A",
+      "kickoff_utc": "2027-01-05T19:45Z",
+      "home_team": "AC Milan",
+      "away_team": "Fiorentina",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+      "home_rank": 3,
+      "away_rank": 16,
+      "home_form": "DDWWW",
+      "away_form": "DLWLW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "AC Milan Win",
+      "prediction_pct": 76.3,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 76.3,
+        "draw_pct": 14.5,
+        "away_win_pct": 9.2,
+        "over_25_pct": 74.4,
+        "btts_pct": 59.4,
+        "projected_score": "2-0",
+        "expected_goals_home": 2.91,
+        "expected_goals_away": 0.97
+      },
+      "top_scorers": [
+        {
+          "player": "Christian Pulisic",
+          "team": "AC Milan",
+          "opponent": "Fiorentina",
+          "league": "Serie A",
+          "lambda": 0.69,
+          "anytime_pct": 49.8,
+          "season_goals": 7,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Adrien Rabiot",
+          "team": "AC Milan",
+          "opponent": "Fiorentina",
+          "league": "Serie A",
+          "lambda": 0.64,
+          "anytime_pct": 47.3,
+          "season_goals": 6,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Alphadjo Ciss\u00e8",
+          "team": "AC Milan",
+          "opponent": "Fiorentina",
+          "league": "Serie A",
+          "lambda": 0.55,
+          "anytime_pct": 42.3,
+          "season_goals": 6,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Mateo Pellegrino",
+          "team": "Fiorentina",
+          "opponent": "AC Milan",
+          "league": "Serie A",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 7,
+          "season_xg": null,
           "pen_taker": false
         }
       ]
@@ -620,7 +458,7 @@
       "home_form": "WDLWD",
       "away_form": "LDDWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Nathan Collins (Knee injury - Unknown return date)",
         "Aaron Hickey (Hamstring injury - Unknown return date)",
@@ -634,16 +472,16 @@
         "Quinten Timber (Ankle injury - 50% chance of playing)"
       ],
       "prediction": "Brentford Win",
-      "prediction_pct": 74.7,
+      "prediction_pct": 74.6,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 74.7,
-        "draw_pct": 16.3,
+        "home_win_pct": 74.6,
+        "draw_pct": 16.4,
         "away_win_pct": 9.0,
-        "over_25_pct": 65.6,
-        "btts_pct": 51.8,
+        "over_25_pct": 65.3,
+        "btts_pct": 51.7,
         "projected_score": "2-0",
-        "expected_goals_home": 2.57,
+        "expected_goals_home": 2.56,
         "expected_goals_away": 0.81
       },
       "top_scorers": [
@@ -652,10 +490,10 @@
           "team": "Brentford",
           "opponent": "Crystal Palace",
           "league": "Premier League",
-          "lambda": 0.61,
-          "anytime_pct": 45.7,
-          "season_goals": 4,
-          "season_xg": 7.84,
+          "lambda": 0.67,
+          "anytime_pct": 48.8,
+          "season_goals": 5,
+          "season_xg": 8.79,
           "pen_taker": true
         },
         {
@@ -666,105 +504,29 @@
           "lambda": 0.41,
           "anytime_pct": 33.6,
           "season_goals": 4,
-          "season_xg": 4.04,
+          "season_xg": 4.13,
           "pen_taker": false
         },
         {
-          "player": "Jaidon Anthony",
-          "team": "Brentford",
-          "opponent": "Crystal Palace",
+          "player": "Dar\u00edo Osorio",
+          "team": "Crystal Palace",
+          "opponent": "Brentford",
           "league": "Premier League",
           "lambda": 0.34,
           "anytime_pct": 28.8,
           "season_goals": 3,
-          "season_xg": 3.62,
+          "season_xg": 1.99,
           "pen_taker": false
         },
         {
-          "player": "Eddie Nketiah",
-          "team": "Crystal Palace",
-          "opponent": "Brentford",
+          "player": "Dango Ouattara",
+          "team": "Brentford",
+          "opponent": "Crystal Palace",
           "league": "Premier League",
           "lambda": 0.33,
           "anytime_pct": 28.1,
-          "season_goals": 1,
-          "season_xg": 2.48,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401874830",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-03T14:00Z",
-      "home_team": "Como",
-      "away_team": "Lecce",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-      "home_rank": 5,
-      "away_rank": 16,
-      "home_form": "DWDLL",
-      "away_form": "LLWLL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Como Win",
-      "prediction_pct": 74.5,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 74.5,
-        "draw_pct": 18.1,
-        "away_win_pct": 7.4,
-        "over_25_pct": 52.4,
-        "btts_pct": 39.0,
-        "projected_score": "2-0",
-        "expected_goals_home": 2.21,
-        "expected_goals_away": 0.57
-      },
-      "top_scorers": [
-        {
-          "player": "Tasos Douvikas",
-          "team": "Como",
-          "opponent": "Lecce",
-          "league": "Serie A",
-          "lambda": 0.53,
-          "anytime_pct": 41.1,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Nico Paz",
-          "team": "Como",
-          "opponent": "Lecce",
-          "league": "Serie A",
-          "lambda": 0.4,
-          "anytime_pct": 33.0,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Jacobo Ram\u00f3n",
-          "team": "Como",
-          "opponent": "Lecce",
-          "league": "Serie A",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
-          "season_goals": 4,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Willem Geubbels",
-          "team": "Lecce",
-          "opponent": "Como",
-          "league": "Serie A",
-          "lambda": 0.13,
-          "anytime_pct": 12.2,
-          "season_goals": 2,
-          "season_xg": null,
+          "season_goals": 3,
+          "season_xg": 2.9,
           "pen_taker": false
         }
       ]
@@ -777,9 +539,9 @@
       "away_team": "AS Roma",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-      "home_rank": 19,
+      "home_rank": 20,
       "away_rank": 4,
-      "home_form": "LDWDL",
+      "home_form": "LLDWD",
       "away_form": "LLDLW",
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
@@ -789,11 +551,11 @@
       "prediction_pct": 74.5,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 8.0,
-        "draw_pct": 17.5,
+        "home_win_pct": 8.1,
+        "draw_pct": 17.4,
         "away_win_pct": 74.5,
-        "over_25_pct": 57.1,
-        "btts_pct": 43.7,
+        "over_25_pct": 57.4,
+        "btts_pct": 43.9,
         "projected_score": "0-2",
         "expected_goals_home": 0.65,
         "expected_goals_away": 2.33
@@ -833,12 +595,88 @@
           "pen_taker": false
         },
         {
-          "player": "Andrea Adorante",
+          "player": "Akor Adams",
           "team": "Venezia",
           "opponent": "AS Roma",
           "league": "Serie A",
-          "lambda": 0.18,
-          "anytime_pct": 16.5,
+          "lambda": 0.17,
+          "anytime_pct": 15.6,
+          "season_goals": 3,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401874830",
+      "league": "Serie A",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "home_team": "Como",
+      "away_team": "Lecce",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+      "home_rank": 5,
+      "away_rank": 17,
+      "home_form": "DWDLL",
+      "away_form": "LLWLL",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Como Win",
+      "prediction_pct": 74.3,
+      "confidence": "High",
+      "probabilities": {
+        "home_win_pct": 74.3,
+        "draw_pct": 18.2,
+        "away_win_pct": 7.4,
+        "over_25_pct": 52.0,
+        "btts_pct": 38.9,
+        "projected_score": "2-0",
+        "expected_goals_home": 2.2,
+        "expected_goals_away": 0.56
+      },
+      "top_scorers": [
+        {
+          "player": "Tasos Douvikas",
+          "team": "Como",
+          "opponent": "Lecce",
+          "league": "Serie A",
+          "lambda": 0.52,
+          "anytime_pct": 40.5,
+          "season_goals": 7,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Nico Paz",
+          "team": "Como",
+          "opponent": "Lecce",
+          "league": "Serie A",
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
+          "season_goals": 5,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Jacobo Ram\u00f3n",
+          "team": "Como",
+          "opponent": "Lecce",
+          "league": "Serie A",
+          "lambda": 0.3,
+          "anytime_pct": 25.9,
+          "season_goals": 4,
+          "season_xg": null,
+          "pen_taker": false
+        },
+        {
+          "player": "Willem Geubbels",
+          "team": "Lecce",
+          "opponent": "Como",
+          "league": "Serie A",
+          "lambda": 0.13,
+          "anytime_pct": 12.2,
           "season_goals": 2,
           "season_xg": null,
           "pen_taker": false
@@ -1010,21 +848,21 @@
       "home_form": "LLDLW",
       "away_form": "LWDWL",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "AS Roma Win",
-      "prediction_pct": 70.3,
+      "prediction_pct": 70.2,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 70.3,
-        "draw_pct": 15.3,
-        "away_win_pct": 14.4,
-        "over_25_pct": 83.9,
-        "btts_pct": 74.0,
+        "home_win_pct": 70.2,
+        "draw_pct": 15.4,
+        "away_win_pct": 14.5,
+        "over_25_pct": 83.6,
+        "btts_pct": 73.8,
         "projected_score": "3-1",
-        "expected_goals_home": 3.15,
-        "expected_goals_away": 1.47
+        "expected_goals_home": 3.14,
+        "expected_goals_away": 1.46
       },
       "top_scorers": [
         {
@@ -1043,8 +881,8 @@
           "team": "Frosinone",
           "opponent": "AS Roma",
           "league": "Serie A",
-          "lambda": 0.57,
-          "anytime_pct": 43.4,
+          "lambda": 0.56,
+          "anytime_pct": 42.9,
           "season_goals": 9,
           "season_xg": null,
           "pen_taker": false
@@ -1065,8 +903,8 @@
           "team": "AS Roma",
           "opponent": "Frosinone",
           "league": "Serie A",
-          "lambda": 0.37,
-          "anytime_pct": 30.9,
+          "lambda": 0.36,
+          "anytime_pct": 30.2,
           "season_goals": 5,
           "season_xg": null,
           "pen_taker": false
@@ -1135,9 +973,9 @@
       "away_team": "AFC Bournemouth",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "home_rank": 3,
+      "home_rank": 2,
       "away_rank": 10,
-      "home_form": "DWWDW",
+      "home_form": "WDWWD",
       "away_form": "WLDLL",
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
@@ -1149,17 +987,17 @@
         "Ryan Christie (Suspended until 5 Jan)"
       ],
       "prediction": "Brighton & Hove Albion Win",
-      "prediction_pct": 68.8,
+      "prediction_pct": 69.4,
       "confidence": "High",
       "probabilities": {
-        "home_win_pct": 68.8,
-        "draw_pct": 21.2,
-        "away_win_pct": 10.0,
-        "over_25_pct": 48.6,
-        "btts_pct": 41.0,
+        "home_win_pct": 69.4,
+        "draw_pct": 20.5,
+        "away_win_pct": 10.2,
+        "over_25_pct": 51.7,
+        "btts_pct": 43.5,
         "projected_score": "2-0",
-        "expected_goals_home": 1.99,
-        "expected_goals_away": 0.63
+        "expected_goals_home": 2.07,
+        "expected_goals_away": 0.67
       },
       "top_scorers": [
         {
@@ -1167,10 +1005,10 @@
           "team": "Brighton & Hove Albion",
           "opponent": "AFC Bournemouth",
           "league": "Premier League",
-          "lambda": 0.76,
-          "anytime_pct": 53.2,
-          "season_goals": 5,
-          "season_xg": 4.69,
+          "lambda": 0.82,
+          "anytime_pct": 56.0,
+          "season_goals": 6,
+          "season_xg": 5.82,
           "pen_taker": false
         },
         {
@@ -1178,10 +1016,10 @@
           "team": "Brighton & Hove Albion",
           "opponent": "AFC Bournemouth",
           "league": "Premier League",
-          "lambda": 0.42,
-          "anytime_pct": 34.3,
+          "lambda": 0.41,
+          "anytime_pct": 33.6,
           "season_goals": 6,
-          "season_xg": 4.82,
+          "season_xg": 5.07,
           "pen_taker": false
         },
         {
@@ -1191,8 +1029,8 @@
           "league": "Premier League",
           "lambda": 0.35,
           "anytime_pct": 29.5,
-          "season_goals": 6,
-          "season_xg": 5.56,
+          "season_goals": 7,
+          "season_xg": 5.66,
           "pen_taker": true
         },
         {
@@ -1437,82 +1275,6 @@
       ]
     },
     {
-      "id": "401882750",
-      "league": "La Liga",
-      "kickoff_utc": "2027-01-02T13:00Z",
-      "home_team": "Rayo Vallecano",
-      "away_team": "Atl\u00e9tico Madrid",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "home_rank": 11,
-      "away_rank": 3,
-      "home_form": "WLLWL",
-      "away_form": "WWDDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Atl\u00e9tico Madrid Win",
-      "prediction_pct": 62.5,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 17.2,
-        "draw_pct": 20.4,
-        "away_win_pct": 62.5,
-        "over_25_pct": 67.2,
-        "btts_pct": 62.3,
-        "projected_score": "1-2",
-        "expected_goals_home": 1.16,
-        "expected_goals_away": 2.31
-      },
-      "top_scorers": [
-        {
-          "player": "Alejandro Grimaldo",
-          "team": "Atl\u00e9tico Madrid",
-          "opponent": "Rayo Vallecano",
-          "league": "La Liga",
-          "lambda": 0.5,
-          "anytime_pct": 39.3,
-          "season_goals": 8,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "\u00c1lex Baena",
-          "team": "Atl\u00e9tico Madrid",
-          "opponent": "Rayo Vallecano",
-          "league": "La Liga",
-          "lambda": 0.47,
-          "anytime_pct": 37.5,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Jonathan David",
-          "team": "Atl\u00e9tico Madrid",
-          "opponent": "Rayo Vallecano",
-          "league": "La Liga",
-          "lambda": 0.44,
-          "anytime_pct": 35.6,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Sergio Camello",
-          "team": "Rayo Vallecano",
-          "opponent": "Atl\u00e9tico Madrid",
-          "league": "La Liga",
-          "lambda": 0.41,
-          "anytime_pct": 33.6,
-          "season_goals": 7,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401882751",
       "league": "La Liga",
       "kickoff_utc": "2027-01-03T17:30Z",
@@ -1539,7 +1301,7 @@
         "btts_pct": 62.4,
         "projected_score": "1-2",
         "expected_goals_home": 1.16,
-        "expected_goals_away": 2.29
+        "expected_goals_away": 2.3
       },
       "top_scorers": [
         {
@@ -1665,82 +1427,6 @@
       ]
     },
     {
-      "id": "401875042",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-02T14:00Z",
-      "home_team": "Torino",
-      "away_team": "Venezia",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-      "home_rank": 11,
-      "away_rank": 19,
-      "home_form": "WDDLL",
-      "away_form": "LDWDL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Torino Win",
-      "prediction_pct": 58.7,
-      "confidence": "High",
-      "probabilities": {
-        "home_win_pct": 58.7,
-        "draw_pct": 25.9,
-        "away_win_pct": 15.4,
-        "over_25_pct": 43.0,
-        "btts_pct": 43.1,
-        "projected_score": "1-0",
-        "expected_goals_home": 1.66,
-        "expected_goals_away": 0.74
-      },
-      "top_scorers": [
-        {
-          "player": "Ch\u00e9 Adams",
-          "team": "Torino",
-          "opponent": "Venezia",
-          "league": "Serie A",
-          "lambda": 0.47,
-          "anytime_pct": 37.5,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Rolando Mandragora",
-          "team": "Torino",
-          "opponent": "Venezia",
-          "league": "Serie A",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Giovanni Simeone",
-          "team": "Torino",
-          "opponent": "Venezia",
-          "league": "Serie A",
-          "lambda": 0.21,
-          "anytime_pct": 18.9,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Andrea Adorante",
-          "team": "Venezia",
-          "opponent": "Torino",
-          "league": "Serie A",
-          "lambda": 0.2,
-          "anytime_pct": 18.1,
-          "season_goals": 2,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401915278",
       "league": "UEFA Champions League",
       "kickoff_utc": "2027-01-19T20:00Z",
@@ -1824,7 +1510,7 @@
       "away_team": "AC Milan",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-      "home_rank": 12,
+      "home_rank": 13,
       "away_rank": 3,
       "home_form": "WWWLW",
       "away_form": "DDWWW",
@@ -1833,17 +1519,17 @@
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "AC Milan Win",
-      "prediction_pct": 57.4,
+      "prediction_pct": 57.3,
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 21.3,
-        "draw_pct": 21.3,
-        "away_win_pct": 57.4,
-        "over_25_pct": 69.2,
-        "btts_pct": 66.4,
+        "draw_pct": 21.4,
+        "away_win_pct": 57.3,
+        "over_25_pct": 68.9,
+        "btts_pct": 66.1,
         "projected_score": "1-2",
-        "expected_goals_home": 1.33,
-        "expected_goals_away": 2.24
+        "expected_goals_home": 1.32,
+        "expected_goals_away": 2.23
       },
       "top_scorers": [
         {
@@ -1862,8 +1548,8 @@
           "team": "AC Milan",
           "opponent": "Monza",
           "league": "Serie A",
-          "lambda": 0.59,
-          "anytime_pct": 44.6,
+          "lambda": 0.58,
+          "anytime_pct": 44.0,
           "season_goals": 7,
           "season_xg": null,
           "pen_taker": false
@@ -1888,90 +1574,6 @@
           "anytime_pct": 37.5,
           "season_goals": 6,
           "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401878727",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-05T20:15Z",
-      "home_team": "Sunderland",
-      "away_team": "Liverpool",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "home_rank": 16,
-      "away_rank": 5,
-      "home_form": "LWDLD",
-      "away_form": "WDWWD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Thomas Meunier (Muscular injury - 50% chance of playing)",
-        "Habib Diarra (Unspecified injury - Unknown return date)",
-        "Granit Xhaka (Calf injury - Unknown return date)",
-        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
-      ],
-      "away_injuries": [
-        "Virgil van Dijk (Knee injury - 25% chance of playing)",
-        "Ryan Gravenberch (Foot injury - 50% chance of playing)"
-      ],
-      "prediction": "Liverpool Win",
-      "prediction_pct": 55.9,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 16.4,
-        "draw_pct": 27.7,
-        "away_win_pct": 55.9,
-        "over_25_pct": 38.6,
-        "btts_pct": 40.6,
-        "projected_score": "0-1",
-        "expected_goals_home": 0.71,
-        "expected_goals_away": 1.52
-      },
-      "top_scorers": [
-        {
-          "player": "Alexander Isak",
-          "team": "Liverpool",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.56,
-          "anytime_pct": 42.9,
-          "season_goals": 7,
-          "season_xg": 10.19,
-          "pen_taker": false
-        },
-        {
-          "player": "Wilson Isidor",
-          "team": "Sunderland",
-          "opponent": "Liverpool",
-          "league": "Premier League",
-          "lambda": 0.37,
-          "anytime_pct": 30.9,
-          "season_goals": 3,
-          "season_xg": 3.72,
-          "pen_taker": false
-        },
-        {
-          "player": "Enzo Le F\u00e9e",
-          "team": "Sunderland",
-          "opponent": "Liverpool",
-          "league": "Premier League",
-          "lambda": 0.28,
-          "anytime_pct": 24.4,
-          "season_goals": 3,
-          "season_xg": 3.99,
-          "pen_taker": true
-        },
-        {
-          "player": "Cody Gakpo",
-          "team": "Liverpool",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.27,
-          "anytime_pct": 23.7,
-          "season_goals": 3,
-          "season_xg": 1.98,
           "pen_taker": false
         }
       ]
@@ -2048,6 +1650,90 @@
           "anytime_pct": 24.4,
           "season_goals": 4,
           "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401878727",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-05T20:15Z",
+      "home_team": "Sunderland",
+      "away_team": "Liverpool",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "home_rank": 15,
+      "away_rank": 5,
+      "home_form": "LWDLD",
+      "away_form": "WDWWD",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [
+        "Habib Diarra (Unspecified injury - Unknown return date)",
+        "Granit Xhaka (Calf injury - Unknown return date)",
+        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)",
+        "Brian Brobbey (Unspecified injury - Unknown return date)"
+      ],
+      "away_injuries": [
+        "Virgil van Dijk (Knee injury - 25% chance of playing)",
+        "Ryan Gravenberch (Foot injury - 50% chance of playing)"
+      ],
+      "prediction": "Liverpool Win",
+      "prediction_pct": 55.3,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 16.9,
+        "draw_pct": 27.8,
+        "away_win_pct": 55.3,
+        "over_25_pct": 38.9,
+        "btts_pct": 41.2,
+        "projected_score": "0-1",
+        "expected_goals_home": 0.73,
+        "expected_goals_away": 1.52
+      },
+      "top_scorers": [
+        {
+          "player": "Alexander Isak",
+          "team": "Liverpool",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.54,
+          "anytime_pct": 41.7,
+          "season_goals": 7,
+          "season_xg": 10.33,
+          "pen_taker": false
+        },
+        {
+          "player": "Wilson Isidor",
+          "team": "Sunderland",
+          "opponent": "Liverpool",
+          "league": "Premier League",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 3,
+          "season_xg": 3.81,
+          "pen_taker": false
+        },
+        {
+          "player": "Enzo Le F\u00e9e",
+          "team": "Sunderland",
+          "opponent": "Liverpool",
+          "league": "Premier League",
+          "lambda": 0.27,
+          "anytime_pct": 23.7,
+          "season_goals": 3,
+          "season_xg": 4.02,
+          "pen_taker": true
+        },
+        {
+          "player": "Cody Gakpo",
+          "team": "Liverpool",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.27,
+          "anytime_pct": 23.7,
+          "season_goals": 3,
+          "season_xg": 1.98,
           "pen_taker": false
         }
       ]
@@ -2136,8 +1822,8 @@
       "away_team": "Napoli",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-      "home_rank": 20,
-      "away_rank": 10,
+      "home_rank": 19,
+      "away_rank": 11,
       "home_form": "LWLLL",
       "away_form": "DLDWL",
       "h2h_note": "No recent H2H data",
@@ -2145,14 +1831,14 @@
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Napoli Win",
-      "prediction_pct": 54.5,
+      "prediction_pct": 54.4,
       "confidence": "Medium",
       "probabilities": {
-        "home_win_pct": 16.9,
-        "draw_pct": 28.5,
-        "away_win_pct": 54.5,
-        "over_25_pct": 36.8,
-        "btts_pct": 39.7,
+        "home_win_pct": 17.0,
+        "draw_pct": 28.6,
+        "away_win_pct": 54.4,
+        "over_25_pct": 36.5,
+        "btts_pct": 39.5,
         "projected_score": "0-1",
         "expected_goals_home": 0.7,
         "expected_goals_away": 1.46
@@ -2174,8 +1860,8 @@
           "team": "Napoli",
           "opponent": "Parma",
           "league": "Serie A",
-          "lambda": 0.32,
-          "anytime_pct": 27.4,
+          "lambda": 0.31,
+          "anytime_pct": 26.7,
           "season_goals": 4,
           "season_xg": null,
           "pen_taker": false
@@ -2212,7 +1898,7 @@
       "away_team": "Tottenham Hotspur",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "home_rank": 2,
+      "home_rank": 3,
       "away_rank": 12,
       "home_form": "DWWWD",
       "away_form": "DWLLD",
@@ -2223,17 +1909,17 @@
         "S\u00e1vio Moreira de Oliveira (Hamstring injury - Unknown return date)"
       ],
       "prediction": "Manchester City Win",
-      "prediction_pct": 53.8,
+      "prediction_pct": 53.7,
       "confidence": "Medium",
       "probabilities": {
-        "home_win_pct": 53.8,
-        "draw_pct": 27.1,
+        "home_win_pct": 53.7,
+        "draw_pct": 27.2,
         "away_win_pct": 19.1,
-        "over_25_pct": 43.9,
-        "btts_pct": 46.4,
+        "over_25_pct": 43.6,
+        "btts_pct": 46.2,
         "projected_score": "1-0",
         "expected_goals_home": 1.58,
-        "expected_goals_away": 0.85
+        "expected_goals_away": 0.84
       },
       "top_scorers": [
         {
@@ -2299,17 +1985,17 @@
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Atalanta Win",
-      "prediction_pct": 53.7,
+      "prediction_pct": 53.6,
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 24.8,
         "draw_pct": 21.5,
-        "away_win_pct": 53.7,
-        "over_25_pct": 72.1,
-        "btts_pct": 70.0,
+        "away_win_pct": 53.6,
+        "over_25_pct": 71.7,
+        "btts_pct": 69.8,
         "projected_score": "1-2",
-        "expected_goals_home": 1.5,
-        "expected_goals_away": 2.24
+        "expected_goals_home": 1.49,
+        "expected_goals_away": 2.23
       },
       "top_scorers": [
         {
@@ -2523,7 +2209,7 @@
       "home_form": "DLWDD",
       "away_form": "LLLLD",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [
         "Dan Ndoye (Hip injury - 25% chance of playing)"
       ],
@@ -2533,17 +2219,17 @@
         "Ryan Sessegnon (Thigh injury - Unknown return date)"
       ],
       "prediction": "Nottingham Forest Win",
-      "prediction_pct": 49.4,
+      "prediction_pct": 49.3,
       "confidence": "Medium",
       "probabilities": {
-        "home_win_pct": 49.4,
-        "draw_pct": 30.7,
+        "home_win_pct": 49.3,
+        "draw_pct": 30.8,
         "away_win_pct": 20.0,
-        "over_25_pct": 33.7,
-        "btts_pct": 39.1,
+        "over_25_pct": 33.5,
+        "btts_pct": 39.0,
         "projected_score": "1-0",
         "expected_goals_home": 1.31,
-        "expected_goals_away": 0.74
+        "expected_goals_away": 0.73
       },
       "top_scorers": [
         {
@@ -2551,10 +2237,10 @@
           "team": "Nottingham Forest",
           "opponent": "Fulham",
           "league": "Premier League",
-          "lambda": 0.45,
-          "anytime_pct": 36.2,
+          "lambda": 0.43,
+          "anytime_pct": 34.9,
           "season_goals": 6,
-          "season_xg": 5.36,
+          "season_xg": 5.38,
           "pen_taker": false
         },
         {
@@ -2562,10 +2248,10 @@
           "team": "Nottingham Forest",
           "opponent": "Fulham",
           "league": "Premier League",
-          "lambda": 0.38,
-          "anytime_pct": 31.6,
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
           "season_goals": 4,
-          "season_xg": 6.34,
+          "season_xg": 6.56,
           "pen_taker": true
         },
         {
@@ -2573,8 +2259,8 @@
           "team": "Fulham",
           "opponent": "Nottingham Forest",
           "league": "Premier League",
-          "lambda": 0.38,
-          "anytime_pct": 31.6,
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
           "season_goals": 4,
           "season_xg": 3.14,
           "pen_taker": true
@@ -2584,10 +2270,10 @@
           "team": "Nottingham Forest",
           "opponent": "Fulham",
           "league": "Premier League",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
+          "lambda": 0.33,
+          "anytime_pct": 28.1,
           "season_goals": 2,
-          "season_xg": 2.36,
+          "season_xg": 2.66,
           "pen_taker": false
         }
       ]
@@ -2669,6 +2355,49 @@
       ]
     },
     {
+      "id": "401915364",
+      "league": "UEFA Champions League",
+      "kickoff_utc": "2027-01-19T17:45Z",
+      "home_team": "Bodo/Glimt",
+      "away_team": "Atl\u00e9tico Madrid",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+      "home_rank": 28,
+      "away_rank": 19,
+      "home_form": "WLWWW",
+      "away_form": "WWWDD",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": false,
+      "home_injuries": [],
+      "away_injuries": [],
+      "prediction": "Atl\u00e9tico Madrid Win",
+      "prediction_pct": 48.8,
+      "confidence": "Medium",
+      "probabilities": {
+        "home_win_pct": 23.2,
+        "draw_pct": 28.1,
+        "away_win_pct": 48.8,
+        "over_25_pct": 44.4,
+        "btts_pct": 48.8,
+        "projected_score": "1-1",
+        "expected_goals_home": 0.96,
+        "expected_goals_away": 1.5
+      },
+      "top_scorers": [
+        {
+          "player": "Juli\u00e1n \u00c1lvarez",
+          "team": "Atl\u00e9tico Madrid",
+          "opponent": "Bodo/Glimt",
+          "league": "UEFA Champions League",
+          "lambda": 0.35,
+          "anytime_pct": 29.5,
+          "season_goals": 2,
+          "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
       "id": "401879183",
       "league": "Premier League",
       "kickoff_utc": "2027-01-03T14:00Z",
@@ -2693,17 +2422,17 @@
         "Tino Livramento (Hamstring injury - Unknown return date)"
       ],
       "prediction": "Chelsea Win",
-      "prediction_pct": 47.8,
+      "prediction_pct": 47.7,
       "confidence": "Medium",
       "probabilities": {
-        "home_win_pct": 47.8,
+        "home_win_pct": 47.7,
         "draw_pct": 23.1,
         "away_win_pct": 29.2,
-        "over_25_pct": 68.5,
-        "btts_pct": 68.5,
+        "over_25_pct": 68.2,
+        "btts_pct": 68.3,
         "projected_score": "1-1",
-        "expected_goals_home": 2.0,
-        "expected_goals_away": 1.54
+        "expected_goals_home": 1.99,
+        "expected_goals_away": 1.53
       },
       "top_scorers": [
         {
@@ -2829,44 +2558,82 @@
       ]
     },
     {
-      "id": "401915364",
-      "league": "UEFA Champions League",
-      "kickoff_utc": "2027-01-19T17:45Z",
-      "home_team": "Bodo/Glimt",
-      "away_team": "Atl\u00e9tico Madrid",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "home_rank": 28,
-      "away_rank": 19,
-      "home_form": "WLWWW",
-      "away_form": "WWDDL",
+      "id": "401879177",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-05T19:30Z",
+      "home_team": "Arsenal",
+      "away_team": "Brentford",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "home_rank": 1,
+      "away_rank": 6,
+      "home_form": "WDWWL",
+      "away_form": "WDLWD",
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
       "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Atl\u00e9tico Madrid Win",
+      "away_injuries": [
+        "Nathan Collins (Knee injury - Unknown return date)",
+        "Aaron Hickey (Hamstring injury - Unknown return date)",
+        "Jannik Schuster (Ankle injury - Unknown return date)",
+        "Mathias Jensen (Knock - Unknown return date)"
+      ],
+      "prediction": "Arsenal Win",
       "prediction_pct": 47.3,
       "confidence": "Medium",
       "probabilities": {
-        "home_win_pct": 24.1,
-        "draw_pct": 28.7,
-        "away_win_pct": 47.3,
-        "over_25_pct": 42.9,
-        "btts_pct": 48.0,
+        "home_win_pct": 47.3,
+        "draw_pct": 28.8,
+        "away_win_pct": 23.9,
+        "over_25_pct": 42.6,
+        "btts_pct": 47.7,
         "projected_score": "1-1",
-        "expected_goals_home": 0.96,
-        "expected_goals_away": 1.44
+        "expected_goals_home": 1.44,
+        "expected_goals_away": 0.95
       },
       "top_scorers": [
         {
-          "player": "Juli\u00e1n \u00c1lvarez",
-          "team": "Atl\u00e9tico Madrid",
-          "opponent": "Bodo/Glimt",
-          "league": "UEFA Champions League",
-          "lambda": 0.34,
-          "anytime_pct": 28.8,
+          "player": "Bukayo Saka",
+          "team": "Arsenal",
+          "opponent": "Brentford",
+          "league": "Premier League",
+          "lambda": 0.5,
+          "anytime_pct": 39.3,
+          "season_goals": 3,
+          "season_xg": 3.63,
+          "pen_taker": true
+        },
+        {
+          "player": "Igor Thiago Nascimento Rodrigues",
+          "team": "Brentford",
+          "opponent": "Arsenal",
+          "league": "Premier League",
+          "lambda": 0.4,
+          "anytime_pct": 33.0,
+          "season_goals": 5,
+          "season_xg": 8.79,
+          "pen_taker": true
+        },
+        {
+          "player": "Kai Havertz",
+          "team": "Arsenal",
+          "opponent": "Brentford",
+          "league": "Premier League",
+          "lambda": 0.38,
+          "anytime_pct": 31.6,
+          "season_goals": 7,
+          "season_xg": 5.35,
+          "pen_taker": false
+        },
+        {
+          "player": "Piero Hincapi\u00e9",
+          "team": "Arsenal",
+          "opponent": "Brentford",
+          "league": "Premier League",
+          "lambda": 0.29,
+          "anytime_pct": 25.2,
           "season_goals": 2,
-          "season_xg": null,
+          "season_xg": 1.38,
           "pen_taker": false
         }
       ]
@@ -2895,17 +2662,17 @@
         "Leon Goretzka (Unspecified injury - Expected back 16 Jan)"
       ],
       "prediction": "Aston Villa Win",
-      "prediction_pct": 47.2,
+      "prediction_pct": 47.1,
       "confidence": "Medium",
       "probabilities": {
         "home_win_pct": 26.3,
-        "draw_pct": 26.5,
-        "away_win_pct": 47.2,
-        "over_25_pct": 52.3,
-        "btts_pct": 55.8,
+        "draw_pct": 26.6,
+        "away_win_pct": 47.1,
+        "over_25_pct": 52.0,
+        "btts_pct": 55.5,
         "projected_score": "1-1",
         "expected_goals_home": 1.15,
-        "expected_goals_away": 1.62
+        "expected_goals_away": 1.61
       },
       "top_scorers": [
         {
@@ -2963,24 +2730,24 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
       "home_rank": 14,
-      "away_rank": 12,
-      "home_form": "LLDLL",
+      "away_rank": 13,
+      "home_form": "LLLDL",
       "away_form": "WWWLW",
       "h2h_note": "No recent H2H data",
       "lineups_confirmed": false,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Monza Win",
-      "prediction_pct": 46.4,
+      "prediction_pct": 46.8,
       "confidence": "Medium",
       "probabilities": {
-        "home_win_pct": 27.9,
+        "home_win_pct": 27.6,
         "draw_pct": 25.7,
-        "away_win_pct": 46.4,
+        "away_win_pct": 46.8,
         "over_25_pct": 56.6,
-        "btts_pct": 59.4,
+        "btts_pct": 59.3,
         "projected_score": "1-1",
-        "expected_goals_home": 1.27,
+        "expected_goals_home": 1.26,
         "expected_goals_away": 1.69
       },
       "top_scorers": [
@@ -3026,89 +2793,6 @@
           "anytime_pct": 18.9,
           "season_goals": 3,
           "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401879177",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-05T19:30Z",
-      "home_team": "Arsenal",
-      "away_team": "Brentford",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "home_rank": 1,
-      "away_rank": 6,
-      "home_form": "WDWWL",
-      "away_form": "WDLWD",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Bukayo Saka (Thigh injury - 50% chance of playing)"
-      ],
-      "away_injuries": [
-        "Nathan Collins (Knee injury - Unknown return date)",
-        "Aaron Hickey (Hamstring injury - Unknown return date)",
-        "Jannik Schuster (Ankle injury - Unknown return date)",
-        "Mathias Jensen (Knock - Unknown return date)"
-      ],
-      "prediction": "Arsenal Win",
-      "prediction_pct": 46.4,
-      "confidence": "Medium",
-      "probabilities": {
-        "home_win_pct": 46.4,
-        "draw_pct": 29.1,
-        "away_win_pct": 24.5,
-        "over_25_pct": 41.9,
-        "btts_pct": 47.4,
-        "projected_score": "1-1",
-        "expected_goals_home": 1.41,
-        "expected_goals_away": 0.95
-      },
-      "top_scorers": [
-        {
-          "player": "Kai Havertz",
-          "team": "Arsenal",
-          "opponent": "Brentford",
-          "league": "Premier League",
-          "lambda": 0.38,
-          "anytime_pct": 31.6,
-          "season_goals": 7,
-          "season_xg": 5.35,
-          "pen_taker": false
-        },
-        {
-          "player": "Igor Thiago Nascimento Rodrigues",
-          "team": "Brentford",
-          "opponent": "Arsenal",
-          "league": "Premier League",
-          "lambda": 0.36,
-          "anytime_pct": 30.2,
-          "season_goals": 4,
-          "season_xg": 7.84,
-          "pen_taker": true
-        },
-        {
-          "player": "Piero Hincapi\u00e9",
-          "team": "Arsenal",
-          "opponent": "Brentford",
-          "league": "Premier League",
-          "lambda": 0.29,
-          "anytime_pct": 25.2,
-          "season_goals": 2,
-          "season_xg": 1.38,
-          "pen_taker": false
-        },
-        {
-          "player": "Viktor Gy\u00f6keres",
-          "team": "Arsenal",
-          "opponent": "Brentford",
-          "league": "Premier League",
-          "lambda": 0.29,
-          "anytime_pct": 25.2,
-          "season_goals": 0,
-          "season_xg": 2.04,
           "pen_taker": false
         }
       ]
@@ -3509,7 +3193,7 @@
         "btts_pct": 65.2,
         "projected_score": "1-1",
         "expected_goals_home": 1.74,
-        "expected_goals_away": 1.51
+        "expected_goals_away": 1.52
       },
       "top_scorers": [
         {
@@ -3559,92 +3243,6 @@
       ]
     },
     {
-      "id": "401879178",
-      "league": "Premier League",
-      "kickoff_utc": "2027-01-02T15:00Z",
-      "home_team": "Sunderland",
-      "away_team": "Hull City",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "home_rank": 16,
-      "away_rank": 11,
-      "home_form": "LWDLD",
-      "away_form": "LDLWW",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
-      "home_injuries": [
-        "Thomas Meunier (Muscular injury - 50% chance of playing)",
-        "Habib Diarra (Unspecified injury - Unknown return date)",
-        "Granit Xhaka (Calf injury - Unknown return date)",
-        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)"
-      ],
-      "away_injuries": [
-        "Tim Iroegbunam (Hamstring injury - Unknown return date)",
-        "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
-        "Oli McBurnie (Thigh injury - Unknown return date)",
-        "Elliot Stroud (Calf injury - 50% chance of playing)"
-      ],
-      "prediction": "Hull City Win",
-      "prediction_pct": 41.0,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 25.5,
-        "draw_pct": 33.5,
-        "away_win_pct": 41.0,
-        "over_25_pct": 29.4,
-        "btts_pct": 37.6,
-        "projected_score": "0-0",
-        "expected_goals_home": 0.8,
-        "expected_goals_away": 1.09
-      },
-      "top_scorers": [
-        {
-          "player": "Wilson Isidor",
-          "team": "Sunderland",
-          "opponent": "Hull City",
-          "league": "Premier League",
-          "lambda": 0.39,
-          "anytime_pct": 32.3,
-          "season_goals": 3,
-          "season_xg": 3.72,
-          "pen_taker": false
-        },
-        {
-          "player": "Enzo Le F\u00e9e",
-          "team": "Sunderland",
-          "opponent": "Hull City",
-          "league": "Premier League",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
-          "season_goals": 3,
-          "season_xg": 3.99,
-          "pen_taker": true
-        },
-        {
-          "player": "Mohamed Belloumi",
-          "team": "Hull City",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.25,
-          "anytime_pct": 22.1,
-          "season_goals": 4,
-          "season_xg": 3.44,
-          "pen_taker": false
-        },
-        {
-          "player": "Mohamed-Ali Cho",
-          "team": "Hull City",
-          "opponent": "Sunderland",
-          "league": "Premier League",
-          "lambda": 0.23,
-          "anytime_pct": 20.5,
-          "season_goals": 1,
-          "season_xg": 1.19,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
       "id": "401882753",
       "league": "La Liga",
       "kickoff_utc": "2027-01-02T15:15Z",
@@ -3657,7 +3255,7 @@
       "home_form": "DDLLL",
       "away_form": "DWDWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Levante Win",
@@ -3716,6 +3314,92 @@
           "anytime_pct": 20.5,
           "season_goals": 4,
           "season_xg": null,
+          "pen_taker": false
+        }
+      ]
+    },
+    {
+      "id": "401879178",
+      "league": "Premier League",
+      "kickoff_utc": "2027-01-02T15:00Z",
+      "home_team": "Sunderland",
+      "away_team": "Hull City",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "home_rank": 15,
+      "away_rank": 11,
+      "home_form": "LWDLD",
+      "away_form": "LDLWW",
+      "h2h_note": "No recent H2H data",
+      "lineups_confirmed": true,
+      "home_injuries": [
+        "Habib Diarra (Unspecified injury - Unknown return date)",
+        "Granit Xhaka (Calf injury - Unknown return date)",
+        "Chemsdine Talbi (Hamstring injury - Expected back 16 Jan)",
+        "Brian Brobbey (Unspecified injury - Unknown return date)"
+      ],
+      "away_injuries": [
+        "Tim Iroegbunam (Hamstring injury - Unknown return date)",
+        "Liam Millar (Has joined Birmingham on loan for the rest of the season)",
+        "Oli McBurnie (Thigh injury - Unknown return date)",
+        "Elliot Stroud (Calf injury - 50% chance of playing)"
+      ],
+      "prediction": "Hull City Win",
+      "prediction_pct": 40.4,
+      "confidence": "Low",
+      "probabilities": {
+        "home_win_pct": 26.2,
+        "draw_pct": 33.5,
+        "away_win_pct": 40.4,
+        "over_25_pct": 29.8,
+        "btts_pct": 38.1,
+        "projected_score": "0-0",
+        "expected_goals_home": 0.82,
+        "expected_goals_away": 1.09
+      },
+      "top_scorers": [
+        {
+          "player": "Wilson Isidor",
+          "team": "Sunderland",
+          "opponent": "Hull City",
+          "league": "Premier League",
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
+          "season_goals": 3,
+          "season_xg": 3.81,
+          "pen_taker": false
+        },
+        {
+          "player": "Enzo Le F\u00e9e",
+          "team": "Sunderland",
+          "opponent": "Hull City",
+          "league": "Premier League",
+          "lambda": 0.29,
+          "anytime_pct": 25.2,
+          "season_goals": 3,
+          "season_xg": 4.02,
+          "pen_taker": true
+        },
+        {
+          "player": "Mohamed Belloumi",
+          "team": "Hull City",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.25,
+          "anytime_pct": 22.1,
+          "season_goals": 4,
+          "season_xg": 3.44,
+          "pen_taker": false
+        },
+        {
+          "player": "Mohamed-Ali Cho",
+          "team": "Hull City",
+          "opponent": "Sunderland",
+          "league": "Premier League",
+          "lambda": 0.21,
+          "anytime_pct": 18.9,
+          "season_goals": 1,
+          "season_xg": 1.28,
           "pen_taker": false
         }
       ]
@@ -3819,17 +3503,17 @@
         "Leon Goretzka (Unspecified injury - Expected back 16 Jan)"
       ],
       "prediction": "AFC Bournemouth Win",
-      "prediction_pct": 38.5,
+      "prediction_pct": 38.4,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 38.5,
-        "draw_pct": 26.4,
+        "home_win_pct": 38.4,
+        "draw_pct": 26.5,
         "away_win_pct": 35.1,
-        "over_25_pct": 56.2,
-        "btts_pct": 60.1,
+        "over_25_pct": 55.9,
+        "btts_pct": 59.9,
         "projected_score": "1-1",
-        "expected_goals_home": 1.51,
-        "expected_goals_away": 1.43
+        "expected_goals_home": 1.5,
+        "expected_goals_away": 1.42
       },
       "top_scorers": [
         {
@@ -3859,8 +3543,8 @@
           "team": "AFC Bournemouth",
           "opponent": "Aston Villa",
           "league": "Premier League",
-          "lambda": 0.45,
-          "anytime_pct": 36.2,
+          "lambda": 0.44,
+          "anytime_pct": 35.6,
           "season_goals": 6,
           "season_xg": 6.96,
           "pen_taker": false
@@ -3891,7 +3575,7 @@
       "home_form": "WLLWW",
       "away_form": "WWDWW",
       "h2h_note": "No recent H2H data",
-      "lineups_confirmed": false,
+      "lineups_confirmed": true,
       "home_injuries": [],
       "away_injuries": [],
       "prediction": "Marseille Win",
@@ -3977,11 +3661,11 @@
         "home_win_pct": 33.6,
         "draw_pct": 29.6,
         "away_win_pct": 36.8,
-        "over_25_pct": 43.7,
-        "btts_pct": 50.4,
+        "over_25_pct": 43.4,
+        "btts_pct": 50.1,
         "projected_score": "1-1",
-        "expected_goals_home": 1.18,
-        "expected_goals_away": 1.25
+        "expected_goals_home": 1.17,
+        "expected_goals_away": 1.24
       },
       "top_scorers": [
         {
@@ -4011,8 +3695,8 @@
           "team": "Bologna",
           "opponent": "Juventus",
           "league": "Serie A",
-          "lambda": 0.2,
-          "anytime_pct": 18.1,
+          "lambda": 0.19,
+          "anytime_pct": 17.3,
           "season_goals": 3,
           "season_xg": null,
           "pen_taker": false
@@ -4024,82 +3708,6 @@
           "league": "Serie A",
           "lambda": 0.18,
           "anytime_pct": 16.5,
-          "season_goals": 3,
-          "season_xg": null,
-          "pen_taker": false
-        }
-      ]
-    },
-    {
-      "id": "401875057",
-      "league": "Serie A",
-      "kickoff_utc": "2027-01-02T11:30Z",
-      "home_team": "Cagliari",
-      "away_team": "Genoa",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-      "home_rank": 13,
-      "away_rank": 14,
-      "home_form": "LDLLL",
-      "away_form": "LLDLL",
-      "h2h_note": "No recent H2H data",
-      "lineups_confirmed": true,
-      "home_injuries": [],
-      "away_injuries": [],
-      "prediction": "Draw",
-      "prediction_pct": 36.3,
-      "confidence": "Low",
-      "probabilities": {
-        "home_win_pct": 35.0,
-        "draw_pct": 36.3,
-        "away_win_pct": 28.7,
-        "over_25_pct": 23.7,
-        "btts_pct": 33.2,
-        "projected_score": "0-0",
-        "expected_goals_home": 0.9,
-        "expected_goals_away": 0.78
-      },
-      "top_scorers": [
-        {
-          "player": "Milutin Osmajic",
-          "team": "Genoa",
-          "opponent": "Cagliari",
-          "league": "Serie A",
-          "lambda": 0.35,
-          "anytime_pct": 29.5,
-          "season_goals": 6,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Daniel Maldini",
-          "team": "Cagliari",
-          "opponent": "Genoa",
-          "league": "Serie A",
-          "lambda": 0.33,
-          "anytime_pct": 28.1,
-          "season_goals": 5,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "M'Bala Nzola",
-          "team": "Cagliari",
-          "opponent": "Genoa",
-          "league": "Serie A",
-          "lambda": 0.22,
-          "anytime_pct": 19.7,
-          "season_goals": 2,
-          "season_xg": null,
-          "pen_taker": false
-        },
-        {
-          "player": "Junior Messias",
-          "team": "Genoa",
-          "opponent": "Cagliari",
-          "league": "Serie A",
-          "lambda": 0.16,
-          "anytime_pct": 14.8,
           "season_goals": 3,
           "season_xg": null,
           "pen_taker": false
@@ -4130,16 +3738,16 @@
         "Elliot Stroud (Calf injury - 50% chance of playing)"
       ],
       "prediction": "Nottingham Forest Win",
-      "prediction_pct": 34.2,
+      "prediction_pct": 34.1,
       "confidence": "Low",
       "probabilities": {
-        "home_win_pct": 34.2,
-        "draw_pct": 32.5,
+        "home_win_pct": 34.1,
+        "draw_pct": 32.6,
         "away_win_pct": 33.3,
-        "over_25_pct": 33.9,
-        "btts_pct": 42.4,
+        "over_25_pct": 33.7,
+        "btts_pct": 42.2,
         "projected_score": "1-1",
-        "expected_goals_home": 1.04,
+        "expected_goals_home": 1.03,
         "expected_goals_away": 1.02
       },
       "top_scorers": [
@@ -4148,10 +3756,10 @@
           "team": "Nottingham Forest",
           "opponent": "Hull City",
           "league": "Premier League",
-          "lambda": 0.39,
-          "anytime_pct": 32.3,
+          "lambda": 0.37,
+          "anytime_pct": 30.9,
           "season_goals": 6,
-          "season_xg": 5.36,
+          "season_xg": 5.38,
           "pen_taker": false
         },
         {
@@ -4159,10 +3767,10 @@
           "team": "Nottingham Forest",
           "opponent": "Hull City",
           "league": "Premier League",
-          "lambda": 0.33,
-          "anytime_pct": 28.1,
+          "lambda": 0.32,
+          "anytime_pct": 27.4,
           "season_goals": 4,
-          "season_xg": 6.34,
+          "season_xg": 6.56,
           "pen_taker": true
         },
         {
@@ -4170,10 +3778,10 @@
           "team": "Nottingham Forest",
           "opponent": "Hull City",
           "league": "Premier League",
-          "lambda": 0.3,
-          "anytime_pct": 25.9,
+          "lambda": 0.29,
+          "anytime_pct": 25.2,
           "season_goals": 2,
-          "season_xg": 2.36,
+          "season_xg": 2.66,
           "pen_taker": false
         },
         {
@@ -4334,17 +3942,6 @@
       "pen_taker": false
     },
     {
-      "player": "Jack Hinshelwood",
-      "team": "Brighton & Hove Albion",
-      "opponent": "Manchester United",
-      "league": "Premier League",
-      "lambda": 0.95,
-      "anytime_pct": 61.3,
-      "season_goals": 5,
-      "season_xg": 4.69,
-      "pen_taker": false
-    },
-    {
       "player": "Donyell Malen",
       "team": "AS Roma",
       "opponent": "Venezia",
@@ -4375,6 +3972,17 @@
       "anytime_pct": 58.1,
       "season_goals": 5,
       "season_xg": null,
+      "pen_taker": false
+    },
+    {
+      "player": "Jack Hinshelwood",
+      "team": "Brighton & Hove Albion",
+      "opponent": "AFC Bournemouth",
+      "league": "Premier League",
+      "lambda": 0.82,
+      "anytime_pct": 56.0,
+      "season_goals": 6,
+      "season_xg": 5.82,
       "pen_taker": false
     },
     {
@@ -4455,17 +4063,6 @@
       "pen_taker": false
     },
     {
-      "player": "Alexander Isak",
-      "team": "Liverpool",
-      "opponent": "Coventry City",
-      "league": "Premier League",
-      "lambda": 0.77,
-      "anytime_pct": 53.7,
-      "season_goals": 7,
-      "season_xg": 10.19,
-      "pen_taker": false
-    },
-    {
       "player": "Nicolo Tresoldi",
       "team": "Club Brugge",
       "opponent": "VfB Stuttgart",
@@ -4486,6 +4083,17 @@
       "season_goals": 11,
       "season_xg": null,
       "pen_taker": false
+    },
+    {
+      "player": "Bukayo Saka",
+      "team": "Arsenal",
+      "opponent": "Ipswich Town",
+      "league": "Premier League",
+      "lambda": 0.74,
+      "anytime_pct": 52.3,
+      "season_goals": 3,
+      "season_xg": 3.63,
+      "pen_taker": true
     }
   ]
 }
